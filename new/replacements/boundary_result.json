@@ -1,0 +1,12 @@
+{
+  "theorem": "N>=20; N*delta<=1/100; 6*N*(N-1)*delta<=4*(s-1)",
+  "boxes": 409,
+  "passed": 409,
+  "failed_indices": [],
+  "degrees": 60,
+  "subdivisions": 0,
+  "minimum_epsilon_margin": "3/128",
+  "minimum_gap_margin": "36545017728203/1125899906842624",
+  "closed_degree_moment_coverage": true,
+  "original_source_sha256": "26cb32a931a140aff193177acf047b65742f0f1b6cb73ee84c186dca3797282a"
+}

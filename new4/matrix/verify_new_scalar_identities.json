@@ -1,0 +1,27 @@
+{
+  "status": "ALL_EXACT_IDENTITIES_VERIFIED",
+  "checks": [
+    "log third derivative",
+    "resolvent third derivative",
+    "log second derivative",
+    "resolvent second derivative",
+    "log curvature derivative",
+    "resolvent curvature derivative",
+    "joint third derivative",
+    "joint critical-point numerator",
+    "joint lower critical endpoint",
+    "joint upper critical endpoint",
+    "joint positive test value",
+    "positive rationalization denominator",
+    "log correction constant",
+    "resolvent correction constant",
+    "canonical weighted variance derivative",
+    "finite reference first moment",
+    "finite reference second moment",
+    "panel first derivative",
+    "panel second derivative"
+  ],
+  "sympy_version": "1.14.0",
+  "source_sha256": "3e6ca2e57c59e8aade138cee493db6341cae3df85134e11caf29fbf8749e478c",
+  "scope": "Exact symbolic identities used by the new general moment bounds.\n\nThis checks identities, critical points, and endpoint signs. The compactness,\nKKT, convexity, and closed-cover arguments are mathematical proofs given in\nthe companion TeX files; this script does not purport to automate them.\n"
+}

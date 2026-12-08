@@ -1,0 +1,1116 @@
+{
+  "polynomial_degrees": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80
+  ],
+  "direct_degree_ledgers": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    39
+  ],
+  "ledger_types": {
+    "geometry_direct": 18,
+    "geometry_combined": 42
+  },
+  "native_rectangles_checked": 12874,
+  "geometric_nodes": 108873,
+  "primitive_rule_occurrences": 89472,
+  "degree_records": [
+    {
+      "N": 20,
+      "target": "1",
+      "native_rectangles": 177,
+      "proof_nodes": 177,
+      "primitive_rules": 177,
+      "evidence": "geometry_direct",
+      "n": 21,
+      "rectangle_evidence": {
+        "direct": 177
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 177,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 21,
+      "target": "1",
+      "native_rectangles": 183,
+      "proof_nodes": 183,
+      "primitive_rules": 183,
+      "evidence": "geometry_direct",
+      "n": 22,
+      "rectangle_evidence": {
+        "direct": 183
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 183,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 22,
+      "target": "1",
+      "native_rectangles": 186,
+      "proof_nodes": 186,
+      "primitive_rules": 186,
+      "evidence": "geometry_direct",
+      "n": 23,
+      "rectangle_evidence": {
+        "direct": 186
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 186,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 23,
+      "target": "1",
+      "native_rectangles": 189,
+      "proof_nodes": 189,
+      "primitive_rules": 189,
+      "evidence": "geometry_direct",
+      "n": 24,
+      "rectangle_evidence": {
+        "direct": 189
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 189,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 24,
+      "target": "1",
+      "native_rectangles": 189,
+      "proof_nodes": 189,
+      "primitive_rules": 189,
+      "evidence": "geometry_direct",
+      "n": 25,
+      "rectangle_evidence": {
+        "direct": 189
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 189,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 25,
+      "target": "1",
+      "native_rectangles": 193,
+      "proof_nodes": 193,
+      "primitive_rules": 193,
+      "evidence": "geometry_direct",
+      "n": 26,
+      "rectangle_evidence": {
+        "direct": 193
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 193,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 26,
+      "target": "1",
+      "native_rectangles": 195,
+      "proof_nodes": 195,
+      "primitive_rules": 195,
+      "evidence": "geometry_direct",
+      "n": 27,
+      "rectangle_evidence": {
+        "direct": 195
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 195,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 27,
+      "target": "1",
+      "native_rectangles": 197,
+      "proof_nodes": 197,
+      "primitive_rules": 197,
+      "evidence": "geometry_direct",
+      "n": 28,
+      "rectangle_evidence": {
+        "direct": 197
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 197,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 28,
+      "target": "1",
+      "native_rectangles": 199,
+      "proof_nodes": 199,
+      "primitive_rules": 199,
+      "evidence": "geometry_direct",
+      "n": 29,
+      "rectangle_evidence": {
+        "direct": 199
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 199,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 29,
+      "target": "1",
+      "native_rectangles": 201,
+      "proof_nodes": 201,
+      "primitive_rules": 201,
+      "evidence": "geometry_direct",
+      "n": 30,
+      "rectangle_evidence": {
+        "direct": 201
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 201,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 30,
+      "target": "1",
+      "native_rectangles": 203,
+      "proof_nodes": 205,
+      "primitive_rules": 205,
+      "evidence": "geometry_direct",
+      "n": 31,
+      "rectangle_evidence": {
+        "direct": 203
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 205,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 31,
+      "target": "1",
+      "native_rectangles": 205,
+      "proof_nodes": 208,
+      "primitive_rules": 208,
+      "evidence": "geometry_direct",
+      "n": 32,
+      "rectangle_evidence": {
+        "direct": 205
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 208,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 32,
+      "target": "1",
+      "native_rectangles": 205,
+      "proof_nodes": 208,
+      "primitive_rules": 208,
+      "evidence": "geometry_direct",
+      "n": 33,
+      "rectangle_evidence": {
+        "direct": 205
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 208,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 33,
+      "target": "1",
+      "native_rectangles": 207,
+      "proof_nodes": 210,
+      "primitive_rules": 210,
+      "evidence": "geometry_direct",
+      "n": 34,
+      "rectangle_evidence": {
+        "direct": 207
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 210,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 34,
+      "target": "1",
+      "native_rectangles": 207,
+      "proof_nodes": 210,
+      "primitive_rules": 210,
+      "evidence": "geometry_direct",
+      "n": 35,
+      "rectangle_evidence": {
+        "direct": 207
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 210,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 35,
+      "target": "1",
+      "native_rectangles": 208,
+      "proof_nodes": 211,
+      "primitive_rules": 211,
+      "evidence": "geometry_direct",
+      "n": 36,
+      "rectangle_evidence": {
+        "direct": 208
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 211,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 36,
+      "target": "1",
+      "native_rectangles": 208,
+      "proof_nodes": 212,
+      "primitive_rules": 212,
+      "evidence": "geometry_direct",
+      "n": 37,
+      "rectangle_evidence": {
+        "direct": 208
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 212,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 37,
+      "target": "1",
+      "native_rectangles": 210,
+      "proof_nodes": 408,
+      "primitive_rules": 379,
+      "evidence": "geometry_combined",
+      "n": 38,
+      "rectangle_evidence": {
+        "direct": 202,
+        "modern": 8
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 408,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 38,
+      "target": "1",
+      "native_rectangles": 211,
+      "proof_nodes": 219,
+      "primitive_rules": 219,
+      "evidence": "geometry_direct",
+      "n": 39,
+      "rectangle_evidence": {
+        "direct": 211
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 219,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 39,
+      "target": "1",
+      "native_rectangles": 212,
+      "proof_nodes": 688,
+      "primitive_rules": 581,
+      "evidence": "geometry_combined",
+      "n": 40,
+      "rectangle_evidence": {
+        "direct": 203,
+        "modern": 9
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 688,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 40,
+      "target": "1",
+      "native_rectangles": 212,
+      "proof_nodes": 2851,
+      "primitive_rules": 2501,
+      "evidence": "geometry_combined",
+      "n": 41,
+      "rectangle_evidence": {
+        "direct": 85,
+        "modern": 127
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 2851,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 41,
+      "target": "1",
+      "native_rectangles": 212,
+      "proof_nodes": 883,
+      "primitive_rules": 737,
+      "evidence": "geometry_combined",
+      "n": 42,
+      "rectangle_evidence": {
+        "direct": 186,
+        "modern": 26
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 883,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 42,
+      "target": "1",
+      "native_rectangles": 213,
+      "proof_nodes": 852,
+      "primitive_rules": 700,
+      "evidence": "geometry_combined",
+      "n": 43,
+      "rectangle_evidence": {
+        "direct": 199,
+        "modern": 14
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 852,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 43,
+      "target": "1",
+      "native_rectangles": 213,
+      "proof_nodes": 1220,
+      "primitive_rules": 969,
+      "evidence": "geometry_combined",
+      "n": 44,
+      "rectangle_evidence": {
+        "direct": 183,
+        "modern": 30
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 1220,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 44,
+      "target": "1",
+      "native_rectangles": 215,
+      "proof_nodes": 733,
+      "primitive_rules": 579,
+      "evidence": "geometry_combined",
+      "n": 45,
+      "rectangle_evidence": {
+        "direct": 206,
+        "modern": 9
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 733,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 45,
+      "target": "1",
+      "native_rectangles": 214,
+      "proof_nodes": 553,
+      "primitive_rules": 515,
+      "evidence": "geometry_combined",
+      "n": 46,
+      "rectangle_evidence": {
+        "direct": 203,
+        "modern": 11
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 553,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 46,
+      "target": "1",
+      "native_rectangles": 215,
+      "proof_nodes": 2249,
+      "primitive_rules": 1945,
+      "evidence": "geometry_combined",
+      "n": 47,
+      "rectangle_evidence": {
+        "direct": 111,
+        "modern": 104
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 2249,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 47,
+      "target": "1",
+      "native_rectangles": 215,
+      "proof_nodes": 2717,
+      "primitive_rules": 2338,
+      "evidence": "geometry_combined",
+      "n": 48,
+      "rectangle_evidence": {
+        "direct": 81,
+        "modern": 134
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 2717,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 48,
+      "target": "1",
+      "native_rectangles": 216,
+      "proof_nodes": 2918,
+      "primitive_rules": 2513,
+      "evidence": "geometry_combined",
+      "n": 49,
+      "rectangle_evidence": {
+        "direct": 82,
+        "modern": 134
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 2918,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 49,
+      "target": "1",
+      "native_rectangles": 216,
+      "proof_nodes": 3117,
+      "primitive_rules": 2663,
+      "evidence": "geometry_combined",
+      "n": 50,
+      "rectangle_evidence": {
+        "direct": 71,
+        "modern": 145
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 3117,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 50,
+      "target": "1",
+      "native_rectangles": 216,
+      "proof_nodes": 2954,
+      "primitive_rules": 2533,
+      "evidence": "geometry_combined",
+      "n": 51,
+      "rectangle_evidence": {
+        "direct": 80,
+        "modern": 136
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 2954,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 51,
+      "target": "1",
+      "native_rectangles": 216,
+      "proof_nodes": 3073,
+      "primitive_rules": 2637,
+      "evidence": "geometry_combined",
+      "n": 52,
+      "rectangle_evidence": {
+        "direct": 78,
+        "modern": 138
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 3073,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 52,
+      "target": "1",
+      "native_rectangles": 216,
+      "proof_nodes": 2944,
+      "primitive_rules": 2411,
+      "evidence": "geometry_combined",
+      "n": 53,
+      "rectangle_evidence": {
+        "direct": 69,
+        "modern": 147
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 2944,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 53,
+      "target": "1",
+      "native_rectangles": 219,
+      "proof_nodes": 3052,
+      "primitive_rules": 2440,
+      "evidence": "geometry_combined",
+      "n": 54,
+      "rectangle_evidence": {
+        "direct": 76,
+        "modern": 143
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 3052,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 54,
+      "target": "1",
+      "native_rectangles": 218,
+      "proof_nodes": 507,
+      "primitive_rules": 375,
+      "evidence": "geometry_combined",
+      "n": 55,
+      "rectangle_evidence": {
+        "direct": 194,
+        "modern": 24
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 507,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 55,
+      "target": "1",
+      "native_rectangles": 219,
+      "proof_nodes": 2346,
+      "primitive_rules": 1788,
+      "evidence": "geometry_combined",
+      "n": 56,
+      "rectangle_evidence": {
+        "direct": 83,
+        "modern": 136
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 2346,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 56,
+      "target": "1",
+      "native_rectangles": 219,
+      "proof_nodes": 2256,
+      "primitive_rules": 1689,
+      "evidence": "geometry_combined",
+      "n": 57,
+      "rectangle_evidence": {
+        "direct": 76,
+        "modern": 143
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 2256,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 57,
+      "target": "1",
+      "native_rectangles": 220,
+      "proof_nodes": 1955,
+      "primitive_rules": 1570,
+      "evidence": "geometry_combined",
+      "n": 58,
+      "rectangle_evidence": {
+        "direct": 72,
+        "modern": 148
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 1955,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 58,
+      "target": "1",
+      "native_rectangles": 220,
+      "proof_nodes": 2728,
+      "primitive_rules": 2273,
+      "evidence": "geometry_combined",
+      "n": 59,
+      "rectangle_evidence": {
+        "direct": 69,
+        "modern": 151
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 2728,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 59,
+      "target": "1",
+      "native_rectangles": 222,
+      "proof_nodes": 2388,
+      "primitive_rules": 1773,
+      "evidence": "geometry_combined",
+      "n": 60,
+      "rectangle_evidence": {
+        "direct": 73,
+        "modern": 149
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 2388,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 60,
+      "target": "1",
+      "native_rectangles": 223,
+      "proof_nodes": 2801,
+      "primitive_rules": 2160,
+      "evidence": "geometry_combined",
+      "n": 61,
+      "rectangle_evidence": {
+        "direct": 76,
+        "modern": 147
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 2801,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 61,
+      "target": "1",
+      "native_rectangles": 222,
+      "proof_nodes": 3191,
+      "primitive_rules": 2342,
+      "evidence": "geometry_combined",
+      "n": 62,
+      "rectangle_evidence": {
+        "direct": 76,
+        "modern": 146
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 3191,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 62,
+      "target": "1",
+      "native_rectangles": 224,
+      "proof_nodes": 2031,
+      "primitive_rules": 1656,
+      "evidence": "geometry_combined",
+      "n": 63,
+      "rectangle_evidence": {
+        "direct": 81,
+        "modern": 143
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 2031,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 63,
+      "target": "1",
+      "native_rectangles": 225,
+      "proof_nodes": 2671,
+      "primitive_rules": 2175,
+      "evidence": "geometry_combined",
+      "n": 64,
+      "rectangle_evidence": {
+        "direct": 73,
+        "modern": 152
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 2671,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 64,
+      "target": "1",
+      "native_rectangles": 226,
+      "proof_nodes": 2972,
+      "primitive_rules": 2503,
+      "evidence": "geometry_combined",
+      "n": 65,
+      "rectangle_evidence": {
+        "direct": 71,
+        "modern": 155
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 2972,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 65,
+      "target": "1",
+      "native_rectangles": 227,
+      "proof_nodes": 2516,
+      "primitive_rules": 2115,
+      "evidence": "geometry_combined",
+      "n": 66,
+      "rectangle_evidence": {
+        "direct": 79,
+        "modern": 148
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 2516,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 66,
+      "target": "1",
+      "native_rectangles": 226,
+      "proof_nodes": 2788,
+      "primitive_rules": 2317,
+      "evidence": "geometry_combined",
+      "n": 67,
+      "rectangle_evidence": {
+        "direct": 79,
+        "modern": 147
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 2788,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 67,
+      "target": "1",
+      "native_rectangles": 227,
+      "proof_nodes": 3096,
+      "primitive_rules": 2503,
+      "evidence": "geometry_combined",
+      "n": 68,
+      "rectangle_evidence": {
+        "direct": 76,
+        "modern": 151
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 3096,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 68,
+      "target": "1",
+      "native_rectangles": 229,
+      "proof_nodes": 2544,
+      "primitive_rules": 1985,
+      "evidence": "geometry_combined",
+      "n": 69,
+      "rectangle_evidence": {
+        "direct": 76,
+        "modern": 153
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 2544,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 69,
+      "target": "1",
+      "native_rectangles": 230,
+      "proof_nodes": 3003,
+      "primitive_rules": 2360,
+      "evidence": "geometry_combined",
+      "n": 70,
+      "rectangle_evidence": {
+        "direct": 76,
+        "modern": 154
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 3003,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 70,
+      "target": "1",
+      "native_rectangles": 230,
+      "proof_nodes": 2162,
+      "primitive_rules": 1675,
+      "evidence": "geometry_combined",
+      "n": 71,
+      "rectangle_evidence": {
+        "direct": 130,
+        "modern": 100
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 2162,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 71,
+      "target": "1",
+      "native_rectangles": 230,
+      "proof_nodes": 3260,
+      "primitive_rules": 2555,
+      "evidence": "geometry_combined",
+      "n": 72,
+      "rectangle_evidence": {
+        "direct": 77,
+        "modern": 153
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 3260,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 72,
+      "target": "1",
+      "native_rectangles": 230,
+      "proof_nodes": 3550,
+      "primitive_rules": 2911,
+      "evidence": "geometry_combined",
+      "n": 73,
+      "rectangle_evidence": {
+        "direct": 72,
+        "modern": 158
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 3550,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 73,
+      "target": "1",
+      "native_rectangles": 230,
+      "proof_nodes": 3557,
+      "primitive_rules": 2875,
+      "evidence": "geometry_combined",
+      "n": 74,
+      "rectangle_evidence": {
+        "direct": 72,
+        "modern": 158
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 3557,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 74,
+      "target": "1",
+      "native_rectangles": 231,
+      "proof_nodes": 3701,
+      "primitive_rules": 2994,
+      "evidence": "geometry_combined",
+      "n": 75,
+      "rectangle_evidence": {
+        "direct": 69,
+        "modern": 162
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 3701,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 75,
+      "target": "1",
+      "native_rectangles": 231,
+      "proof_nodes": 3514,
+      "primitive_rules": 2867,
+      "evidence": "geometry_combined",
+      "n": 76,
+      "rectangle_evidence": {
+        "direct": 77,
+        "modern": 154
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 3514,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 76,
+      "target": "1",
+      "native_rectangles": 231,
+      "proof_nodes": 3795,
+      "primitive_rules": 3140,
+      "evidence": "geometry_combined",
+      "n": 77,
+      "rectangle_evidence": {
+        "direct": 74,
+        "modern": 157
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 3795,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 77,
+      "target": "1",
+      "native_rectangles": 231,
+      "proof_nodes": 3734,
+      "primitive_rules": 3070,
+      "evidence": "geometry_combined",
+      "n": 78,
+      "rectangle_evidence": {
+        "direct": 78,
+        "modern": 153
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 3734,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 78,
+      "target": "1",
+      "native_rectangles": 230,
+      "proof_nodes": 3577,
+      "primitive_rules": 2939,
+      "evidence": "geometry_combined",
+      "n": 79,
+      "rectangle_evidence": {
+        "direct": 74,
+        "modern": 156
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 3577,
+      "all_current_arithmetic": true
+    },
+    {
+      "N": 79,
+      "target": "1",
+      "native_rectangles": 230,
+      "proof_nodes": 3426,
+      "primitive_rules": 2829,
+      "evidence": "geometry_combined",
+      "n": 80,
+      "rectangle_evidence": {
+        "direct": 78,
+        "modern": 152
+      },
+      "legacy_primitive_rules": 0,
+      "fully_replayable_subtrees": 3426,
+      "all_current_arithmetic": true
+    }
+  ],
+  "arithmetic_evidence_by_rectangle": {
+    "direct": 7809,
+    "modern": 5065
+  },
+  "all_current_arithmetic_degrees": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80
+  ],
+  "arithmetic_configuration_crosscheck": {
+    "degrees": 60,
+    "configurations": 57,
+    "recomputed": 133,
+    "arithmetic_nodes": 1002,
+    "inventory": "39b98fd14731700e38e8f36e494a149c0b7948ebb0474ae5297a0e420cd9bef5",
+    "version": "c4d17c8e350e91d12d547e9d54361c89efe4df2f6c23417c835e031a27d570ae"
+  },
+  "arithmetic_generation": {
+    "primitive_occurrences": 89472,
+    "distinct_claims_by_source": 46551,
+    "source_lines": 45901,
+    "source_files": 243,
+    "unmatched": 0
+  }
+}

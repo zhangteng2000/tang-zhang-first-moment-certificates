@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "new_general_domain": "Exact reciprocal sum N; N>=250, 11/12<=a<1, E>(16/5)log N+1.",
+  "source_files": {
+    "supplement/arguments/chord.html": "eea3da2c6f55454825d219b11006e8281c87bca2e43f9047ddf94d977523bb0e",
+    "supplement/arguments/compact-large.html": "592138185458163820d6456d9f5c0ef01ed17ec5414ed201d94d60b0aa3d149e",
+    "supplement/arguments/boundary-large.html": "3ed17437601f6e7392f708df659d4eff1e44f6f5cc9df80779c8bd36b29054b4",
+    "supplement/arguments/boundary-500.html": "363528982a09074c56f5039561c598232dc27556d3c5b84ca2704a8390b1847c",
+    "supplement/arguments/boundary-300.html": "7bbeb5d30c880ae2ebf4357f0131002fa85fc5805a4b73d5a522f994cb7ef2c9",
+    "supplement/arguments/boundary-250.html": "883dea4e2dda5d87b8e0a3264fc9f61dc7f7487417dad1818d928adb58e45f9b",
+    "supplement/arguments/boundary-seam.html": "40750f73dbad9cd5cdcef35847c667bdcb0bfdbebd952415e7682fb154314151",
+    "supplement/CERTIFICATES.html": "bbb90472187b8ec5109643b1de95022767180dc0ed746d57bf3d7829d32c45f3"
+  },
+  "notation_provenance": {
+    "source": "supplement/arguments/chord.html, opening paragraph",
+    "source_definitions": "H^2=sum r_i^2; A=aH; T=sum q_i; s_i=q_i/H; v_i=|s_i|^2; d_i=(r_i-1)/A; D^2=sum d_i^2; gamma_i=d_i+Re s_i; sigma=sum gamma_i; sum d_i=0 under sum r_i=N.",
+    "identification": "sigma=Re T/H because sum d_i=0; a^2D^2=1-N/H^2. Therefore these are exactly the H,A,D,sigma used in the new lemma. In the main mean notation H^2=N s, sigma=N x/H.",
+    "envelope_provenance": "chord.html, Radial mass and signed angular loss: single-deletion Gaussian upper and convex weighted reciprocal identity. compact-large.html, Small product and real drift: collective weighted radial/entropy tails. The new proof uses these exact identities, with no numerical approximation of critical points."
+  },
+  "full_preliminary_block_replacements": [
+    {
+      "source": "supplement/arguments/boundary-large.html",
+      "domain": "N>=1000, .998<=a<1, E>E0",
+      "begin": "Thus P<e^(−E₀). Write A=aH, D²=(1−N/H²)/a² and σ=Re(T_all/H).",
+      "end": "We conclude σ<4, H>117 and D>.965.",
+      "replacement": "Use the new lemma for D>=.4 and sigma<4, then retain H>117 and D>.965 as direct consequences of the disk sum and the original a,N floors.",
+      "retained": "The subsequent telescoping lower bound sigma>.001H/N, all angular coefficient and spike arguments."
+    },
+    {
+      "source": "supplement/arguments/boundary-300.html#section-4",
+      "domain": "300<=N<=500, .925<=a<1, E>E0",
+      "begin": "Now E>E₀≥19.252. If D<.4",
+      "end": "This excludes σ≥4.",
+      "replacement": "Apply the single uniform drift lemma.",
+      "retained": "The immediate D>.707 consequence of D²>1−8/A and A>.925sqrt(300), the weaker usable D>.65, every subsidiary D-to-sigma table and later angular/spike argument."
+    },
+    {
+      "source": "supplement/arguments/boundary-250.html",
+      "domain": "250<=N<=300, .96<=a<1, E>E0",
+      "begin": "Now E>E₀≥18.668. If D<.4",
+      "end": "Hence σ<4 and D≥sqrt(1−8/A)>.687.",
+      "replacement": "Apply the uniform drift lemma and retain D>.687 from A>=.96sqrt(250).",
+      "retained": "The 21-row strengthened drift table, three refinements, density lower bounds, all angular/spike arguments."
+    },
+    {
+      "source": "supplement/arguments/boundary-seam.html",
+      "domain": "250<=N<=300, .925<=a<=.96, E>E0",
+      "begin": "In the small-product drift deductions, A≥.925sqrt(250), and A>17.55 for D≥.6.",
+      "end": "Hence σ<4 and D>.673.",
+      "replacement": "Apply the uniform drift lemma; the D>.673 consequence uses A>=.925sqrt(250).",
+      "retained": "Subsequent H>20, DH>13.48, lower drift, residual margins, angular and dominant-radius comparisons."
+    }
+  ],
+  "excluded_full_block_claims": "The original compact-large and boundary-500 drift sections include a<11/12. The lemma applies to their high-radius portions, but it does not replace either complete section, so those sections should be retained to avoid an extra split.",
+  "scope_inclusion": "Each fully replaced domain has N>=250 and a>=.925=37/40>11/12. The entropy threshold equals E0 exactly. All use the exact normalization sum r_i=N.",
+  "main_insert": "research_round3/analytic/outer_small_product_drift_insert.tex",
+  "full_proof": "research_round3/analytic/uniform_outer_small_product_drift.tex",
+  "checker": "research_round3/analytic/verify_outer_small_product_drift.py"
+}

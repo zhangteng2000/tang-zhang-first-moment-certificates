@@ -1,0 +1,158 @@
+[
+  {
+    "index": 10,
+    "record_sha256": "82c6352032696f90085a05d894b18b651708448d0550492ded2c36f7072bf117",
+    "used": [
+      {
+        "N": 32,
+        "rule_index": 206,
+        "ledger_file": "geometry_dags/32.json",
+        "ledger_sha256": "e4a76edf9b8ad56db0ba331413860f4ef4ce1af17837ec1f7c199a3366b6d9a7",
+        "record_path": "/record"
+      }
+    ]
+  },
+  {
+    "index": 11,
+    "record_sha256": "5aa27128e25c223528bb0dce6a962c5113371c113fda0bf1323300de1bf7b1a9",
+    "used": [
+      {
+        "N": 33,
+        "rule_index": 208,
+        "ledger_file": "geometry_dags/33.json",
+        "ledger_sha256": "65920b69635c001499b7a5d068afb36354af0a9dd05f68438af5c5ca2479b314",
+        "record_path": "/record"
+      }
+    ]
+  },
+  {
+    "index": 12,
+    "record_sha256": "d37f522cd54bbf23ebc6e4e796e76ad9e953474d25ba629b3c3b38174f76b539",
+    "used": [
+      {
+        "N": 34,
+        "rule_index": 208,
+        "ledger_file": "geometry_dags/34.json",
+        "ledger_sha256": "0cf1e97b7e01aaeb1fb53db0506bfd42d1cf12484443ca5e11de33a955a52bbf",
+        "record_path": "/record"
+      }
+    ]
+  },
+  {
+    "index": 13,
+    "record_sha256": "36c46c9126714fdc9c9269a398463b277f334c9f38298ab790827c562b983ab3",
+    "used": [
+      {
+        "N": 35,
+        "rule_index": 209,
+        "ledger_file": "geometry_dags/35.json",
+        "ledger_sha256": "5c81f0d85f7b0dbd90320989ee95ade3704f339ee9b18324e3959a697056c905",
+        "record_path": "/record"
+      }
+    ]
+  },
+  {
+    "index": 14,
+    "record_sha256": "f19c08c23c834910748bd23ce3a06b5d55ecf36caed2c2a2621c677cfa0e6ea7",
+    "used": [
+      {
+        "N": 36,
+        "rule_index": 210,
+        "ledger_file": "geometry_dags/36.json",
+        "ledger_sha256": "a561533973204f98379d9cb4dfa1f9b8381a05894718af6a3ef89c442065d4df",
+        "record_path": "/record"
+      }
+    ]
+  },
+  {
+    "index": 15,
+    "record_sha256": "b17ca8bc9190e7f8fea916b69ae1559267f6bc14ec276c9685750d283d31d05f",
+    "used": [
+      {
+        "N": 37,
+        "rule_index": 377,
+        "ledger_file": "geometry_dags/37.json",
+        "ledger_sha256": "efede6b892a7561cebf3c4e5de56d8e5997b60ab1a9942ec973a780f38289a09",
+        "record_path": "/record"
+      }
+    ]
+  },
+  {
+    "index": 16,
+    "record_sha256": "536acd6bf7f1d944808600b9584f2b2068773c223573a06b7d32d36366108623",
+    "used": [
+      {
+        "N": 38,
+        "rule_index": 217,
+        "ledger_file": "geometry_dags/38.json",
+        "ledger_sha256": "fa4ea5e935cf2bd8175ff4e491e33ef295b24d7e8499dbb36eed9c723e8064e9",
+        "record_path": "/record"
+      }
+    ]
+  },
+  {
+    "index": 54,
+    "record_sha256": "30233908f6c8828593ef289560ebf7c0e527905f2bfbac1ae624d5fb18a6a833",
+    "used": [
+      {
+        "N": 54,
+        "rule_index": 374,
+        "ledger_file": "geometry_dags/54.json",
+        "ledger_sha256": "7ddd55e3a2f35ddad41c5a8ed174ddf61c532ea836dd1161039c353aa1c606a4",
+        "record_path": "/record"
+      }
+    ]
+  },
+  {
+    "index": 58,
+    "record_sha256": "502f4d904180dfde093d4bc833c64c97adcb1a071dab1e5888493a3ba9913f22",
+    "used": [
+      {
+        "N": 57,
+        "rule_index": 1568,
+        "ledger_file": "geometry_dags/57.json",
+        "ledger_sha256": "4e415c32be82a20a0b7ecf3aa9873bca631e937bfb123ad3d8fd1b1355c272e3",
+        "record_path": "/record"
+      }
+    ]
+  },
+  {
+    "index": 83,
+    "record_sha256": "180ec7f356aacc02c9a7645b0ba9c1c9150009db4768ec1fdb2583e60091d873",
+    "used": [
+      {
+        "N": 66,
+        "rule_index": 2315,
+        "ledger_file": "geometry_dags/66.json",
+        "ledger_sha256": "c5e2fa1e82f68ef965654f73fd6b335f9ebaa9ee1cc97279090eebcc66f64647",
+        "record_path": "/record"
+      }
+    ]
+  },
+  {
+    "index": 94,
+    "record_sha256": "95566eb74c41d9d89bb76cb3aec046714c4ade9ba37f5f97934cbd3c4c73ff0c",
+    "used": [
+      {
+        "N": 69,
+        "rule_index": 2358,
+        "ledger_file": "geometry_dags/69.json",
+        "ledger_sha256": "3dfedde67757c9b6c6607b120dea6bf6e45609c7893243f5ad761c5712a66b77",
+        "record_path": "/record"
+      }
+    ]
+  },
+  {
+    "index": 95,
+    "record_sha256": "110a1e2a4375cb10563821f087eafef0bb4a9f10df9eedb3f355dd6478fd928b",
+    "used": [
+      {
+        "N": 70,
+        "rule_index": 1673,
+        "ledger_file": "geometry_dags/70.json",
+        "ledger_sha256": "4c6cabfcfe990d747e67b1a55c9f136629c136b0e2ab7921a42b507b5511ee72",
+        "record_path": "/record"
+      }
+    ]
+  }
+]

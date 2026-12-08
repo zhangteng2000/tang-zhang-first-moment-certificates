@@ -1,0 +1,94 @@
+{
+  "id": "8cbb6bb11119881bd1f9e44df9a4eab73f8c8095f7c08a2c92f52d0c9077dc76",
+  "families": [
+    "middle",
+    "lp_direct"
+  ],
+  "record": {
+    "root": [
+      50,
+      50,
+      0.9140625,
+      0.91796875,
+      1.1753835458829194,
+      11.17224566120936,
+      0.3253709346137587,
+      1.0
+    ],
+    "band": [
+      50,
+      50
+    ],
+    "settings": {
+      "algorithm": "adaptive-proof-2",
+      "target": [
+        1,
+        1
+      ],
+      "depth": 4,
+      "libraries": {
+        "tag_contact2.dll": "1d561427980f979c2c6cf493b0a3d4165b53bcf0cef9b7bb4289bd69f62789b4",
+        "scalar_fast.dll": "c4c8dfa7405e0b7d7791eb569e18c9341ab3446d7625d1b2e97a68ea5c0de689"
+      }
+    },
+    "certified": true,
+    "pending": [],
+    "methods": {
+      "direct tagged derivative": 8,
+      "middle integral": 1,
+      "radial cancellation": 1
+    },
+    "nodes": 21
+  },
+  "root": [
+    50,
+    50,
+    0.9140625,
+    0.91796875,
+    1.1753835458829194,
+    11.17224566120936,
+    0.3253709346137587,
+    1.0
+  ],
+  "root_hex": [
+    50,
+    50,
+    "0x1.d400000000000p-1",
+    "0x1.d600000000000p-1",
+    "0x1.2ce5efa1d2db0p+0",
+    "0x1.6583095538b50p+3",
+    "0x1.4d2e09ccf0b07p-2",
+    "0x1.0000000000000p+0"
+  ],
+  "physical_root": {
+    "box_rational": [
+      "50",
+      "50",
+      "117/128",
+      "235/256",
+      "330841056203483/281474976710656",
+      "393088448411829/35184372088832",
+      "5861361679534855/18014398509481984",
+      "1"
+    ],
+    "Q_rational": [
+      "0",
+      "281474976710656/330841056203483"
+    ],
+    "Q_empty": false
+  },
+  "actual_DAG_degrees": [
+    50
+  ],
+  "top_level": true,
+  "embedded_in": [],
+  "source_locations": [
+    {
+      "source": "layers1208/s2.jsonl",
+      "line": 46,
+      "source_sha256": "5499d1e57caf938510c772d5dbfdcafd307e9a6ba5526f66640be2a7cae45dde",
+      "selected_row_sha256": "4e379e8ff33c254535cc1353be3b2b2dbe535b4e93e66f4ee2164d9b698fcd01"
+    }
+  ],
+  "DAG_application_count": 1
+}

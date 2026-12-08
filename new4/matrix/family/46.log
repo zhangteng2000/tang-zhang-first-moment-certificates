@@ -1,0 +1,23 @@
+job 1 nodes 1 pending 0 total 1 leaves 1 worst 0.11973136408900117 depth 0 seconds 0.00078831099999999998
+job 2 nodes 1 pending 0 total 2 leaves 2 worst 0.28544627719499871 depth 0 seconds 0.0012010549999999999
+job 3 nodes 1 pending 0 total 3 leaves 3 worst 0.28544627719499871 depth 0 seconds 0.0014678079999999999
+job 4 nodes 1 pending 0 total 4 leaves 4 worst 0.62216342699589888 depth 0 seconds 0.001722403
+job 5 nodes 1 pending 0 total 5 leaves 5 worst 0.76445938731603724 depth 0 seconds 0.002075637
+job 6 nodes 1 pending 0 total 6 leaves 6 worst 0.76445938731603724 depth 0 seconds 0.0023625199999999999
+job 7 nodes 1 pending 0 total 7 leaves 7 worst 0.76445938731603724 depth 0 seconds 0.0026173450000000001
+job 8 nodes 1 pending 0 total 8 leaves 8 worst 0.76445938731603724 depth 0 seconds 0.0028687349999999999
+job 9 nodes 1 pending 0 total 9 leaves 9 worst 0.76445938731603724 depth 0 seconds 0.0031977619999999998
+job 10 nodes 1 pending 0 total 10 leaves 10 worst 0.91659094263685992 depth 0 seconds 0.0040907410000000002
+job 11 nodes 1 pending 0 total 11 leaves 11 worst 0.93757800477011743 depth 0 seconds 0.0043869089999999996
+job 12 nodes 1 pending 0 total 12 leaves 12 worst 0.94247741422715192 depth 0 seconds 0.0046409529999999997
+job 13 nodes 63 pending 0 total 75 leaves 44 worst 0.99754059214096469 depth 5 seconds 0.101080068
+job 14 nodes 377 pending 0 total 452 leaves 233 worst 0.99861614784136776 depth 8 seconds 0.75455611300000003
+job 15 nodes 551 pending 0 total 1003 leaves 509 worst 0.99999868113178991 depth 9 seconds 3.2300308480000002
+job 16 nodes 1321 pending 0 total 2324 leaves 1170 worst 0.99999868113178991 depth 11 seconds 6.8108016769999997
+job 17 nodes 381 pending 0 total 2705 leaves 1361 worst 0.99999868113178991 depth 11 seconds 8.2751635649999997
+job 18 nodes 945 pending 0 total 3650 leaves 1834 worst 0.99999868113178991 depth 12 seconds 11.290692644
+job 19 nodes 1169 pending 0 total 4819 leaves 2419 worst 0.99999868113178991 depth 12 seconds 15.450534326
+job 20 nodes 1469 pending 0 total 6288 leaves 3154 worst 0.99999868113178991 depth 13 seconds 19.601505093
+job 21 nodes 2187 pending 0 total 8475 leaves 4248 worst 0.99999868113178991 depth 15 seconds 26.190948528
+job 22 nodes 67 pending 0 total 8542 leaves 4282 worst 0.99999868113178991 depth 15 seconds 26.580982918
+FINAL N 46 jobs 22 nodes 8542 leaves 4282 pending 0 worst 0.99999868113178991

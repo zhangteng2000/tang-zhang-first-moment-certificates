@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "arithmetic": "exact rational arithmetic and exact polynomial remainder",
+  "kappa_factorization_remainder": "0",
+  "Z_factorization_remainder": "0",
+  "rows": [
+    {
+      "minimum_N": 200,
+      "maximum_e": "1/99",
+      "strict_t_upper_bound": "1/80",
+      "t_square_margin": "16667/4202668800",
+      "kappa_lower_bound": "45962/23937",
+      "target": "19/10",
+      "target_margin": "4817/239370"
+    },
+    {
+      "minimum_N": 100,
+      "maximum_e": "3/197",
+      "strict_t_upper_bound": "1/50",
+      "t_square_margin": "169709/9799272500",
+      "kappa_lower_bound": "920918/492303",
+      "target": "37/20",
+      "target_margin": "203149/9846060"
+    },
+    {
+      "minimum_N": 50,
+      "maximum_e": "1/44",
+      "strict_t_upper_bound": "1/32",
+      "t_square_margin": "91/6319104",
+      "kappa_lower_bound": "63597/35464",
+      "target": "7/4",
+      "target_margin": "1535/35464"
+    }
+  ]
+}

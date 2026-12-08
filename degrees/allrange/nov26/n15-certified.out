@@ -1,0 +1,48 @@
+1/4 9/32 cells 57 pass 29 fails 0
+
+9/32 5/16 cells 83 pass 42 fails 0
+
+5/16 11/32 cells 159 pass 80 fails 0
+
+11/32 3/8 cells 269 pass 135 fails 0
+
+3/8 13/32 cells 399 pass 200 fails 0
+
+13/32 7/16 cells 543 pass 272 fails 0
+
+7/16 15/32 cells 691 pass 346 fails 0
+
+15/32 1/2 cells 925 pass 463 fails 0
+
+1/2 17/32 cells 1265 pass 633 fails 0
+
+17/32 9/16 cells 2067 pass 1034 fails 0
+
+9/16 19/32 cells 4067 pass 2034 fails 0
+
+19/32 5/8 cells 5793 pass 2897 fails 0
+
+5/8 21/32 cells 7183 pass 3592 fails 0
+
+21/32 11/16 cells 10091 pass 5046 fails 0
+
+11/16 23/32 cells 18141 pass 9071 fails 0
+
+23/32 3/4 cells 27201 pass 13601 fails 0
+
+3/4 25/32 cells 36981 pass 18491 fails 0
+
+25/32 13/16 cells 57507 pass 28754 fails 0
+
+13/16 27/32 cells 66001 pass 33001 fails 0
+
+27/32 7/8 cells 61671 pass 30836 fails 0
+
+7/8 29/32 cells 42151 pass 21076 fails 0
+
+29/32 15/16 cells 11559 pass 5780 fails 0
+
+15/16 31/32 cells 2747 pass 1374 fails 0
+
+31/32 1 cells 1503 pass 752 fails 0
+

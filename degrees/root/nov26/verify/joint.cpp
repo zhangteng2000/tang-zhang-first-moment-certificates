@@ -1,0 +1,174 @@
+#include <algorithm>
+#include <array>
+#include <cmath>
+#include <cstdio>
+#include <cstdlib>
+#include <limits>
+
+using std::max; using std::min;
+static double lo(double x){return x-(std::fabs(x)*2e-15+1e-80);}
+static double hi(double x){return x+(std::fabs(x)*2e-15+1e-80);}
+struct I {double l,h; I(double x=0):l(x),h(x){} I(double x,double y):l(x),h(y){}};
+static I dec(double x){return I(lo(x),hi(x));}
+static I operator+(I a,I b){return I(lo(a.l+b.l),hi(a.h+b.h));}
+static I operator-(I a,I b){return I(lo(a.l-b.h),hi(a.h-b.l));}
+static I operator*(I a,I b){double v[]={a.l*b.l,a.l*b.h,a.h*b.l,a.h*b.h};return I(lo(*std::min_element(v,v+4)),hi(*std::max_element(v,v+4)));}
+static I operator/(I a,I b){if(b.l<=0 && b.h>=0)std::abort();return a*I(lo(1/b.h),hi(1/b.l));}
+static I sq(I a){return I(a.l<=0 && a.h>=0?0:lo(min(a.l*a.l,a.h*a.h)),hi(max(a.l*a.l,a.h*a.h)));}
+static I root(I a){return I(lo(std::sqrt(max(0.,a.l))),hi(std::sqrt(max(0.,a.h))));}
+static I pos(I a){return I(max(0.,a.l),max(0.,a.h));}
+static I meet(I a,I b){return I(max(a.l,b.l),min(a.h,b.h));}
+static I minval(I a,I b){return I(min(a.l,b.l),min(a.h,b.h));}
+static I maxval(I a,I b){return I(max(a.l,b.l),max(a.h,b.h));}
+// Bounds for exp(-k/256) use (1-x/m)^m and (1+x/m)^(-m), m=2^20.
+constexpr int Mexp=256, last=72*Mexp;
+static std::array<I,last+1> tab;
+static void init_exp(){for(int i=0;i<=last;i++){I dx=I(i)/(Mexp*1048576.);I l=1-dx,h=1/(1+dx);for(int j=0;j<20;j++){l=sq(l);h=sq(h);}tab[i]=I(max(0.,l.l),min(1.,h.h));}}
+static I negexp(I x){ // exp(-max(x,0)); monotonic, positive.
+ double a=max(0.,x.l),b=max(0.,x.h);int k=a>=72?last:int(std::floor(a*Mexp));
+ int m=b>=72?last:int(std::ceil(b*Mexp));return I(b>72?0:tab[m].l,tab[k].h);}
+static I exp_cap(I exponent,I cap){ // upper only for min(exp(exponent),cap)
+ double u=cap.h;
+ if(exponent.h<=0)u=min(u,negexp(I(-exponent.h)).h);
+ else if(exponent.h<8)u=min(u,(1/negexp(I(exponent.h))).h);
+ return I(0,u);}
+
+struct Box { I a,b,d,q; }; // b=N^(-1/2); d^2 is the normalized chord variance.
+struct Data {
+ I a,b,d,q,be,H,A,P,R,sigma,ell,cost,neg,pair,pr,lg,peak,peak2; bool empty;
+ explicit Data(Box z):a(z.a),b(z.b),d(z.d),q(z.q){
+  empty=false; q=meet(q,I(max(0.,(1-sq(d)).l),1)); if(q.l>q.h){empty=true;return;}
+  be=1-sq(a*d);if(be.l<=0){std::abort();}
+  H=1/(b*root(be));A=a*H;ell=1/(1+a);I ad=A*d;
+  P=minval(1,(1+ad)*negexp(ad));R=minval(1,1/H+a*d);
+  // Largest certified lower multiple of 1/16 for log(1+N(1-a)).
+  I inv=1/(1+(1-a)/sq(b));
+  int il=0,ir=16*16;
+  while(ir-il>1){int m=(ir+il)/2;if(tab[m*16].l>=inv.h)il=m;else ir=m;}
+  I loglow=I(il)/16;lg=loglow;
+  sigma=maxval(A*q/2,maxval(A*(1-sq(d))/2+loglow/((1-sq(a))*A),loglow/((1+a)*A)));
+  cost=1/((1-a)*H);neg=pos(sq(d)-1+q);
+  peak=minval(d,(a/H+root(1/sq(H)+(1-sq(a))*neg))/(1-sq(a)));
+  R=minval(1,1/H+a*peak);
+  peak2=minval(peak,cost);
+  P=minval(P,negexp(sq(ad)/(2*(1+I(2)/3*peak*A))));
+  pair=pos(1-sq(R));pr=a*P;
+ }
+};
+static int panels=64;
+struct Node { I u,t,len,cap,base,loggauss,prod,gaussfull; };
+static double first(const Data& z,I end,I mean,int mode,double center=0){
+ // mode=0 whole segment; 1 small centroid (mean is cutoff); 2 shifted.
+ I extra=0, endP;
+ if(mode==1){I v=pos(1-2*mean-(1+z.a)*(3+z.a)*sq(z.d)/z.be);
+  extra=z.ell*z.be*sq(z.A)*v/2;}
+ I scaled=z.A*end;
+ I endcap=(1+z.d*scaled)*negexp(z.d*scaled);
+ endP=exp_cap(-1*z.sigma*scaled+sq(scaled)/2,endcap);
+ if(mode!=2)endP=minval(endP,z.P);
+ if(mode==1)endP=minval(endP,negexp(extra));
+ I endang=scaled*z.A*pos(1-end)*z.q/(2*sq(1+z.peak2*scaled));
+ endP=minval(endP,endcap*negexp(endang));
+ endP=minval(endP,negexp((I(8)/9)*z.lg*sq(end)+endang));
+ if(mode!=2)endP=minval(endP,negexp((I(8)/9)*z.lg));
+ I total=endP+end*z.pr;
+ if(center>0)total=total+center*end*z.a*z.H*sq(z.b)*z.P;
+ for(int i=0;i<panels;i++){
+  // Panels have endpoints end*(i/panels)^2; t times dt integrated exactly.
+  I left=sq(I(i)/panels),right=sq(I(i+1)/panels);
+  I u=end*I(left.l,right.h),t=z.A*u;
+  I cap=(1+z.d*t)*negexp(z.d*t)/(1-u*z.a*z.ell);
+  if(mode==1)cap=exp_cap(u*(1-extra),cap);
+  I gauss=t*(-1*z.sigma+t/2)+minval(.5,t*z.R);
+  I k=t*z.A*pos(1-u)/(2*sq(1+z.peak2*t)),ang=k*pos(z.q-sq(z.cost));
+  I base=(1+z.d*t)*negexp(z.d*t), un=1-u*z.a*z.ell;
+  base=minval(base,negexp(sq(z.d*t)/(2*(1+I(2)/3*z.peak*t))));
+  cap=minval(cap,base/un*negexp(ang));
+  I flo=negexp((I(8)/9)*z.lg*sq(u));
+  cap=minval(cap, flo*exp_cap(u*z.a*z.ell,2)*negexp(ang));
+  I upper=exp_cap(gauss,cap);
+  if(center>0){
+   I whole=minval(base,flo)*negexp(k*z.q);
+   if(mode==1)whole=minval(whole,negexp(u*extra));
+   whole=exp_cap(t*(-1*z.sigma+t/2),whole);
+   I absct=root(sq(t-center));
+   total=total+scaled*(right-left)*absct*whole+sq(scaled)*(sq(right)-sq(left))/2*(t*z.R)*upper;
+   continue;
+  }
+  I den=1+z.peak*t;
+  I g=pos(t*(1-u)*z.sigma/sq(den));
+  I err=maxval(1-negexp(g),g/(1+g));
+  I V=minval(1,z.be+sq(z.a*(1-u)*z.d)/un);
+  I vt=pos(z.be+sq(z.a*(1-u)*z.d)/den-sq(z.cost)/un);
+  I loss=maxval(vt*(1-negexp(k*z.q)),z.pair/den*err);
+  upper=minval(upper,base*pos(V-loss));
+  upper=minval(upper,flo*exp_cap(u*z.a*z.ell,2)*pos(1-z.pair*err));
+  total=total+sq(scaled)*(sq(right)-sq(left))/2*upper;
+  if(total.h>1 && i==panels-1)break;
+ }
+ return total.h;
+}
+static double gap(const Data& z){
+ I total=0;
+ for(int i=0;i<panels;i++){
+  I left=sq(I(i)/panels),right=sq(I(i+1)/panels);
+  I u(left.l,right.h),t=z.A*u,one=pos(1-u),un=1-u*z.a*z.ell;
+  I Llo=negexp(sq(z.d*t)/(2*un));
+  I Lup=(1+z.d*t)*negexp(z.d*t);
+  Lup=minval(Lup,negexp(sq(z.d*t)/(2*(1+I(2)/3*z.peak*t))));
+  I den=1+z.peak*t;
+  I vt=pos(z.be+sq(z.a*one*z.d)/den-sq(z.cost)/un);
+  I k=pos(t*z.A*one/(2*sq(1+z.peak2*t)));
+  I angular1=vt*(1-negexp(k*z.q));
+  I gainper=vt*k/(1+k*z.q);
+
+  I g=pos(t*one*z.sigma/sq(den));
+  I angular2=z.pair/den*maxval(1-negexp(g),g/(1+g));
+  I remainder=maxval(angular1,angular2)-z.q/un+z.neg/den;
+  for(double y: {0.,.125,.25,.5})remainder=maxval(remainder,z.q*((1-y)*gainper-1/un)+y*angular2+z.neg/den);
+  double gl=(remainder*I(Llo.l,Lup.h)).l;
+  total=total+sq(z.A)*(sq(right)-sq(left))/2*I(gl);
+ }
+ return (total-z.pr).l;
+}
+static std::array<long long,5> modes{};
+static int check(Box b){
+ Data z(b);if(z.empty)return 1;
+ if(first(z,1,0,0)<1)return 2;
+ if(z.d.h<.83 && z.b.h<.17){
+  const double cut[]={.125,.1875,.0625,.09375,.15625,.25,.03125};
+  for(double c:cut){I end=1-2*c+2*sq(z.b);
+   // mean of unmarked roots exceeds a(c-1/N). 1-end <=2(c-1/N).
+   if(first(z,1,c,1)<1 && first(z,end,0,2)<1)return 3;}
+ }
+ if(gap(z)>0)return 4;
+ if(z.d.l<1){
+  for(double t:{.25,.5,.75,1.})if(first(z,1,0,0,t)<1)return 2;
+ }
+
+ return 0;
+}
+static double startScale[4];static int maxDepth=36;static long long nodes=0,fails=0;
+static void run(Box box,int depth){
+ nodes++;int c=check(box);if(c){modes[c]++;return;}
+ if(depth>=maxDepth){
+  ++fails;if(fails<=10)std::printf("OPEN a=%.8g..%.8g b=%.8g..%.8g d=%.8g..%.8g q=%.8g..%.8g\n",box.a.l,box.a.h,box.b.l,box.b.h,box.d.l,box.d.h,box.q.l,box.q.h);return;}
+ I *x[]={&box.a,&box.b,&box.d,&box.q};
+ int dim=0;double mx=-1;
+ for(int i=0;i<4;i++){double t=(x[i]->h-x[i]->l)*startScale[i];if(t>mx){mx=t;dim=i;}}
+ I old=*x[dim];double mid=(old.l+old.h)/2;x[dim]->h=mid;run(box,depth+1);*x[dim]=I(mid,old.h);run(box,depth+1);
+}
+int main(int argc,char**argv){
+ if(argc<7)return 2;int k=atoi(argv[1]),j=atoi(argv[2]),qbin=atoi(argv[3]);panels=atoi(argv[4]);maxDepth=atoi(argv[5]);int bbin=atoi(argv[6]);
+ // raw dyadics a=k/64,b=l/1024,d=j/16,Q=m/4
+ startScale[0]=4;startScale[1]=128;startScale[2]=1.3;startScale[3]=1;
+ init_exp();Box box{I(k/64.,(k+1)/64.),I(bbin/1024.,(bbin+1)/1024.),I(j/16.,(j+1)/16.),I(qbin/4.,(qbin+1)/4.)};
+ if(argc>7){ // Entire b and Q ranges; domain of the selected parameter slab.
+   box.a=meet(box.a,I(argc>9?dec(atof(argv[9])).l:dec(.1).l,.5));
+   box.d=meet(box.d,I(0,dec(1.8).h));
+   box.b=I(argc>8?dec(atof(argv[8])).l:3/1024.,dec(atof(argv[7])).h);
+   box.q=I(0,1);
+   if(box.a.l>box.a.h || box.d.l>box.d.h) return 2;
+ }
+ run(box,0);std::printf("k=%d j=%d q=%d b=%d nodes=%lld leaves=%lld/%lld/%lld/%lld open=%lld\n",k,j,qbin,bbin,nodes,modes[1],modes[2],modes[3],modes[4],fails);return fails?1:0;
+}

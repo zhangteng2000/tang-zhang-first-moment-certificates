@@ -1,0 +1,22 @@
+{
+  "claim_id": "8cbb6bb11119881bd1f9e44df9a4eab73f8c8095f7c08a2c92f52d0c9077dc76",
+  "source_origin": "layers1208/s2.jsonl",
+  "source_line": 46,
+  "source_sha256": "5499d1e57caf938510c772d5dbfdcafd307e9a6ba5526f66640be2a7cae45dde",
+  "selected_packed_row_sha256": "4e379e8ff33c254535cc1353be3b2b2dbe535b4e93e66f4ee2164d9b698fcd01",
+  "original_generation_files": {
+    "generation/rows.jsonl": "2fae15405529bc895fe376a8c57a66fcf4215d280c5c619092ecc3e681ee96f8",
+    "generation/index.json": "38c7cf63f29422f76d51447d507fb62370645c6c1bb21f179d99097830ecfb02"
+  },
+  "root_hex": [
+    50,
+    50,
+    "0x1.d400000000000p-1",
+    "0x1.d600000000000p-1",
+    "0x1.2ce5efa1d2db0p+0",
+    "0x1.6583095538b50p+3",
+    "0x1.4d2e09ccf0b07p-2",
+    "0x1.0000000000000p+0"
+  ],
+  "configuration": "Exact reciprocal first moment; real interior marked root; MEC of the unmarked roots is the unit disk; target 1."
+}

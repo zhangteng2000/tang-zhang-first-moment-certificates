@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "scope": "One complete original arithmetic-member root; the other members of the containing generation row are retained",
+  "source_record": "8cbb6bb11119881bd1f9e44df9a4eab73f8c8095f7c08a2c92f52d0c9077dc76",
+  "original_origin": "layers1208/s2.jsonl",
+  "original_line": 46,
+  "original_source_sha256": "5499d1e57caf938510c772d5dbfdcafd307e9a6ba5526f66640be2a7cae45dde",
+  "original_packed_row_sha256": "4e379e8ff33c254535cc1353be3b2b2dbe535b4e93e66f4ee2164d9b698fcd01",
+  "result_sha256": "180f389adf2606fee61992404d09aa6e23b22453c2cdd3e20dd77c547587c880",
+  "source_hashes": {
+    "checker_compressed.py": "ada85cbc23e3b15d997c669fd120e41cb80a3c8900ab7626f66a019da3139b90",
+    "binary_interval.py": "2e14714fec31afd3afb1e75b1ffb5554f2da68226fd35eaba3e5299a302e648c"
+  },
+  "N": 50,
+  "nodes": 853,
+  "leaf_count": 427,
+  "rules": {
+    "split": 426,
+    "integral": 427
+  },
+  "max_depth": 15,
+  "proper_contractions": 80,
+  "worst_rhs_exact": "9003785299398567/9007199254740992",
+  "margin_exact": "3413955342425/9007199254740992",
+  "geometric_arithmetic": "Python standard-library Fraction; no tolerances",
+  "arithmetic_limit": "This structural audit checks all trace faces and source bindings; it does not itself recompute interval inequalities.",
+  "independent_complete_arithmetic_replay": "PASS: every field except elapsed seconds agrees",
+  "independent_result_sha256": "c1d2885c49cab3cdd4f9cb376be758770bfb5f86af5978ba757dc73fc78dd16b",
+  "validator_sha256": "5d8323506d863b548454fb15474e1381844ccfc5b8655c9eb66448298bb864e0"
+}

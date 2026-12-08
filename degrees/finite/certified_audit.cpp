@@ -1,0 +1,159 @@
+#include <cmath>
+#include <vector>
+#include <cstdio>
+#include <algorithm>
+#include <cstdlib>
+#include <array>
+using std::vector;using std::max;using std::min;using std::pair;
+const int Q=12,KMAX=14;
+const double EPS=2e-15,TINY=1e-28;
+double down(double x){return x-fabs(x)*EPS-TINY;}double up(double x){return x+fabs(x)*EPS+TINY;}
+struct I {double l,h; I(double x=0):l(x),h(x){} I(double x,double y):l(x),h(y){}};
+I operator+(I x,I y){return I(down(x.l+y.l),up(x.h+y.h));}
+I operator-(I x,I y){return I(down(x.l-y.h),up(x.h-y.l));}
+I operator*(I x,I y){double a=x.l*y.l,b=x.l*y.h,c=x.h*y.l,d=x.h*y.h;return I(down(min(min(a,b),min(c,d))),up(max(max(a,b),max(c,d))));}
+I operator/(I x,I y){if(y.l<=0&&y.h>=0){fprintf(stderr,"INTERVAL DIVISION BY ZERO %a %a / %a %a\n",x.l,x.h,y.l,y.h);abort();}return x*I(down(1./y.h),up(1./y.l));}
+I powi(I x,int n){if(n==0)return I(1);if(n==1)return x;I y=powi(x,n/2);I z(y.l<=0&&y.h>=0?0:down(min(y.l*y.l,y.h*y.h)),up(max(y.l*y.l,y.h*y.h)));return n%2?x*z:z;}
+I sq(I x){return powi(x,2);}
+I sqr(I x){return I(down(sqrt(max(0.,x.l))),up(sqrt(max(0.,x.h))));}
+I nonneg(I x){return I(max(0.,x.l),max(0.,x.h));}
+I range(I x,int t){return I(x.l-0./(t+1),x.h);}
+double U(double x){return x+fabs(x)*1e-12+1e-18;}double low(double x){return x-fabs(x)*1e-12-1e-18;}
+double po(double x,int i){double a=1;for(int j=0;j<i;j++)a*=x;return a;}
+double halfpo(double x,int k){return k%2?sqrt(max(0.,x))*po(x,k/2):po(x,k/2);}
+const int NN=Q+2;
+int N=9,n=10,numT=32,numD=5; long long cells=0,pass=0,fails=0;
+double comb[NN][NN],cj[NN];int initial=0;
+struct Prof {I v,H,H1,Ka,Ke,P,J;};
+struct region {I a,r,u;};
+// upper hull over a box in means; each uncertain profile interval may contribute at either variance endpoint
+struct Env {vector<Prof> prof; I u; double upper(const vector<double>& H)const{
+ double best=-1e70;int l=prof.size();
+ for(int i=0;i<l;i++){auto v=prof[i].v; if(v.h>=u.l&&v.l<=u.h)best=max(best,H[i]);
+ for(int j=0;j<l;j++){if(H[i]<H[j])continue;double frac=0;
+   if(v.h<u.l) {if(prof[j].v.h<u.l)continue;frac=min(1.,((I(prof[j].v.h)-u.l)/(I(prof[j].v.h)-v.h)).h);}
+   else if(v.l>u.h) {if(prof[j].v.l>u.h)continue;frac=min(1.,((I(u.h)-prof[j].v.l)/(I(v.l)-prof[j].v.l)).h);}
+   else {best=max(best,H[i]);continue;}best=max(best,(I(H[j])+I(frac)*(I(H[i])-H[j])).h);}}
+ return best;
+ }};
+void elemadd(std::array<I,NN>& e,I z,int k){for(int j=k;j>0;j--)e[j]=e[j]+z*e[j-1];}
+template<class T> vector<double> exv(const Env& E,T fn){vector<double> v;for(auto p:E.prof)v.push_back(fn(p));return v;}
+I kx(I a,I h,I l,I R,double tl,double th){return I(a.l,a.h)*I(tl,th);}
+struct Info {I a,R,u,l,h,dl;Env E;double eratio,P,jp;bool valid=true;};
+Info prep(region b){
+ I a=b.a,R=b.r,u=b.u,dl=I(1)-a,h=dl*(I(1)+a),l=I(1)/(I(1)+a);
+ Info g={a,R,u,l,h,dl,{{},u},0,0,0,true}; Env& E=g.E;
+ if(R.l>up((N*a/(I(1)+a)).h)||u.h<((powi(R-1,2))/(N-1)).l||u.l>((R-1)*(I(1)-l)).h){g.valid=false;return g;}
+ I wt[NN],es[NN],wr[NN],H0=0,ar[NN],dr[NN];for(int k=0;k<=N;k++){ar[k]=powi(a,k);dr[k]=powi(dl,k);}
+ for(int m=0;m<N;m++) H0=H0-I(N-m)*ar[m]/n;
+ for(int j=0;j<=N;j++){I s=0;for(int k=j;k<=N;k++)s=s+I(comb[k][j])*ar[N-k];wt[j]=s*dr[max(0,j-2)]/I(n*comb[N][j]);}
+ // H normalized from nonnegative y. K uses radial expansion in t; Jensen on denominator.
+ for(int kr=1;kr<=N;kr++)for(int kl=0;kl<=N-kr;kl++){
+  int km=N-kr-kl;if(!km)continue;
+  I m=(I(N)-I(kr)*R-I(kl)*l)/km;m.l=max(m.l,l.l);m.h=min(m.h,R.h);if(m.l>m.h)continue;
+  I vr=(I(kr)*sq(R-1)+I(kl)*sq(l-1)+I(km)*sq(m-1))/N;
+  I yr=(I(1)+a)*R-1,ym=nonneg((I(1)+a)*m-1);
+  std::array<I,NN> ey={},ee={},ep={};ey[0]=ee[0]=ep[0]=1; int z=0;
+  for(int pl=0;pl<N;pl++){I rr=pl<kr?R:pl<kr+kl?l:m, y=pl<kr?yr:pl<kr+kl?I(0):ym;
+   ++z;elemadd(ey,y,z);elemadd(ee,rr,z);elemadd(ep,I(1)-a*rr,z);}
+  I H=H0, H1=-N,I1=0,I2=0,P=ee[N],J=0;
+  for(int j=0;j<=N;j++){
+   I w=ar[N-j]*powi(h,j)*ee[j];I1=I1+w/(j+2);I2=I2+w/(j+3);J=J+ep[j]/comb[N][j];
+   if(j>=2){H=H+wt[j]*ey[j];H1=H1+dr[j-2]*ey[j];}}
+  I wtmean=(I2/I1); wtmean.h=min(wtmean.h,up((N+2.)/(N+3.))); // valid by positivity of t coefficients
+  I ka=I(N)*a*(I(1)+a)*I1/sq(a+h*R*wtmean);
+  I fe=(I(1)+dl*I(N)*a+sq(dl)*(H1+I(N)));I ke=fe*I(N)*a*(I(1)+a)/sq(a+h*R);
+  E.prof.push_back({vr,H,H1,ka,ke,P,J-P});
+ }
+ if(E.prof.size()==0){g.valid=false;return g;}
+ if(E.upper(exv(E,[](auto p){return p.H.h;}))<0||E.upper(exv(E,[](auto p){return p.H1.h;}))<0){g.valid=false;return g;}
+ g.P=min(1.,E.upper(exv(E,[](auto p){return p.P.h;})));
+ g.jp=low(-E.upper(exv(E,[](auto p){return -p.J.l;})));
+ I hmax=I(N)*a*h; double Bmax=min((I(N)/(I(4)*R)).h,(hmax/sq(a)).h);
+ double Bend=(hmax/sq(a+h*R)).h;
+ // e≤1 (from compression gauge), and H≤... combined bound for eratio
+ double el=0,eh=40;
+ auto f=[&](double e){double wx=(I(e)*dl.h*Bmax).h,we=(I(e)*dl.h*Bend).h;
+   auto rel=[](double v){I t(v),z=I(1)+t/2+sq(t)/6+powi(t,3)/24;return (z/(I(1)+t*z)).l;};
+   double c=(I(e)*rel(wx)).l,ce=(I(e)*rel(we)).l;
+   auto HS=exv(E,[&](auto p){return (p.H-I(c)*p.Ka).h;});if(E.upper(HS)<0)return true;
+   auto HE=exv(E,[&](auto p){return (p.H1-I(ce)*p.Ke).h;});return E.upper(HE)<0;};
+ // monotonicity holds in actual fixed B but e*rel(eBmax) increases; strict upper excludes larger e by original reflected product monotonicity. If upper end fails, use eratio 1/dl.l or generic.
+ if(!f(eh)){g.eratio=dl.l>0?min(1/dl.l+1e-8,1e25):1e25;return g;}
+ for(int j=0;j<13;j++){double m=(eh+el)/2;if(f(m))eh=m;else el=m;}
+ g.eratio=eh;return g;
+}
+struct Quad{double t0,t1,m1,m2,cc[NN],ra[NN],sig0,sig1,mass;};
+struct calc{const Info& g;vector<Quad> qu;double eu,El,P,Jp,eps;I A,l,uu,rr;
+ calc(const Info& gg,int T):g(gg){A=g.a;l=g.l;uu=g.u;rr=g.R;
+ eu=min(1.,(I(g.eratio)*g.dl).h);P=g.P;Jp=g.jp;El=g.eratio;
+ for(int j=0;j<=T;j++){double t0=j/(double)T,t1=min(1.,(j+1)/(double)T); I tt(t0,t1),X=A*tt;
+  // B, Y and cap at interval [t0,t1]. Critical value for centered integral similarly endpoint.
+  I b=I(1)-X*l,tm=I(N)*X*(I(1)-l);double sig=(sq(I(1)-X)+sq(X)*uu).h;
+  Quad z={};z.t0=t0;z.t1=t1;z.m1=((sq(I(t1))-sq(I(t0)))/2).h;z.m2=((powi(I(t1),3)-powi(I(t0),3))/3).h;
+  z.sig0=sig;z.sig1=X.h;z.mass=t1-t0;
+  for(int k=N-2;k<=N;k++){double cap=powi(b,k).h;for(int p=1;p<=k;p++){double H=max(0.,min((X*rr-1).h,(tm/p-b).h));
+    cap=max(cap,(powi(b,k-p)*powi(I(H),p)).h);} z.ra[k]=cap;
+   // excludable minimum |1-x q| by |1-xR|_+
+   double del=(I(N-k)*sq(nonneg(I(1)-X*rr))).l;
+   auto de=[&](double e){I w=(I(N)*(I(sig)+I(2)*X*e)-del)/k;
+      auto hp=[&](I x){x=nonneg(x);return k%2 ? sqr(x)*powi(x,k/2):powi(x,k/2);};
+      I z=I(1)+I(2*N)*X*e/(I(k)*sq(b));
+      return max(0.,min((I(cap)*hp(z)).h,hp(w).h));};
+   z.cc[k]=de(eu);
+   if(k==N-2)z.ra[k]=U((de(0)+de(eu)+4*de(eu/2))/6.); // replaced below: Simpson cannot bound min; use trapezoidal chord on each constrained envelope
+   if(k==N-2){
+     // integrate 2(1-s) g(s), use right endpoints at eighths (monotone)
+     I ss=0;for(int k1=1;k1<=8;k1++){I w=I(17-2*k1)/64;ss=ss+w*de((I(eu)*k1/8).h);}
+     z.ra[k]=ss.h;}
+   if(k==N-1)z.ra[k]=de(0);
+  }
+  qu.push_back(z);
+ }
+ }
+ bool signedok(){
+  I e1=0,e2=0;
+  for(auto &z:qu){if(z.mass==0)continue;if((I(z.sig1)*rr).h>=1)e1=e1+I(z.m1)*z.ra[N-1];e2=e2+I(z.m2)*z.ra[N-2];}
+  I err=I(n*N)*eu*(A*e1+I(N-1)*sq(A)*e2);
+  return Jp>err.h;
+ }
+ bool dtest(double dl,double dh){
+  I d(max(0.,dl),min(1.,dh)),F2(2*max(0.,dl)-max(0.,dl)*max(0.,dl),2*min(1.,dh)-min(1.,dh)*min(1.,dh));
+  F2=I(1)-sq(I(1)-d);
+  I D=sqr(nonneg(sq(g.dl)+I(2)*A*eu-sq(A)*F2)),V=nonneg(uu+F2);
+  I capI=0,err=0;
+  for(auto& z:qu){if(z.mass==0)continue;
+   capI=capI+I(z.m1)*z.cc[N-2];I xt=A*I(z.t0,z.t1);
+   I BS=sqr(nonneg(sq(I(1)-xt)+I(2)*xt*eu-sq(xt)*F2));
+   for(int j=2;j<=N;j++){I moment=(powi(I(z.t1),j+1)-powi(I(z.t0),j+1))/(j+1);
+    I pw=j%2 ? sqr(V)*powi(V,j/2):powi(V,j/2);
+    err=err+I(comb[N][j])*cj[j]*pw*powi(A,j)*moment*powi(BS,N-j);}
+  }
+  I main=A*(I(1)-d)*P,tail=D*qu.back().cc[N],aa=sq(A);
+  if((main+tail+I(N)*aa*V*capI).h<1)return true;
+  I rad=aa+nonneg(A*(I(1)-d)-aa)*P;
+  if((rad+tail+I(N)*aa*F2*capI).h<1)return true;
+  if((powi(D,n)+A*(I(1)-d)*(I(P)+I(n)*err)).h<1)return true;
+  return false;
+ }
+ bool allD(int k){if(signedok())return true;for(int j=0;j<k;j++)if(!dtest(low(eu*j/k),U(eu*(j+1)/k)))return false;return true;}
+};
+bool attempt(region r,int level){
+ auto g=prep(r);if(!g.valid)return true;
+ if(g.dl.h<=(N==9?.00999:.00499)&&r.u.h<=.09999)return true; // explicit analytic local lemma, recorded separately.
+ calc c(g,numT);return c.allD(numD);
+}
+double worst[6]={};
+void rec(region r,int depth,int maxd){
+ cells++;if(attempt(r,depth)){pass++;return;}
+ if(depth>=maxd){fails++;if(fails<=12)printf("FAIL a %.10g %.10g R %.9g %.9g U %.9g %.9g\n",r.a.l,r.a.h,r.r.l,r.r.h,r.u.l,r.u.h);return;}
+ double da=r.a.h-r.a.l, dr=(r.r.h-r.r.l)/3.5,du=(r.u.h-r.u.l)/1.75;
+ if(da>=dr&&da>=du){double mid=(r.a.l+r.a.h)/2;auto s=r;r.a.h=s.a.l=mid;rec(r,depth+1,maxd);rec(s,depth+1,maxd);}
+ else if(dr>=du){double mid=(r.r.l+r.r.h)/2;auto s=r;r.r.h=s.r.l=mid;rec(r,depth+1,maxd);rec(s,depth+1,maxd);}
+ else{double mid=(r.u.l+r.u.h)/2;auto s=r;r.u.h=s.u.l=mid;rec(r,depth+1,maxd);rec(s,depth+1,maxd);}
+}
+int main(int ac,char**av){if(getenv("ORDER_N")){N=atoi(getenv("ORDER_N"));n=N+1;}int md=ac>1?atoi(av[1]):15;numT=ac>2?atoi(av[2]):32;numD=ac>3?atoi(av[3]):5;for(int i=0;i<NN;i++){comb[i][0]=comb[i][i]=1;for(int j=1;j<i;j++)comb[i][j]=comb[i-1][j-1]+comb[i-1][j];}for(int j=2;j<=N;j++){cj[j]=(j==2?1./(N-1):j==3?2./((N-2)*sqrt(N-1.)):j==N?1.:sqrt(po((double)N/j,j)*po((double)N/(N-j),N-j))/comb[N][j]);cj[j]=j==2?(I(1)/(N-1)).h:j==3?(I(2)/(I(N-2)*sqr(I(N-1)))).h:j==N?1.:(sqr(powi(I(N)/j,j)*powi(I(N)/(N-j),N-j))/comb[N][j]).h;}
+ double al=ac>4?atof(av[4]):.25, ah=ac>5?atof(av[5]):1;
+ auto start=region{I(al,ah),I(1,N*.5),I(0,(N*.5-1)*.5)};
+ if(ac>9){start.r=I(atof(av[6]),atof(av[7]));start.u=I(atof(av[8]),atof(av[9]));}
+ if(md<0){auto g=prep(start);printf("valid %d E %.6g e %.6g P %.8g J %.8g\n",g.valid,g.eratio,g.eratio*g.dl.h,g.P,g.jp);if(g.valid){calc c(g,numT);printf("signed %d all %d",c.signedok(),c.allD(numD));for(int k=0;k<numD;k++)printf(" %d",c.dtest(c.eu*k/numD,c.eu*(k+1)/numD));puts("");}return 0;}rec(start,0,md);printf("cells %lld pass %lld fails %lld\n",cells,pass,fails);}

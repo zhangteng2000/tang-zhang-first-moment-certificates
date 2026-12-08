@@ -1,0 +1,408 @@
+{
+  "status": "PASS",
+  "new_general_domain": "For all integers N>=1400: [.1,.2] with E<=3; [.2,.475] with E<=5.3; [.475,.5] with E<=9.22.",
+  "source_files": {
+    "supplement/arguments/bridge-bounds.html": "ca25db568ead13cad1bd12989321f691964019906d15a1a2a7d836ac10100da4",
+    "supplement/arguments/bridge-3000.html": "5e29e42ebf7b15fe239705027eb42b199a49ce5b4b0ac7e2adeebbfee5c60af7",
+    "supplement/arguments/bridge-2000.html": "8a6daa20e27b09c29ca4887a87c1b284e88b7174ae2e1f9d85a502e3369591b8",
+    "supplement/arguments/bridge-1500.html": "869a58b598bcf32c45f1f80a465fe6c658760cb9cdc2dea71fbd401e63c5a1cd",
+    "supplement/arguments/bridge-1400.html": "e944833a2bc84ed43545c22a6f9b0bd5ff752bcfd2fe77e1d510d63f57638022",
+    "supplement/index/tables.tsv": "60c2acecf4ab704a7628d0967519a2157fae6ffc29242cf849b2cd02f64edf73",
+    "supplement/CERTIFICATES.html": "bbb90472187b8ec5109643b1de95022767180dc0ed746d57bf3d7829d32c45f3",
+    "supplement/degrees/seven/nov26/arithmetic-high.py": "7509eedcbb1668beb8cce9072a11a809270fd9a54092199fec8e936e63e8ec62",
+    "supplement/degrees/seven/nov26/checked-high.out": "ac15f940f72cc7bcefe4c5b650c626aff2db03622a927c519502d1c3a8040bff",
+    "supplement/degrees/seven/nov26/arithmetic-high1500.py": "2c528156c0ed15d265109dbf6aeaaab4faf4f7c0c96fdbf59395f0decef6210c",
+    "supplement/degrees/seven/nov26/checked-high1500.out": "c73a3d3b4d9aab16ff15f069aadf655c54655b48788b964c638e6f605dd6b14c",
+    "supplement/degrees/seven/nov26/arithmetic-high1400.py": "41dbaa199c95d57a7dd3eaf652507fd25d2bba5f770b17c62d97b0acfe4a1312",
+    "supplement/degrees/seven/nov26/checked-high1400.out": "c8be1d6eb4f6dae354cfa789f2f2ab6daff017f46ddd1d86061c958372445fa3"
+  },
+  "full_proof_blocks": [
+    {
+      "source": "supplement/arguments/bridge-3000.html",
+      "degree_scope": "N>=3000",
+      "block": "Complete High product section, before Small product",
+      "cutoffs": [
+        [
+          "[.1,.2]",
+          ".05"
+        ],
+        [
+          "[.2,.475]",
+          ".01"
+        ],
+        [
+          "[.475,.5]",
+          ".005"
+        ]
+      ],
+      "coverage": "E<log20<3 in the first interval; elsewhere old proof uses E<log200<5.3, which is covered by the new second and third intervals."
+    },
+    {
+      "source": "supplement/arguments/bridge-2000.html",
+      "degree_scope": "2000<=N<=3000",
+      "block": "Complete High product section, before Small product",
+      "cutoffs": [
+        [
+          "[.1,.2]",
+          ".05"
+        ],
+        [
+          "[.2,.475]",
+          ".01"
+        ],
+        [
+          "[.475,.5]",
+          ".005"
+        ]
+      ],
+      "coverage": "The three indexed high rows use E<=3 or E<=5.3; every closed radius row is covered below."
+    },
+    {
+      "source": "supplement/arguments/bridge-1500.html",
+      "degree_scope": "1500<=N<=2000",
+      "block": "Complete High product section, before Final small-product table",
+      "cutoffs": [
+        [
+          "[.1,.2]",
+          ".05"
+        ],
+        [
+          "[.2,.475]",
+          ".01"
+        ],
+        [
+          "[.475,.5]",
+          ".0001"
+        ]
+      ],
+      "coverage": "The six indexed high1500 rows use entropy caps 3, 5.3, or 9.22, all included in the theorem."
+    },
+    {
+      "source": "supplement/arguments/bridge-1400.html",
+      "degree_scope": "1400<=N<=1500",
+      "block": "Final paragraph beginning For high product use the identical proof, together with its six-row table",
+      "cutoffs": [
+        [
+          "[.1,.2]",
+          ".05"
+        ],
+        [
+          "[.2,.475]",
+          ".01"
+        ],
+        [
+          "[.475,.5]",
+          ".0001"
+        ]
+      ],
+      "coverage": "The inherited six indexed high1400 rows use entropy caps 3, 5.3, or 9.22, all included in the theorem."
+    }
+  ],
+  "indexed_high_rows_replaced": 15,
+  "old_indexed_z_subranges_replaced": 45,
+  "indexed_small_product_rows_retained": 45,
+  "small_product_row_counts": {
+    "3000": 8,
+    "2000": 11,
+    "1500": 12,
+    "1400": 14
+  },
+  "indexed_closed_cover": [
+    {
+      "source_table": "high",
+      "source_line": 1,
+      "source_a": [
+        "1/10",
+        "1/5"
+      ],
+      "source_entropy_cap": "3",
+      "source_z_subranges": 4,
+      "cover": [
+        {
+          "a_closed_subinterval": [
+            "1/10",
+            "1/5"
+          ],
+          "new_entropy_cap": "3"
+        }
+      ]
+    },
+    {
+      "source_table": "high",
+      "source_line": 2,
+      "source_a": [
+        "1/5",
+        "3/10"
+      ],
+      "source_entropy_cap": "53/10",
+      "source_z_subranges": 2,
+      "cover": [
+        {
+          "a_closed_subinterval": [
+            "1/5",
+            "3/10"
+          ],
+          "new_entropy_cap": "53/10"
+        }
+      ]
+    },
+    {
+      "source_table": "high",
+      "source_line": 3,
+      "source_a": [
+        "3/10",
+        "1/2"
+      ],
+      "source_entropy_cap": "53/10",
+      "source_z_subranges": 1,
+      "cover": [
+        {
+          "a_closed_subinterval": [
+            "3/10",
+            "19/40"
+          ],
+          "new_entropy_cap": "53/10"
+        },
+        {
+          "a_closed_subinterval": [
+            "19/40",
+            "1/2"
+          ],
+          "new_entropy_cap": "461/50"
+        }
+      ]
+    },
+    {
+      "source_table": "high1500",
+      "source_line": 1,
+      "source_a": [
+        "1/10",
+        "23/200"
+      ],
+      "source_entropy_cap": "3",
+      "source_z_subranges": 5,
+      "cover": [
+        {
+          "a_closed_subinterval": [
+            "1/10",
+            "23/200"
+          ],
+          "new_entropy_cap": "3"
+        }
+      ]
+    },
+    {
+      "source_table": "high1500",
+      "source_line": 2,
+      "source_a": [
+        "23/200",
+        "3/20"
+      ],
+      "source_entropy_cap": "3",
+      "source_z_subranges": 5,
+      "cover": [
+        {
+          "a_closed_subinterval": [
+            "23/200",
+            "3/20"
+          ],
+          "new_entropy_cap": "3"
+        }
+      ]
+    },
+    {
+      "source_table": "high1500",
+      "source_line": 3,
+      "source_a": [
+        "3/20",
+        "1/5"
+      ],
+      "source_entropy_cap": "3",
+      "source_z_subranges": 4,
+      "cover": [
+        {
+          "a_closed_subinterval": [
+            "3/20",
+            "1/5"
+          ],
+          "new_entropy_cap": "3"
+        }
+      ]
+    },
+    {
+      "source_table": "high1500",
+      "source_line": 4,
+      "source_a": [
+        "1/5",
+        "3/10"
+      ],
+      "source_entropy_cap": "53/10",
+      "source_z_subranges": 3,
+      "cover": [
+        {
+          "a_closed_subinterval": [
+            "1/5",
+            "3/10"
+          ],
+          "new_entropy_cap": "53/10"
+        }
+      ]
+    },
+    {
+      "source_table": "high1500",
+      "source_line": 5,
+      "source_a": [
+        "3/10",
+        "19/40"
+      ],
+      "source_entropy_cap": "53/10",
+      "source_z_subranges": 1,
+      "cover": [
+        {
+          "a_closed_subinterval": [
+            "3/10",
+            "19/40"
+          ],
+          "new_entropy_cap": "53/10"
+        }
+      ]
+    },
+    {
+      "source_table": "high1500",
+      "source_line": 6,
+      "source_a": [
+        "19/40",
+        "1/2"
+      ],
+      "source_entropy_cap": "461/50",
+      "source_z_subranges": 1,
+      "cover": [
+        {
+          "a_closed_subinterval": [
+            "19/40",
+            "1/2"
+          ],
+          "new_entropy_cap": "461/50"
+        }
+      ]
+    },
+    {
+      "source_table": "high1400",
+      "source_line": 1,
+      "source_a": [
+        "1/10",
+        "23/200"
+      ],
+      "source_entropy_cap": "3",
+      "source_z_subranges": 5,
+      "cover": [
+        {
+          "a_closed_subinterval": [
+            "1/10",
+            "23/200"
+          ],
+          "new_entropy_cap": "3"
+        }
+      ]
+    },
+    {
+      "source_table": "high1400",
+      "source_line": 2,
+      "source_a": [
+        "23/200",
+        "3/20"
+      ],
+      "source_entropy_cap": "3",
+      "source_z_subranges": 5,
+      "cover": [
+        {
+          "a_closed_subinterval": [
+            "23/200",
+            "3/20"
+          ],
+          "new_entropy_cap": "3"
+        }
+      ]
+    },
+    {
+      "source_table": "high1400",
+      "source_line": 3,
+      "source_a": [
+        "3/20",
+        "1/5"
+      ],
+      "source_entropy_cap": "3",
+      "source_z_subranges": 4,
+      "cover": [
+        {
+          "a_closed_subinterval": [
+            "3/20",
+            "1/5"
+          ],
+          "new_entropy_cap": "3"
+        }
+      ]
+    },
+    {
+      "source_table": "high1400",
+      "source_line": 4,
+      "source_a": [
+        "1/5",
+        "3/10"
+      ],
+      "source_entropy_cap": "53/10",
+      "source_z_subranges": 3,
+      "cover": [
+        {
+          "a_closed_subinterval": [
+            "1/5",
+            "3/10"
+          ],
+          "new_entropy_cap": "53/10"
+        }
+      ]
+    },
+    {
+      "source_table": "high1400",
+      "source_line": 5,
+      "source_a": [
+        "3/10",
+        "19/40"
+      ],
+      "source_entropy_cap": "53/10",
+      "source_z_subranges": 1,
+      "cover": [
+        {
+          "a_closed_subinterval": [
+            "3/10",
+            "19/40"
+          ],
+          "new_entropy_cap": "53/10"
+        }
+      ]
+    },
+    {
+      "source_table": "high1400",
+      "source_line": 6,
+      "source_a": [
+        "19/40",
+        "1/2"
+      ],
+      "source_entropy_cap": "461/50",
+      "source_z_subranges": 1,
+      "cover": [
+        {
+          "a_closed_subinterval": [
+            "19/40",
+            "1/2"
+          ],
+          "new_entropy_cap": "461/50"
+        }
+      ]
+    }
+  ],
+  "new_remaining_computation": "Nine entropy endpoints. Each endpoint has thirty fixed one-dimensional time-panel upper bounds and two analytic tails. Exponentials use exact rational Taylor enclosures with 160-bit directed dyadic rounding. This finite arithmetic remains part of the proof.",
+  "removed_parameter_subdivisions": "No subdivision of the unbounded degree N, no z=Na^2 boxes, and no entropy-ratio boxes. Three original marked-radius/product-cutoff ranges remain; convexity proves the whole entropy intervals.",
+  "retained": "Every original small-product inner-bridge estimate and its 45 indexed table rows, plus all proof outside B high product.",
+  "exact_scope_note": "The new theorem covers the old relaxed high-product parameter domains, not only a numerical sample or the stricter actual product cutoffs."
+}

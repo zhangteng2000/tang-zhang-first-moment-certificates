@@ -1,0 +1,491 @@
+{
+  "degrees": [
+    {
+      "n": 21,
+      "nodes": 177,
+      "rules": 177,
+      "roots": 177,
+      "nonempty_roots": 175,
+      "residuals_at_degree": 0
+    },
+    {
+      "n": 22,
+      "nodes": 183,
+      "rules": 183,
+      "roots": 183,
+      "nonempty_roots": 177,
+      "residuals_at_degree": 0
+    },
+    {
+      "n": 23,
+      "nodes": 186,
+      "rules": 186,
+      "roots": 186,
+      "nonempty_roots": 177,
+      "residuals_at_degree": 0
+    },
+    {
+      "n": 24,
+      "nodes": 189,
+      "rules": 189,
+      "roots": 189,
+      "nonempty_roots": 177,
+      "residuals_at_degree": 0
+    },
+    {
+      "n": 25,
+      "nodes": 189,
+      "rules": 189,
+      "roots": 189,
+      "nonempty_roots": 175,
+      "residuals_at_degree": 0
+    },
+    {
+      "n": 26,
+      "nodes": 193,
+      "rules": 193,
+      "roots": 193,
+      "nonempty_roots": 176,
+      "residuals_at_degree": 0
+    },
+    {
+      "n": 27,
+      "nodes": 195,
+      "rules": 195,
+      "roots": 195,
+      "nonempty_roots": 176,
+      "residuals_at_degree": 0
+    },
+    {
+      "n": 28,
+      "nodes": 197,
+      "rules": 197,
+      "roots": 197,
+      "nonempty_roots": 176,
+      "residuals_at_degree": 0
+    },
+    {
+      "n": 29,
+      "nodes": 199,
+      "rules": 199,
+      "roots": 199,
+      "nonempty_roots": 176,
+      "residuals_at_degree": 0
+    },
+    {
+      "n": 30,
+      "nodes": 201,
+      "rules": 201,
+      "roots": 201,
+      "nonempty_roots": 176,
+      "residuals_at_degree": 0
+    },
+    {
+      "n": 31,
+      "nodes": 205,
+      "rules": 205,
+      "roots": 203,
+      "nonempty_roots": 176,
+      "residuals_at_degree": 2
+    },
+    {
+      "n": 32,
+      "nodes": 208,
+      "rules": 208,
+      "roots": 205,
+      "nonempty_roots": 177,
+      "residuals_at_degree": 3
+    },
+    {
+      "n": 33,
+      "nodes": 208,
+      "rules": 208,
+      "roots": 205,
+      "nonempty_roots": 176,
+      "residuals_at_degree": 3
+    },
+    {
+      "n": 34,
+      "nodes": 210,
+      "rules": 210,
+      "roots": 207,
+      "nonempty_roots": 177,
+      "residuals_at_degree": 3
+    },
+    {
+      "n": 35,
+      "nodes": 210,
+      "rules": 210,
+      "roots": 207,
+      "nonempty_roots": 176,
+      "residuals_at_degree": 3
+    },
+    {
+      "n": 36,
+      "nodes": 211,
+      "rules": 211,
+      "roots": 208,
+      "nonempty_roots": 176,
+      "residuals_at_degree": 3
+    },
+    {
+      "n": 37,
+      "nodes": 212,
+      "rules": 212,
+      "roots": 208,
+      "nonempty_roots": 176,
+      "residuals_at_degree": 4
+    },
+    {
+      "n": 38,
+      "nodes": 408,
+      "rules": 379,
+      "roots": 210,
+      "nonempty_roots": 177,
+      "residuals_at_degree": 48
+    },
+    {
+      "n": 39,
+      "nodes": 219,
+      "rules": 219,
+      "roots": 211,
+      "nonempty_roots": 177,
+      "residuals_at_degree": 8
+    },
+    {
+      "n": 40,
+      "nodes": 688,
+      "rules": 581,
+      "roots": 212,
+      "nonempty_roots": 177,
+      "residuals_at_degree": 203
+    },
+    {
+      "n": 41,
+      "nodes": 2851,
+      "rules": 2501,
+      "roots": 212,
+      "nonempty_roots": 177,
+      "residuals_at_degree": 537
+    },
+    {
+      "n": 42,
+      "nodes": 883,
+      "rules": 737,
+      "roots": 212,
+      "nonempty_roots": 177,
+      "residuals_at_degree": 222
+    },
+    {
+      "n": 43,
+      "nodes": 852,
+      "rules": 700,
+      "roots": 213,
+      "nonempty_roots": 177,
+      "residuals_at_degree": 219
+    },
+    {
+      "n": 44,
+      "nodes": 1220,
+      "rules": 969,
+      "roots": 213,
+      "nonempty_roots": 176,
+      "residuals_at_degree": 303
+    },
+    {
+      "n": 45,
+      "nodes": 733,
+      "rules": 579,
+      "roots": 215,
+      "nonempty_roots": 177,
+      "residuals_at_degree": 197
+    },
+    {
+      "n": 46,
+      "nodes": 553,
+      "rules": 515,
+      "roots": 214,
+      "nonempty_roots": 176,
+      "residuals_at_degree": 71
+    },
+    {
+      "n": 47,
+      "nodes": 2249,
+      "rules": 1945,
+      "roots": 215,
+      "nonempty_roots": 177,
+      "residuals_at_degree": 404
+    },
+    {
+      "n": 48,
+      "nodes": 2717,
+      "rules": 2338,
+      "roots": 215,
+      "nonempty_roots": 176,
+      "residuals_at_degree": 506
+    },
+    {
+      "n": 49,
+      "nodes": 2918,
+      "rules": 2513,
+      "roots": 216,
+      "nonempty_roots": 177,
+      "residuals_at_degree": 550
+    },
+    {
+      "n": 50,
+      "nodes": 3117,
+      "rules": 2663,
+      "roots": 216,
+      "nonempty_roots": 176,
+      "residuals_at_degree": 571
+    },
+    {
+      "n": 51,
+      "nodes": 2954,
+      "rules": 2533,
+      "roots": 216,
+      "nonempty_roots": 176,
+      "residuals_at_degree": 542
+    },
+    {
+      "n": 52,
+      "nodes": 3073,
+      "rules": 2637,
+      "roots": 216,
+      "nonempty_roots": 175,
+      "residuals_at_degree": 561
+    },
+    {
+      "n": 53,
+      "nodes": 2944,
+      "rules": 2411,
+      "roots": 216,
+      "nonempty_roots": 175,
+      "residuals_at_degree": 627
+    },
+    {
+      "n": 54,
+      "nodes": 3052,
+      "rules": 2440,
+      "roots": 219,
+      "nonempty_roots": 177,
+      "residuals_at_degree": 687
+    },
+    {
+      "n": 55,
+      "nodes": 507,
+      "rules": 375,
+      "roots": 218,
+      "nonempty_roots": 176,
+      "residuals_at_degree": 159
+    },
+    {
+      "n": 56,
+      "nodes": 2346,
+      "rules": 1788,
+      "roots": 219,
+      "nonempty_roots": 177,
+      "residuals_at_degree": 654
+    },
+    {
+      "n": 57,
+      "nodes": 2256,
+      "rules": 1689,
+      "roots": 219,
+      "nonempty_roots": 177,
+      "residuals_at_degree": 617
+    },
+    {
+      "n": 58,
+      "nodes": 1955,
+      "rules": 1570,
+      "roots": 220,
+      "nonempty_roots": 177,
+      "residuals_at_degree": 486
+    },
+    {
+      "n": 59,
+      "nodes": 2728,
+      "rules": 2273,
+      "roots": 220,
+      "nonempty_roots": 177,
+      "residuals_at_degree": 659
+    },
+    {
+      "n": 60,
+      "nodes": 2388,
+      "rules": 1773,
+      "roots": 222,
+      "nonempty_roots": 178,
+      "residuals_at_degree": 721
+    },
+    {
+      "n": 61,
+      "nodes": 2801,
+      "rules": 2160,
+      "roots": 223,
+      "nonempty_roots": 178,
+      "residuals_at_degree": 722
+    },
+    {
+      "n": 62,
+      "nodes": 3191,
+      "rules": 2342,
+      "roots": 222,
+      "nonempty_roots": 177,
+      "residuals_at_degree": 846
+    },
+    {
+      "n": 63,
+      "nodes": 2031,
+      "rules": 1656,
+      "roots": 224,
+      "nonempty_roots": 179,
+      "residuals_at_degree": 573
+    },
+    {
+      "n": 64,
+      "nodes": 2671,
+      "rules": 2175,
+      "roots": 225,
+      "nonempty_roots": 180,
+      "residuals_at_degree": 722
+    },
+    {
+      "n": 65,
+      "nodes": 2972,
+      "rules": 2503,
+      "roots": 226,
+      "nonempty_roots": 181,
+      "residuals_at_degree": 805
+    },
+    {
+      "n": 66,
+      "nodes": 2516,
+      "rules": 2115,
+      "roots": 227,
+      "nonempty_roots": 181,
+      "residuals_at_degree": 710
+    },
+    {
+      "n": 67,
+      "nodes": 2788,
+      "rules": 2317,
+      "roots": 226,
+      "nonempty_roots": 180,
+      "residuals_at_degree": 835
+    },
+    {
+      "n": 68,
+      "nodes": 3096,
+      "rules": 2503,
+      "roots": 227,
+      "nonempty_roots": 181,
+      "residuals_at_degree": 906
+    },
+    {
+      "n": 69,
+      "nodes": 2544,
+      "rules": 1985,
+      "roots": 229,
+      "nonempty_roots": 183,
+      "residuals_at_degree": 687
+    },
+    {
+      "n": 70,
+      "nodes": 3003,
+      "rules": 2360,
+      "roots": 230,
+      "nonempty_roots": 183,
+      "residuals_at_degree": 836
+    },
+    {
+      "n": 71,
+      "nodes": 2162,
+      "rules": 1675,
+      "roots": 230,
+      "nonempty_roots": 183,
+      "residuals_at_degree": 524
+    },
+    {
+      "n": 72,
+      "nodes": 3260,
+      "rules": 2555,
+      "roots": 230,
+      "nonempty_roots": 182,
+      "residuals_at_degree": 818
+    },
+    {
+      "n": 73,
+      "nodes": 3550,
+      "rules": 2911,
+      "roots": 230,
+      "nonempty_roots": 182,
+      "residuals_at_degree": 611
+    },
+    {
+      "n": 74,
+      "nodes": 3557,
+      "rules": 2875,
+      "roots": 230,
+      "nonempty_roots": 182,
+      "residuals_at_degree": 618
+    },
+    {
+      "n": 75,
+      "nodes": 3701,
+      "rules": 2994,
+      "roots": 231,
+      "nonempty_roots": 182,
+      "residuals_at_degree": 645
+    },
+    {
+      "n": 76,
+      "nodes": 3514,
+      "rules": 2867,
+      "roots": 231,
+      "nonempty_roots": 182,
+      "residuals_at_degree": 633
+    },
+    {
+      "n": 77,
+      "nodes": 3795,
+      "rules": 3140,
+      "roots": 231,
+      "nonempty_roots": 182,
+      "residuals_at_degree": 649
+    },
+    {
+      "n": 78,
+      "nodes": 3734,
+      "rules": 3070,
+      "roots": 231,
+      "nonempty_roots": 182,
+      "residuals_at_degree": 634
+    },
+    {
+      "n": 79,
+      "nodes": 3577,
+      "rules": 2939,
+      "roots": 230,
+      "nonempty_roots": 181,
+      "residuals_at_degree": 662
+    },
+    {
+      "n": 80,
+      "nodes": 3426,
+      "rules": 2829,
+      "roots": 230,
+      "nonempty_roots": 181,
+      "residuals_at_degree": 634
+    }
+  ],
+  "totals": {
+    "nodes": 108873,
+    "rules": 89472,
+    "roots": 12874,
+    "nonempty_roots": 10679,
+    "residuals_at_degree": 23643
+  }
+}

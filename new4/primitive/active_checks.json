@@ -1,0 +1,75 @@
+{
+  "totals": {
+    "active_proofs": 6,
+    "strict_rational_comparisons": 130,
+    "exact_identities": 7
+  },
+  "proofs": [
+    {
+      "id": "dominant_centered_all_degree",
+      "checker": "verify_dominant_all_degree.py",
+      "log": "verify_dominant_all_degree.log",
+      "strict_rational_comparisons": 18,
+      "exact_identities": 2,
+      "sha256": {
+        "checker": "00dfd908277acaa5aff2db6f4ba33cd5ce63d7b4592a5a764285f78e0208f92e",
+        "log": "016fad030b2196fe47939cd4aec21ec66c607bb4956348dc5be1c9690143f77b"
+      }
+    },
+    {
+      "id": "dominant_centered_N100",
+      "checker": "verify_dominant_centered.py",
+      "log": "verify_dominant_centered.log",
+      "strict_rational_comparisons": 20,
+      "exact_identities": 1,
+      "sha256": {
+        "checker": "1bc35289574a21bde7f52292eea2ec23829709e0fa7365d07cc8f92a843d2cd3",
+        "log": "33a07fe8d53f431a77db28a465df8694c7ac761a88f4c3ea29f4d534aa6dbfd9"
+      }
+    },
+    {
+      "id": "dominant_centered_N1000",
+      "checker": "verify_large_degree.py",
+      "log": "verify_large_degree.log",
+      "strict_rational_comparisons": 26,
+      "exact_identities": 0,
+      "sha256": {
+        "checker": "3fc5e87f109044a1d823f53b66df625a975d039fe44629e760df49f3a22b36f4",
+        "log": "d20e4543d3c70981a461e6fe019f2e9935b9c20a2df07a859e59c8137e03148e"
+      }
+    },
+    {
+      "id": "intermediate_charge",
+      "checker": "verify_intermediate_charge.py",
+      "log": "verify_intermediate_charge.log",
+      "strict_rational_comparisons": 20,
+      "exact_identities": 2,
+      "sha256": {
+        "checker": "c8b36c1f081187998b82cf5875e60651a8d06bafa7926a7b860312cad1017901",
+        "log": "83c81a0c1923fcddbb5680d2423baa2c5023b396c9d2107842c14564d5d64f36"
+      }
+    },
+    {
+      "id": "nondominant_charge",
+      "checker": "verify_nondominant_charge.py",
+      "log": "verify_nondominant_charge.log",
+      "strict_rational_comparisons": 24,
+      "exact_identities": 0,
+      "sha256": {
+        "checker": "90c22cadc3ec134a8f563e6ced585fc3af1c65c2b8f9ef744d2ae3275bd5923d",
+        "log": "d041f23cc270e2f9d03cf8ee7ccae346b01f01daef90d920db5d93ce8b80f296"
+      }
+    },
+    {
+      "id": "analytic_boundary_closure",
+      "checker": "verify_analytic_boundary_closure.py",
+      "log": "verify_analytic_boundary_closure.log",
+      "strict_rational_comparisons": 22,
+      "exact_identities": 2,
+      "sha256": {
+        "checker": "73f6488ebae9472edf019de55559517e3694320a15e1b36b502291a12314301f",
+        "log": "fbe41accd46704c4f11ee16d60f2bd3b7dc4198b40200465cecf239efcd85277"
+      }
+    }
+  ]
+}

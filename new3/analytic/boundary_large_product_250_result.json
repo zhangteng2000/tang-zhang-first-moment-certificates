@@ -1,0 +1,77 @@
+{
+  "status": "PASS",
+  "N_min": 250,
+  "a_min": "11/12",
+  "entropy_max": "(16/5)log N+1",
+  "time_breaks": [
+    "0",
+    "1/5",
+    "4/5",
+    "1"
+  ],
+  "assumptions": "All polynomial zeros in the unit disk, simple marked zero a, exact first reciprocal moment one; no centroid-sign or MEC condition.",
+  "scope": "Entire large-product branch for all N>=250 and a>=11/12. In particular every original outer a>=.925 range is included.",
+  "method": "Rational comparison of three elementary integrals. Entire unbounded degree range proved by monotonicity. Only e^(5/2)>12 and e^3>20 are used for exponentials.",
+  "rows": [
+    {
+      "entropy_range": "[5/2,5]",
+      "E_star": "5/2",
+      "s_upper": "61/50",
+      "d_lower": "219/500",
+      "early_rational_upper": "190625/2014362",
+      "middle_exponent": "9198/625",
+      "middle_rational_upper": "3843/4000000",
+      "late_rational_upper": "10675/16521",
+      "table_ceilings": [
+        "1/6",
+        "1/10",
+        "1/1000",
+        "13/20"
+      ],
+      "total_upper": "2753/3000"
+    },
+    {
+      "entropy_range": "[5,E0]",
+      "E_star": "5",
+      "s_upper": "31/10",
+      "d_lower": "27/100",
+      "early_rational_upper": "19375/30618",
+      "middle_exponent": "1134/125",
+      "middle_rational_upper": "1953/40000",
+      "late_rational_upper": "5425/18216",
+      "table_ceilings": [
+        "1/72",
+        "19/30",
+        "1/20",
+        "3/10"
+      ],
+      "total_upper": "359/360"
+    }
+  ],
+  "exact_comparison_count": 23,
+  "comparisons": {
+    "exp_5_over_2_above_12": "89/9216",
+    "exp_3_above_20": "41/4480",
+    "e_below_11_over_4": "19/600",
+    "log_250_above_5": "94949/1024",
+    "log_250_below_45_over_8": "97/8",
+    "entropy_cut_at_17": "33/5",
+    "entropy_cut_derivative": "77/535",
+    "second_moment_below_31_over_10": "129/6250",
+    "t_above_210": "5/72",
+    "medium_early": "27028/5035905",
+    "medium_middle": "157/4000000",
+    "medium_late": "1273/330420",
+    "medium_middle_exp_lower": "1698/625",
+    "medium_middle_monotonicity": "8573/625",
+    "medium_late_positive_denominator": "16521/250",
+    "medium_total_below_one": "247/3000",
+    "large_early": "41/76545",
+    "large_middle": "47/40000",
+    "large_late": "199/91080",
+    "large_middle_exp_lower": "9/125",
+    "large_middle_monotonicity": "1009/125",
+    "large_late_positive_denominator": "759/25",
+    "large_total_below_one": "1/360"
+  }
+}

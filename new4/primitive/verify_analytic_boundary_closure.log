@@ -1,0 +1,24 @@
+PASS H > 117 from the disk: 990.756 < 1000
+PASS D > .965: 0.931225 < 0.931486905435
+PASS D < 1.003: 1.00200400802 < 1.003
+PASS logarithmic coefficient below 1.03: 1.02273653698 < 1.03
+PASS exp(c) Taylor lower reciprocal: 2.80104198762 < 2.80106579679
+PASS exp(c) Taylor lower 2.8: 2.8 < 2.80106579679
+PASS exp(13c) lower: 600000 < 650211.14225
+PASS closed-form first moment: 0.606 < 0.606078125491
+PASS individual radial moment: 0.58 < 0.586475866518
+PASS head probability: 0.212336453632 < 0.213
+PASS exp(5) Taylor lower: 148 < 148.37958008
+PASS tail probability: 0.102292707215 < 0.103
+PASS central radial mass: 0.68 < 0.684
+PASS log L quadratic coefficient: 0.504169203563 < 0.51
+PASS telescoping coefficient: 6.44312598996 < 6.5
+PASS square-root upper: 0.0100200400802 < 0.01004004
+PASS telescoping error: 0.6838 < 0.684
+PASS primitive contradiction after telescoping: 0.001 < 0.1462
+PASS rest squared mass: 249 < 249.75
+PASS small-index residual: 0.0006 < 0.001624
+PASS large good residual: 0.0006 < 0.0129978
+PASS large eligible residual: 0.0006 < 0.00064989
+
+All 22 exact rational comparisons and 2 final identities passed.

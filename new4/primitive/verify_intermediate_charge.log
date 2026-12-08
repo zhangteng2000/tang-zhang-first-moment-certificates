@@ -1,0 +1,22 @@
+PASS z lower: 0.87 < 0.871452991453
+PASS D upper: 1.00200400802 < 1.003
+PASS u endpoint comparison: 20.59225 < 28.6225
+PASS f numerator: 4.75 < 4.7638396515
+PASS f star upper: 0.165953358372 < 0.166666666667
+PASS h lower-line at left endpoint: 0.102269444444 < 0.102443052212
+PASS h lower-line at right endpoint: 0.121366666667 < 0.121399176955
+PASS concave quadratic at z=.87: 0.0915 < 0.0916699026525
+PASS concave quadratic at z=1: 0.0915 < 0.0948316666667
+PASS centered endpoint exponent: 101 < 101.96
+PASS uniform centered endpoint: 1.29998595401e-37 < 1e-08
+PASS k lower as .98p: 0.0171111111111 < 0.0176
+PASS variance denominator: 0 < 0.739691795085
+PASS mean denominator at right endpoint: 0 < 0.1565531996
+PASS convex g at left endpoint: 17.2891599071 < 17.9
+PASS convex g at right endpoint: 17.7879979912 < 17.9
+PASS U/W bound: 17.9000000021 < 18
+PASS charge divided W below .2: 0.0767756278778 < 0.077
+PASS charge divided W above .2: 0.0856413682065 < 0.086
+PASS uniform residual: 0.0003 < 0.000385
+
+All 20 exact rational comparisons and 2 final identities passed.

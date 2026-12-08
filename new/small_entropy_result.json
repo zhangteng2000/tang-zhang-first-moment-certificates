@@ -1,0 +1,116 @@
+{
+  "status": "PASS",
+  "theorem": "At 0<a<1 and E|q|=1, Na^2>=200 and Re(E zeta)<=a/4 exclude P>=2/5.",
+  "proof_method": "Two ordinary one-deletion integration by parts estimates and concentration 23/20.",
+  "comparison_domain": "Entire 0<=u=a^2<=1 and t=Na^2>=200; no parameter sampling.",
+  "rational_margins": {
+    "inverse_entropy_constant": "479/5664330",
+    "initial_entropy_bound": "1/6",
+    "first_radius_cutoff": "11/64",
+    "second_radius_cutoff": "1/720",
+    "second_B_square_completion": "29/30000",
+    "endpoint_exponential_bound": "2348",
+    "g1_derivative_bound": "14681/2067630",
+    "g2_derivative_bound": "1267/155520",
+    "g1_sqrt_monotonicity": "5/12",
+    "g2_sqrt_monotonicity": "13/30",
+    "first_IBP_margin": "45413/15870000",
+    "second_IBP_margin": "3631/10890000"
+  },
+  "first_B_difference_coefficients": [
+    "0",
+    "23/15000",
+    "1513/250000",
+    "21/2000",
+    "1/1600"
+  ],
+  "second_B_difference_coefficients": [
+    "0",
+    "37/15000",
+    "-3684019/405000000",
+    "343/20000",
+    "49/40000"
+  ],
+  "second_B_remainder_coefficients": [
+    "0",
+    "0",
+    "365981/405000000",
+    "29/60000",
+    "49/40000"
+  ],
+  "sources": [
+    {
+      "branch": "U compact",
+      "path": "arguments/compact-large.html",
+      "sha256": "592138185458163820d6456d9f5c0ef01ed17ec5414ed201d94d60b0aa3d149e",
+      "N_lower": 1000,
+      "a_lower": "1/2",
+      "retained_strict_P_lower": "129/250",
+      "entire_region_minimum_Na2": "250",
+      "margin_Na2_minus_200": "50",
+      "predecessor_excerpt": ")] has a single interior maximum on [.5,1] and the endpoint values exceed .0975. Thus the full-segment one-deletion IBP error is at most 1.056/(.0935\u00b2a\u00b2N)+exp(\u2212.0975a\u00b2N)<.484. Now P>.516, E<.663, every r<2.71 and H\u00b2\u2212N\u22644.3E<3. Unweighted Cauchy gives E_mean r|\u03b6|\u2264sqrt(1.003[1\u2212a\u00b2/2+.007])",
+      "scope": "Negative critical centroid branch; all other source hypotheses retained."
+    },
+    {
+      "branch": "U boundary",
+      "path": "arguments/boundary-large.html",
+      "sha256": "3ed17437601f6e7392f708df659d4eff1e44f6f5cc9df80779c8bd36b29054b4",
+      "N_lower": 1000,
+      "a_lower": "499/500",
+      "retained_strict_P_lower": "11/20",
+      "entire_region_minimum_Na2": "249001/250",
+      "margin_Na2_minus_200": "199001/250",
+      "predecessor_excerpt": " value at r=.5 is 2/(log 2\u2212.5)<10.36. Therefore E_mean(1\u2212|\u03b6|\u00b2)\u2265a\u00b2/2\u221210.36E\u2080/N>.258, and E_mean|1\u2212aq|\u22641\u2212.0645. One-deletion IBP as in Chord, primitive and deletion estimates yields P>.55 since the error is \u22641.77N/(.0645N\u22121)\u00b2+exp(\u2212.0645N)<.44. Now E<.60. Thus all .5\u2264r\u22642.6, and the same ",
+      "scope": "Negative critical centroid branch; all other source hypotheses retained."
+    },
+    {
+      "branch": "H 300 through 500",
+      "path": "arguments/boundary-300.html",
+      "sha256": "7bbeb5d30c880ae2ebf4357f0131002fa85fc5805a4b73d5a522f994cb7ef2c9",
+      "N_lower": 300,
+      "a_lower": "37/40",
+      "retained_strict_P_lower": "23/50",
+      "entire_region_minimum_Na2": "4107/16",
+      "margin_Na2_minus_200": "907/16",
+      "predecessor_excerpt": "9. If Re c\u2264a/4, the inverse radius entropy and weighted Schwarz give E_mean|1\u2212aq|\u22641\u2212[a\u00b2/2\u221210.36E/N]/[2(1+a)]<1\u2212.085. Thus the full first IBP gives P>1\u22121.061N/(.085N\u22121)\u00b2\u2212exp(\u2212.085N)>.46. Hence E<.78, H\u00b2\u2264N+4, and E_mean|\u03b6|\u00b2\u22641\u2212.925\u00b2/2+10.36\u00b7.78/300<.600. In particular B=E_mean|1\u2212aq|<.78",
+      "scope": "Negative critical centroid branch; all other source hypotheses retained."
+    },
+    {
+      "branch": "H 250 through 300",
+      "path": "arguments/boundary-250.html",
+      "sha256": "883dea4e2dda5d87b8e0a3264fc9f61dc7f7487417dad1818d928adb58e45f9b",
+      "N_lower": 250,
+      "a_lower": "24/25",
+      "retained_strict_P_lower": "2/5",
+      "entire_region_minimum_Na2": "1152/5",
+      "margin_Na2_minus_200": "152/5",
+      "predecessor_excerpt": "eds .12a\u00b2N, and the error is below .33. In the negative-centroid case the origin drift is at least [(.96\u00b2/2)\u221210.36\u00b72.5/250]/4>.089. Hence P>1\u22121.073\u00b7250/(.089\u00b7250\u22121)\u00b2\u2212exp(\u2212.089\u00b7250)>.40, E<.92 and H\u00b2\u2212N<4.4 (using \u03c6(x)/x\u00b2 at x=2.2). It follows from Schwarz that E_mean r|\u03b6|\u2264sqrt(1.0176[",
+      "scope": "Negative critical centroid branch; all other source hypotheses retained."
+    },
+    {
+      "branch": "H .925 to .96 join",
+      "path": "arguments/boundary-seam.html",
+      "sha256": "40750f73dbad9cd5cdcef35847c667bdcb0bfdbebd952415e7682fb154314151",
+      "N_lower": 250,
+      "a_lower": "37/40",
+      "retained_strict_P_lower": "9/10",
+      "entire_region_minimum_Na2": "6845/32",
+      "margin_Na2_minus_200": "445/32",
+      "predecessor_excerpt": "0827\u00b7250)>.36, so E<1.03. The radius-entropy bound then gives H\u00b2\u22641.021N (r\u22121\u22642.2). Schwarz gives B=E_mean r|\u03b6|\u2264sqrt(1.021[1\u2212.925\u00b2/2+10.36\u00b71.03/250])<.793. A further full IBP gives P,|\u03bc|>.90. In the centered estimate n a\u00b2/(.207N\u22122)\u00b3<119/N\u00b2, and .793^n<.001\u03b4 since \u03b4\u2265.04. Thus .001+119(3.26/",
+      "scope": "Negative critical centroid branch; all other source hypotheses retained."
+    },
+    {
+      "branch": "H 500 through 1000, a>=.93",
+      "path": "arguments/boundary-500.html",
+      "sha256": "363528982a09074c56f5039561c598232dc27556d3c5b84ca2704a8390b1847c",
+      "N_lower": 500,
+      "a_lower": "93/100",
+      "retained_strict_P_lower": "21/50",
+      "entire_region_minimum_Na2": "8649/20",
+      "margin_Na2_minus_200": "4649/20",
+      "predecessor_excerpt": ".193 and E<1.65. On [.5,.6] the slope now exceeds .128, and on [.6,1] .1164; H\u00b2\u22641.023N, since r\u22121<3.1 and \u03c6(3.1)>1.68, giving \u03a3(r\u22121)\u00b2<(3.1\u00b2/1.68)1.65<9.45. The next full IBP gives P>.42 and E<.87; using the sharper errors .569 and .464 respectively gives E<.85. Since \u03c6(2)>.85, H\u00b2\u22641.00",
+      "scope": "Negative critical centroid branch; all other source hypotheses retained."
+    }
+  ],
+  "original_predecessor_estimates_rerun": false
+}

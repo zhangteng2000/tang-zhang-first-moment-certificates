@@ -1,0 +1,206 @@
+{
+  "status": "PASS",
+  "theorem": "n>=10, 0<n*(1-a)<=1/10, E|q|=1 excludes E|q|^2<=11/10",
+  "source_files": 9,
+  "degrees": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "all_original_regular_corner_regions_contained": true,
+  "rational_margins": {
+    "order3_square_margin": "17/245000",
+    "orders4_5_square_margin": "19031/156800000",
+    "segment_base_margin": "1/4000",
+    "segment_square_root_margin": "13/800",
+    "total_error_margin": "969643/98304000",
+    "log_entropy_gap_1": "1/576",
+    "log_entropy_gap_2": "124/32121",
+    "S_bound_square_margin": "9/1600",
+    "e_bound_margin": "17/27000",
+    "final_corner_gap": "44143/20000000"
+  },
+  "sources": [
+    {
+      "path": "degrees/finite/certified_audit.cpp",
+      "sha256": "c88d1aacbdbf738b8acdfbfb3a1d17ae95a14ba6c84a030ad480a26865b9def3",
+      "line": 143,
+      "branch": "if(g.dl.h<=(N==9?.00999:.00499)&&r.u.h<=.09999)return true; // explicit analytic local lemma, recorded separately.",
+      "threshold_kind": "degree-dependent",
+      "containment": [
+        {
+          "degree": 10,
+          "binary_delta_upper": "5758842915511201/576460752303423488",
+          "binary_U_upper": "3602519413926207/36028797018963968",
+          "old_rational_delta_width": "1/100",
+          "new_ndelta_margin": "144115188075847/1441151880758558720"
+        }
+      ]
+    },
+    {
+      "path": "degrees/finite/certwater_audit.cpp",
+      "sha256": "042e936d5b961bdfd9e2f81c9390c7debad45845e82c3034205e67ab094cb243",
+      "line": 212,
+      "branch": "if(g.dl.h<=(N==9?.00999:.00499)&&r.u.h<=.09999)return true; // explicit analytic local lemma, recorded separately.",
+      "threshold_kind": "degree-dependent",
+      "containment": [
+        {
+          "degree": 11,
+          "binary_delta_upper": "2876539153994083/576460752303423488",
+          "binary_U_upper": "3602519413926207/36028797018963968",
+          "old_rational_delta_width": "1/200",
+          "new_ndelta_margin": "130020722682037179/2882303761517117440"
+        }
+      ]
+    },
+    {
+      "path": "degrees/finite/certconcdual.cpp",
+      "sha256": "3180b54237a9c102f0ad819afa5e2d67fcd3afdf200f45e3d1d67f9d2ebad04c",
+      "line": 249,
+      "branch": "if(g.dl.h<=(N==9?.00999:.00499)&&r.u.h<=.09999)return true; // explicit analytic local lemma, recorded separately.",
+      "threshold_kind": "degree-dependent",
+      "containment": [
+        {
+          "degree": 12,
+          "binary_delta_upper": "2876539153994083/576460752303423488",
+          "binary_U_upper": "3602519413926207/36028797018963968",
+          "old_rational_delta_width": "1/200",
+          "new_ndelta_margin": "28909506728016691/720575940379279360"
+        },
+        {
+          "degree": 13,
+          "binary_delta_upper": "2876539153994083/576460752303423488",
+          "binary_U_upper": "3602519413926207/36028797018963968",
+          "old_rational_delta_width": "1/200",
+          "new_ndelta_margin": "101255331142096349/2882303761517117440"
+        }
+      ]
+    },
+    {
+      "path": "degrees/finite/certtranslated.cpp",
+      "sha256": "9f20c35a2e4a7706f8c2c593b8d5d5d6adc5388814fe3e76e1c39f33c775b34a",
+      "line": 268,
+      "branch": "if(g.dl.h<=(N==9?.00999:.00499)&&r.u.h<=.09999)return true; // explicit analytic local lemma, recorded separately.",
+      "threshold_kind": "degree-dependent",
+      "containment": [
+        {
+          "degree": 13,
+          "binary_delta_upper": "2876539153994083/576460752303423488",
+          "binary_U_upper": "3602519413926207/36028797018963968",
+          "old_rational_delta_width": "1/200",
+          "new_ndelta_margin": "101255331142096349/2882303761517117440"
+        },
+        {
+          "degree": 14,
+          "binary_delta_upper": "2876539153994083/576460752303423488",
+          "binary_U_upper": "3602519413926207/36028797018963968",
+          "old_rational_delta_width": "1/200",
+          "new_ndelta_margin": "43436317686062967/1441151880758558720"
+        },
+        {
+          "degree": 15,
+          "binary_delta_upper": "2876539153994083/576460752303423488",
+          "binary_U_upper": "3602519413926207/36028797018963968",
+          "old_rational_delta_width": "1/200",
+          "new_ndelta_margin": "72489939602155519/2882303761517117440"
+        }
+      ]
+    },
+    {
+      "path": "degrees/allrange/nov26/moment_cert.cpp",
+      "sha256": "1bf77ebc1959ad6eaa145aa8561608728190eb650e6aa7cf0cffad5c41e73653",
+      "line": 285,
+      "branch": "if(g.dl.h<=.00499&&r.u.h<=.09999)return true;",
+      "threshold_kind": "uniform .00499",
+      "containment": [
+        {
+          "degree": 16,
+          "binary_delta_upper": "2876539153994083/576460752303423488",
+          "binary_U_upper": "3602519413926207/36028797018963968",
+          "old_rational_delta_width": "1/200",
+          "new_ndelta_margin": "3631702739511569/180143985094819840"
+        },
+        {
+          "degree": 17,
+          "binary_delta_upper": "2876539153994083/576460752303423488",
+          "binary_U_upper": "3602519413926207/36028797018963968",
+          "old_rational_delta_width": "1/200",
+          "new_ndelta_margin": "43724548062214689/2882303761517117440"
+        }
+      ]
+    },
+    {
+      "path": "degrees/n18/sources/scaledprefix.cpp",
+      "sha256": "5d6e2f371bcb8816c32b170dfd23d4fa66b6fc0c065ae7dc00edcaef5c793005",
+      "line": 417,
+      "branch": "if(g.dl.h<=.00499&&r.u.h<=.09999)return true;",
+      "threshold_kind": "uniform .00499",
+      "containment": [
+        {
+          "degree": 18,
+          "binary_delta_upper": "2876539153994083/576460752303423488",
+          "binary_U_upper": "3602519413926207/36028797018963968",
+          "old_rational_delta_width": "1/200",
+          "new_ndelta_margin": "14670926146122137/1441151880758558720"
+        }
+      ]
+    },
+    {
+      "path": "degrees/n19/sources/scaledprefix.cpp",
+      "sha256": "5d6e2f371bcb8816c32b170dfd23d4fa66b6fc0c065ae7dc00edcaef5c793005",
+      "line": 417,
+      "branch": "if(g.dl.h<=.00499&&r.u.h<=.09999)return true;",
+      "threshold_kind": "uniform .00499",
+      "containment": [
+        {
+          "degree": 19,
+          "binary_delta_upper": "2876539153994083/576460752303423488",
+          "binary_U_upper": "3602519413926207/36028797018963968",
+          "old_rational_delta_width": "1/200",
+          "new_ndelta_margin": "14959156522273859/2882303761517117440"
+        }
+      ]
+    },
+    {
+      "path": "degrees/n20/sources/scaledprefix.cpp",
+      "sha256": "5d6e2f371bcb8816c32b170dfd23d4fa66b6fc0c065ae7dc00edcaef5c793005",
+      "line": 417,
+      "branch": "if(g.dl.h<=.00499&&r.u.h<=.09999)return true;",
+      "threshold_kind": "uniform .00499",
+      "containment": [
+        {
+          "degree": 20,
+          "binary_delta_upper": "2876539153994083/576460752303423488",
+          "binary_U_upper": "3602519413926207/36028797018963968",
+          "old_rational_delta_width": "1/200",
+          "new_ndelta_margin": "144115188075861/720575940379279360"
+        }
+      ]
+    },
+    {
+      "path": "degrees/n20/sources/tightfast.cpp",
+      "sha256": "bcf5ced8ab36c181edb1e913ed1a8429d857fe7f69cb0616ec73f94552491006",
+      "line": 461,
+      "branch": "if(g.dl.h<=.00499&&r.u.h<=.09999)return true;",
+      "threshold_kind": "uniform .00499",
+      "containment": [
+        {
+          "degree": 20,
+          "binary_delta_upper": "2876539153994083/576460752303423488",
+          "binary_U_upper": "3602519413926207/36028797018963968",
+          "old_rational_delta_width": "1/200",
+          "new_ndelta_margin": "144115188075861/720575940379279360"
+        }
+      ]
+    }
+  ],
+  "scope": "Exact comparison and source containment only; no new low-degree interval replay."
+}

@@ -1,0 +1,26 @@
+{
+  "integer_range": [
+    90,
+    250
+  ],
+  "original_base_calls": 2137,
+  "scheduled_extra": 6543,
+  "actually_recomputed": 6543,
+  "remaining": 0,
+  "actual_by_cut": {
+    "94": 4,
+    "96": 1,
+    "101": 2137,
+    "126": 241,
+    "151": 2107,
+    "201": 2053
+  },
+  "scheduled_by_cut": {
+    "94": 4,
+    "96": 1,
+    "101": 2137,
+    "126": 241,
+    "151": 2107,
+    "201": 2053
+  }
+}

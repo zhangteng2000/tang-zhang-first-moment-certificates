@@ -1,0 +1,13 @@
+{
+  "kernel_relative": "new4/matrix/joint_corrected_kernel",
+  "source_name": "joint_quartic_correction.cpp",
+  "binary_name": "joint_quartic_correction",
+  "N": 61,
+  "returncode": 0,
+  "seconds": 703.5900599956512,
+  "final": "FINAL N 61 jobs 241 nodes 31263 leaves 15752 pending 0 worst 0.9999997522085361",
+  "trace_sha256": "98268bf7281acc0bab9e127f12d25f0869f9292a68a57bd486f8556abfa640d6",
+  "input_sha256": "c04f80dc041b9eb980bfaeaa4d8a71652555202ea1cbbaa9657d778858b1236f",
+  "log_sha256": "96d896d1f8eb94a383118792144df2557ca66815b56b822bbffe79126a4f13fa",
+  "pending_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

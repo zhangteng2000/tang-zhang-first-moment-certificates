@@ -1,0 +1,46 @@
+{
+  "status": "ALL_RECORDED_RULES_VALIDATED",
+  "parameters": {
+    "N": 62,
+    "panels": 256,
+    "max_panels": 8192,
+    "version": "v5",
+    "concentration_sha256": null
+  },
+  "state": {
+    "last_verified_line": 10997,
+    "accepted_integral_leaves": 5277,
+    "nodes": 10997,
+    "empty_configurations": 0,
+    "baseline_only_leaves": 219,
+    "worst_independent_upper": 0.9999999299926396,
+    "rules": {
+      "5": 5277,
+      "0": 5468,
+      "6": 252
+    },
+    "panels_used": {
+      "256": 2739,
+      "512": 1177,
+      "1024": 506,
+      "2048": 372,
+      "8192": 167,
+      "4096": 316
+    }
+  },
+  "trace_sha256": "bea6227c2f3f56abf7cdee4558e0a7573fb04b44e27b3db06e91a27855f4a94c",
+  "source_sha256": {
+    "replay_trace.py": "3fcfa2e82431fd6270c5b0f61312a75d3a2d8d9e4dcf3b28f86b053f71e341af",
+    "binary_interval.py": "81786e61c5647c9be4b1de9cb785fc3009ab54a4ae36adfb6d21f7b23a934b3a",
+    "checker_joint_correction.py": "5fea5d2454073bf452be2ea9fa25b161a307b2e00267f6fa67d3f95c3fb9f419",
+    "verify_contract.py": "bf7f05ef87766ceca8609bf9dcae32c1c4db943454e670779e589a8ef4997242"
+  },
+  "seconds": 265.9764351050003,
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "gmpy2": "2.3.2",
+    "mpfr": "MPFR 4.2.2"
+  },
+  "scope": "All processed trace rows have independently validated contractions; all processed rule-6 leaves have a 128-bit reflection rejection; all processed rule-5 leaves have a freshly computed closed-box Python upper bound below one. This report does not assert closed-tree coverage or that unprocessed pending boxes are certified."
+}

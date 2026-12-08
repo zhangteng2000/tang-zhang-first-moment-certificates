@@ -1,0 +1,81 @@
+entry	parameters	checker	transcript	selector
+R1	N=20..39; a=[1000/10000,2000/10000]; step=50/10000	radius/finite.cpp	radius/radius-trial.jsonl	1
+R1	N=40..59; a=[1000/10000,2000/10000]; step=50/10000	radius/finite.cpp	radius/radius-trial.jsonl	2
+R1	N=60..79; a=[1000/10000,2000/10000]; step=50/10000	radius/finite.cpp	radius/radius-trial.jsonl	3
+R1	N=80..109; a=[1000/10000,2000/10000]; step=50/10000	radius/finite.cpp	radius/radius-trial.jsonl	4
+R1	N=110..139; a=[1000/10000,2000/10000]; step=50/10000	radius/finite.cpp	radius/radius-trial.jsonl	5
+R1	N=140..169; a=[1000/10000,2000/10000]; step=50/10000	radius/finite.cpp	radius/radius-trial.jsonl	6
+R1	N=170..199; a=[1000/10000,2000/10000]; step=50/10000	radius/finite.cpp	radius/radius-trial.jsonl	7
+R1	N=200..229; a=[1000/10000,2000/10000]; step=50/10000	radius/finite.cpp	radius/radius-trial.jsonl	8
+R1	N=230..250; a=[1000/10000,2000/10000]; step=50/10000	radius/finite.cpp	radius/radius-trial.jsonl	9
+R1	N=20..39; a=[2000/10000,2400/10000]; step=40/10000	radius/finite.cpp	radius/radius-trial.jsonl	10
+R1	N=40..59; a=[2000/10000,2400/10000]; step=40/10000	radius/finite.cpp	radius/radius-trial.jsonl	11
+R1	N=60..79; a=[2000/10000,2400/10000]; step=40/10000	radius/finite.cpp	radius/radius-trial.jsonl	12
+R1	N=80..109; a=[2000/10000,2400/10000]; step=40/10000	radius/finite.cpp	radius/radius-trial.jsonl	13
+R1	N=110..139; a=[2000/10000,2400/10000]; step=40/10000	radius/finite.cpp	radius/radius-trial.jsonl	14
+R1	N=140..169; a=[2000/10000,2400/10000]; step=40/10000	radius/finite.cpp	radius/radius-trial.jsonl	15
+R1	N=170..199; a=[2000/10000,2400/10000]; step=40/10000	radius/finite.cpp	radius/radius-trial.jsonl	16
+R1	N=200..229; a=[2000/10000,2400/10000]; step=40/10000	radius/finite.cpp	radius/radius-trial.jsonl	17
+R1	N=230..250; a=[2000/10000,2400/10000]; step=40/10000	radius/finite.cpp	radius/radius-trial.jsonl	18
+R1	N=20..39; a=[2400/10000,2500/10000]; step=25/10000	radius/finite.cpp	radius/radius-trial.jsonl	19
+R1	N=40..59; a=[2400/10000,2500/10000]; step=25/10000	radius/finite.cpp	radius/radius-trial.jsonl	20
+R1	N=60..79; a=[2400/10000,2500/10000]; step=25/10000	radius/finite.cpp	radius/radius-trial.jsonl	21
+R1	N=20..39; a=[2500/10000,2900/10000]; step=25/10000	radius/finite.cpp	radius/radius-trial.jsonl	22
+R1	N=40..59; a=[2500/10000,2900/10000]; step=25/10000	radius/finite.cpp	radius/radius-trial.jsonl	23
+R1	N=60..79; a=[2500/10000,2900/10000]; step=25/10000	radius/finite.cpp	radius/radius-trial.jsonl	24
+R1	N=20..39; a=[2900/10000,3100/10000]; step=25/10000	radius/finite.cpp	radius/radius-trial.jsonl	25
+R1	N=40..59; a=[2900/10000,3100/10000]; step=25/10000	radius/finite.cpp	radius/radius-trial.jsonl	26
+R1	N=60..79; a=[2900/10000,3100/10000]; step=25/10000	radius/finite.cpp	radius/radius-trial.jsonl	27
+R1	N=20..39; a=[3100/10000,3200/10000]; step=20/10000	radius/finite.cpp	radius/radius-trial.jsonl	28
+R1	N=40..59; a=[3100/10000,3200/10000]; step=20/10000	radius/finite.cpp	radius/radius-trial.jsonl	29
+R1	N=60..79; a=[3100/10000,3200/10000]; step=20/10000	radius/finite.cpp	radius/radius-trial.jsonl	30
+R1	N=20..39; a=[3200/10000,3300/10000]; step=25/10000	radius/finite.cpp	radius/radius-trial.jsonl	31
+R1	N=40..59; a=[3200/10000,3300/10000]; step=25/10000	radius/finite.cpp	radius/radius-trial.jsonl	32
+R1	N=60..79; a=[3200/10000,3300/10000]; step=25/10000	radius/finite.cpp	radius/radius-trial.jsonl	33
+R1	N=20..39; a=[3300/10000,3334/10000]; step=17/10000	radius/finite.cpp	radius/radius-trial.jsonl	34
+R1	N=40..59; a=[3300/10000,3334/10000]; step=17/10000	radius/finite.cpp	radius/radius-trial.jsonl	35
+R1	N=60..79; a=[3300/10000,3334/10000]; step=17/10000	radius/finite.cpp	radius/radius-trial.jsonl	36
+V	N=[19, 27]; leaves=183	variance/verify.cpp	variance/intervals.json	blocks[0]
+V	N=[28, 39]; leaves=346	variance/verify.cpp	variance/intervals.json	blocks[1]
+V	N=[40, 55]; leaves=717	variance/verify.cpp	variance/intervals.json	blocks[2]
+V	N=[56, 70]; leaves=961	variance/verify.cpp	variance/intervals.json	blocks[3]
+V	N=[71, 84]; leaves=1891	variance/verify.cpp	variance/intervals.json	blocks[4]
+V	N=[85, 99]; leaves=4285	variance/verify.cpp	variance/intervals.json	blocks[5]
+H	high 6 0.07284557512511061	degrees/effective/nov26/threshold500/certificate.py	degrees/effective/nov26/threshold500/rechecked.out	1
+H	small 42 0.01103356826088373	degrees/effective/nov26/threshold500/certificate.py	degrees/effective/nov26/threshold500/rechecked.out	2
+H	pair 75 0.0013431333688545355	degrees/effective/nov26/threshold500/certificate.py	degrees/effective/nov26/threshold500/rechecked.out	3
+H	strong 4 0.00028031327021259885	degrees/effective/nov26/threshold500/certificate.py	degrees/effective/nov26/threshold500/rechecked.out	4
+H	density 13 0.0008796671007309246	degrees/effective/nov26/threshold500/certificate.py	degrees/effective/nov26/threshold500/rechecked.out	5
+H	threshold300 group 0 471 0.000201684427241247	degrees/effective/nov26/threshold300/widecert.py	degrees/effective/nov26/threshold300/widecert.log	11
+H	threshold300 group 1 93 0.000240245665348313	degrees/effective/nov26/threshold300/widecert.py	degrees/effective/nov26/threshold300/widecert.log	1
+H	threshold300 group 2 117 0.00029348735388221915	degrees/effective/nov26/threshold300/widecert.py	degrees/effective/nov26/threshold300/widecert.log	2
+H	threshold300 group 3 62 0.00020416613860773405	degrees/effective/nov26/threshold300/widecert.py	degrees/effective/nov26/threshold300/widecert.log	4
+H	threshold300 group 4 64 0.0004097266662746442	degrees/effective/nov26/threshold300/widecert.py	degrees/effective/nov26/threshold300/widecert.log	10
+H	threshold300 group 5 19 0.0006380577658485191	degrees/effective/nov26/threshold300/widecert.py	degrees/effective/nov26/threshold300/widecert.log	3
+H	threshold300 group 6 10 0.00047601175982319235	degrees/effective/nov26/threshold300/widecert.py	degrees/effective/nov26/threshold300/widecert.log	5
+H	threshold300 group 7 7 0.00037196690674807186	degrees/effective/nov26/threshold300/widecert.py	degrees/effective/nov26/threshold300/widecert.log	7
+H	threshold300 group 8 2 0.0006682890714453366	degrees/effective/nov26/threshold300/widecert.py	degrees/effective/nov26/threshold300/widecert.log	6
+H	threshold300 group 9 3 0.1454310950571144	degrees/effective/nov26/threshold300/widecert.py	degrees/effective/nov26/threshold300/widecert.log	9
+H	threshold300 group 10 28 0.012324409176757199	degrees/effective/nov26/threshold300/widecert.py	degrees/effective/nov26/threshold300/widecert.log	8
+H	threshold250_seam group 0 549 0.00012487387351877246	degrees/effective/nov26/threshold250_seam/widecert.py	degrees/effective/nov26/threshold250_seam/log0	2
+H	threshold250_seam group 1 140 0.0001628119513440771	degrees/effective/nov26/threshold250_seam/widecert.py	degrees/effective/nov26/threshold250_seam/log1	2
+H	threshold250_seam group 2 212 0.00014504105768815592	degrees/effective/nov26/threshold250_seam/widecert.py	degrees/effective/nov26/threshold250_seam/log2	2
+H	threshold250_seam group 3 106 0.0002867129830945947	degrees/effective/nov26/threshold250_seam/widecert.py	degrees/effective/nov26/threshold250_seam/log3	2
+H	threshold250_seam group 4 118 0.0007779264206537261	degrees/effective/nov26/threshold250_seam/widecert.py	degrees/effective/nov26/threshold250_seam/log4	2
+H	threshold250_seam group 5 108 1	degrees/effective/nov26/threshold250_seam/widecert.py	degrees/effective/nov26/threshold250_seam/log5	2
+H	threshold250_seam group 6 75 1	degrees/effective/nov26/threshold250_seam/widecert.py	degrees/effective/nov26/threshold250_seam/log6	2
+H	threshold250_seam group 7 8 1	degrees/effective/nov26/threshold250_seam/widecert.py	degrees/effective/nov26/threshold250_seam/log7	2
+H	threshold250_seam group 8 4 1	degrees/effective/nov26/threshold250_seam/widecert.py	degrees/effective/nov26/threshold250_seam/log8	2
+H	threshold250_seam group 9 3 0.1893449712531518	degrees/effective/nov26/threshold250_seam/widecert.py	degrees/effective/nov26/threshold250_seam/log9	2
+H	threshold250_seam group 10 13 0.015074251171621748	degrees/effective/nov26/threshold250_seam/widecert.py	degrees/effective/nov26/threshold250_seam/log10	2
+H	threshold250 group 0 471 0.004007361718904626	degrees/effective/nov26/threshold250/widecert.py	degrees/effective/nov26/threshold250/log0	2
+H	threshold250 group 1 95 0.0017792113298509564	degrees/effective/nov26/threshold250/widecert.py	degrees/effective/nov26/threshold250/log1	2
+H	threshold250 group 2 179 0.00015184294805741942	degrees/effective/nov26/threshold250/widecert.py	degrees/effective/nov26/threshold250/log2	2
+H	threshold250 group 3 103 0.00012578639475722131	degrees/effective/nov26/threshold250/widecert.py	degrees/effective/nov26/threshold250/log3	2
+H	threshold250 group 4 118 0.00013633214267989638	degrees/effective/nov26/threshold250/widecert.py	degrees/effective/nov26/threshold250/log4	2
+H	threshold250 group 5 108 0.00015988633571313183	degrees/effective/nov26/threshold250/widecert.py	degrees/effective/nov26/threshold250/log5	2
+H	threshold250 group 6 75 0.00012258271252411606	degrees/effective/nov26/threshold250/widecert.py	degrees/effective/nov26/threshold250/log6	2
+H	threshold250 group 7 8 0.00022319480151047	degrees/effective/nov26/threshold250/widecert.py	degrees/effective/nov26/threshold250/log7	2
+H	threshold250 group 8 4 0.0003564546947679265	degrees/effective/nov26/threshold250/widecert.py	degrees/effective/nov26/threshold250/log8	2
+H	threshold250 group 9 3 0.17828531039022352	degrees/effective/nov26/threshold250/widecert.py	degrees/effective/nov26/threshold250/log9	2
+H	threshold250 group 10 25 0.011544312938492857	degrees/effective/nov26/threshold250/widecert.py	degrees/effective/nov26/threshold250/log10	2

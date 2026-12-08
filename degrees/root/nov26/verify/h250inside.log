@@ -1,0 +1,1668 @@
+k=32 j=0 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 32 0 0
+k=32 j=1 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 32 1 0
+k=32 j=2 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 32 2 0
+k=32 j=3 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 32 3 0
+k=32 j=4 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 32 4 0
+k=32 j=5 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 32 5 0
+k=32 j=6 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 32 6 0
+k=32 j=7 q=0 b=0 nodes=5 leaves=1/2/0/0 open=0
+END 32 7 0
+k=32 j=8 q=0 b=0 nodes=29 leaves=3/12/0/0 open=0
+END 32 8 0
+k=32 j=9 q=0 b=0 nodes=285 leaves=1/142/0/0 open=0
+END 32 9 0
+k=32 j=10 q=0 b=0 nodes=591 leaves=1/295/0/0 open=0
+END 32 10 0
+k=32 j=11 q=0 b=0 nodes=403 leaves=1/197/0/4 open=0
+END 32 11 0
+k=32 j=12 q=0 b=0 nodes=271 leaves=2/80/0/54 open=0
+END 32 12 0
+k=32 j=13 q=0 b=0 nodes=147 leaves=0/29/0/45 open=0
+END 32 13 0
+k=32 j=14 q=0 b=0 nodes=81 leaves=0/6/0/35 open=0
+END 32 14 0
+k=32 j=15 q=0 b=0 nodes=59 leaves=0/2/0/28 open=0
+END 32 15 0
+k=32 j=16 q=0 b=0 nodes=41 leaves=0/2/0/19 open=0
+END 32 16 0
+k=32 j=17 q=0 b=0 nodes=23 leaves=0/5/0/7 open=0
+END 32 17 0
+k=32 j=18 q=0 b=0 nodes=17 leaves=0/3/0/6 open=0
+END 32 18 0
+k=32 j=19 q=0 b=0 nodes=9 leaves=0/1/0/4 open=0
+END 32 19 0
+k=32 j=20 q=0 b=0 nodes=9 leaves=0/1/0/4 open=0
+END 32 20 0
+k=32 j=21 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 32 21 0
+k=32 j=22 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 32 22 0
+k=32 j=23 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 32 23 0
+k=32 j=24 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 32 24 0
+k=32 j=25 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 32 25 0
+k=32 j=26 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 32 26 0
+k=32 j=27 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 32 27 0
+k=32 j=28 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 32 28 0
+k=32 j=29 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 32 29 0
+k=32 j=30 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 32 30 0
+k=33 j=0 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 33 0 0
+k=33 j=1 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 33 1 0
+k=33 j=2 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 33 2 0
+k=33 j=3 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 33 3 0
+k=33 j=4 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 33 4 0
+k=33 j=5 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 33 5 0
+k=33 j=6 q=0 b=0 nodes=5 leaves=1/2/0/0 open=0
+END 33 6 0
+k=33 j=7 q=0 b=0 nodes=5 leaves=1/2/0/0 open=0
+END 33 7 0
+k=33 j=8 q=0 b=0 nodes=47 leaves=4/20/0/0 open=0
+END 33 8 0
+k=33 j=9 q=0 b=0 nodes=337 leaves=1/168/0/0 open=0
+END 33 9 0
+k=33 j=10 q=0 b=0 nodes=455 leaves=1/227/0/0 open=0
+END 33 10 0
+k=33 j=11 q=0 b=0 nodes=299 leaves=1/146/0/3 open=0
+END 33 11 0
+k=33 j=12 q=0 b=0 nodes=217 leaves=2/66/0/41 open=0
+END 33 12 0
+k=33 j=13 q=0 b=0 nodes=123 leaves=0/25/0/37 open=0
+END 33 13 0
+k=33 j=14 q=0 b=0 nodes=67 leaves=0/5/0/29 open=0
+END 33 14 0
+k=33 j=15 q=0 b=0 nodes=55 leaves=0/3/0/25 open=0
+END 33 15 0
+k=33 j=16 q=0 b=0 nodes=41 leaves=0/3/0/18 open=0
+END 33 16 0
+k=33 j=17 q=0 b=0 nodes=23 leaves=0/5/0/7 open=0
+END 33 17 0
+k=33 j=18 q=0 b=0 nodes=17 leaves=0/3/0/6 open=0
+END 33 18 0
+k=33 j=19 q=0 b=0 nodes=9 leaves=0/1/0/4 open=0
+END 33 19 0
+k=33 j=20 q=0 b=0 nodes=9 leaves=0/2/0/3 open=0
+END 33 20 0
+k=33 j=21 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 33 21 0
+k=33 j=22 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 33 22 0
+k=33 j=23 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 33 23 0
+k=33 j=24 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 33 24 0
+k=33 j=25 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 33 25 0
+k=33 j=26 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 33 26 0
+k=33 j=27 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 33 27 0
+k=33 j=28 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 33 28 0
+k=33 j=29 q=0 b=0 nodes=959 leaves=124/245/0/111 open=0
+END 33 29 0
+k=33 j=30 q=0 b=0 nodes=397 leaves=122/16/0/61 open=0
+END 33 30 0
+k=34 j=0 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 34 0 0
+k=34 j=1 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 34 1 0
+k=34 j=2 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 34 2 0
+k=34 j=3 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 34 3 0
+k=34 j=4 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 34 4 0
+k=34 j=5 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 34 5 0
+k=34 j=6 q=0 b=0 nodes=5 leaves=1/2/0/0 open=0
+END 34 6 0
+k=34 j=7 q=0 b=0 nodes=9 leaves=1/4/0/0 open=0
+END 34 7 0
+k=34 j=8 q=0 b=0 nodes=87 leaves=5/39/0/0 open=0
+END 34 8 0
+k=34 j=9 q=0 b=0 nodes=341 leaves=1/170/0/0 open=0
+END 34 9 0
+k=34 j=10 q=0 b=0 nodes=317 leaves=1/158/0/0 open=0
+END 34 10 0
+k=34 j=11 q=0 b=0 nodes=229 leaves=1/111/0/3 open=0
+END 34 11 0
+k=34 j=12 q=0 b=0 nodes=183 leaves=2/61/0/29 open=0
+END 34 12 0
+k=34 j=13 q=0 b=0 nodes=99 leaves=0/18/0/32 open=0
+END 34 13 0
+k=34 j=14 q=0 b=0 nodes=57 leaves=0/4/0/25 open=0
+END 34 14 0
+k=34 j=15 q=0 b=0 nodes=47 leaves=0/2/0/22 open=0
+END 34 15 0
+k=34 j=16 q=0 b=0 nodes=41 leaves=0/4/0/17 open=0
+END 34 16 0
+k=34 j=17 q=0 b=0 nodes=23 leaves=0/5/0/7 open=0
+END 34 17 0
+k=34 j=18 q=0 b=0 nodes=17 leaves=0/3/0/6 open=0
+END 34 18 0
+k=34 j=19 q=0 b=0 nodes=11 leaves=0/1/0/5 open=0
+END 34 19 0
+k=34 j=20 q=0 b=0 nodes=9 leaves=0/2/0/3 open=0
+END 34 20 0
+k=34 j=21 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 34 21 0
+k=34 j=22 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 34 22 0
+k=34 j=23 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 34 23 0
+k=34 j=24 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 34 24 0
+k=34 j=25 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 34 25 0
+k=34 j=26 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 34 26 0
+k=34 j=27 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 34 27 0
+k=34 j=28 q=0 b=0 nodes=325 leaves=0/115/0/48 open=0
+END 34 28 0
+k=34 j=29 q=0 b=0 nodes=1339 leaves=355/133/0/182 open=0
+END 34 29 0
+k=34 j=30 q=0 b=0 nodes=9 leaves=3/0/0/2 open=0
+END 34 30 0
+k=35 j=0 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 35 0 0
+k=35 j=1 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 35 1 0
+k=35 j=2 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 35 2 0
+k=35 j=3 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 35 3 0
+k=35 j=4 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 35 4 0
+k=35 j=5 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 35 5 0
+k=35 j=6 q=0 b=0 nodes=5 leaves=1/2/0/0 open=0
+END 35 6 0
+k=35 j=7 q=0 b=0 nodes=13 leaves=1/6/0/0 open=0
+END 35 7 0
+k=35 j=8 q=0 b=0 nodes=155 leaves=5/73/0/0 open=0
+END 35 8 0
+k=35 j=9 q=0 b=0 nodes=325 leaves=1/162/0/0 open=0
+END 35 9 0
+k=35 j=10 q=0 b=0 nodes=243 leaves=1/121/0/0 open=0
+END 35 10 0
+k=35 j=11 q=0 b=0 nodes=177 leaves=0/87/0/2 open=0
+END 35 11 0
+k=35 j=12 q=0 b=0 nodes=155 leaves=2/51/0/25 open=0
+END 35 12 0
+k=35 j=13 q=0 b=0 nodes=83 leaves=0/14/0/28 open=0
+END 35 13 0
+k=35 j=14 q=0 b=0 nodes=55 leaves=0/5/0/23 open=0
+END 35 14 0
+k=35 j=15 q=0 b=0 nodes=47 leaves=0/2/0/22 open=0
+END 35 15 0
+k=35 j=16 q=0 b=0 nodes=41 leaves=0/5/0/16 open=0
+END 35 16 0
+k=35 j=17 q=0 b=0 nodes=23 leaves=0/5/0/7 open=0
+END 35 17 0
+k=35 j=18 q=0 b=0 nodes=19 leaves=0/4/0/6 open=0
+END 35 18 0
+k=35 j=19 q=0 b=0 nodes=11 leaves=0/2/0/4 open=0
+END 35 19 0
+k=35 j=20 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 35 20 0
+k=35 j=21 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 35 21 0
+k=35 j=22 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 35 22 0
+k=35 j=23 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 35 23 0
+k=35 j=24 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 35 24 0
+k=35 j=25 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 35 25 0
+k=35 j=26 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 35 26 0
+k=35 j=27 q=0 b=0 nodes=127 leaves=0/52/0/12 open=0
+END 35 27 0
+k=35 j=28 q=0 b=0 nodes=1719 leaves=312/225/0/323 open=0
+END 35 28 0
+k=35 j=29 q=0 b=0 nodes=21 leaves=7/0/0/4 open=0
+END 35 29 0
+k=35 j=30 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 35 30 0
+k=36 j=0 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 36 0 0
+k=36 j=1 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 36 1 0
+k=36 j=2 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 36 2 0
+k=36 j=3 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 36 3 0
+k=36 j=4 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 36 4 0
+k=36 j=5 q=0 b=0 nodes=5 leaves=1/2/0/0 open=0
+END 36 5 0
+k=36 j=6 q=0 b=0 nodes=5 leaves=1/2/0/0 open=0
+END 36 6 0
+k=36 j=7 q=0 b=0 nodes=17 leaves=1/8/0/0 open=0
+END 36 7 0
+k=36 j=8 q=0 b=0 nodes=227 leaves=5/109/0/0 open=0
+END 36 8 0
+k=36 j=9 q=0 b=0 nodes=313 leaves=1/156/0/0 open=0
+END 36 9 0
+k=36 j=10 q=0 b=0 nodes=189 leaves=1/94/0/0 open=0
+END 36 10 0
+k=36 j=11 q=0 b=0 nodes=147 leaves=0/72/0/2 open=0
+END 36 11 0
+k=36 j=12 q=0 b=0 nodes=137 leaves=2/46/0/21 open=0
+END 36 12 0
+k=36 j=13 q=0 b=0 nodes=67 leaves=0/11/0/23 open=0
+END 36 13 0
+k=36 j=14 q=0 b=0 nodes=55 leaves=0/6/0/22 open=0
+END 36 14 0
+k=36 j=15 q=0 b=0 nodes=43 leaves=0/3/0/19 open=0
+END 36 15 0
+k=36 j=16 q=0 b=0 nodes=45 leaves=0/5/0/18 open=0
+END 36 16 0
+k=36 j=17 q=0 b=0 nodes=25 leaves=0/5/0/8 open=0
+END 36 17 0
+k=36 j=18 q=0 b=0 nodes=17 leaves=0/5/0/4 open=0
+END 36 18 0
+k=36 j=19 q=0 b=0 nodes=11 leaves=0/4/0/2 open=0
+END 36 19 0
+k=36 j=20 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 36 20 0
+k=36 j=21 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 36 21 0
+k=36 j=22 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 36 22 0
+k=36 j=23 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 36 23 0
+k=36 j=24 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 36 24 0
+k=36 j=25 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 36 25 0
+k=36 j=26 q=0 b=0 nodes=27 leaves=0/3/0/11 open=0
+END 36 26 0
+k=36 j=27 q=0 b=0 nodes=1937 leaves=434/261/0/274 open=0
+END 36 27 0
+k=36 j=28 q=0 b=0 nodes=47 leaves=7/0/0/17 open=0
+END 36 28 0
+k=36 j=29 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 36 29 0
+k=36 j=30 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 36 30 0
+k=37 j=0 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 37 0 0
+k=37 j=1 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 37 1 0
+k=37 j=2 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 37 2 0
+k=37 j=3 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 37 3 0
+k=37 j=4 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 37 4 0
+k=37 j=5 q=0 b=0 nodes=5 leaves=1/2/0/0 open=0
+END 37 5 0
+k=37 j=6 q=0 b=0 nodes=5 leaves=1/2/0/0 open=0
+END 37 6 0
+k=37 j=7 q=0 b=0 nodes=29 leaves=1/14/0/0 open=0
+END 37 7 0
+k=37 j=8 q=0 b=0 nodes=287 leaves=5/139/0/0 open=0
+END 37 8 0
+k=37 j=9 q=0 b=0 nodes=269 leaves=1/134/0/0 open=0
+END 37 9 0
+k=37 j=10 q=0 b=0 nodes=155 leaves=1/77/0/0 open=0
+END 37 10 0
+k=37 j=11 q=0 b=0 nodes=115 leaves=0/56/0/2 open=0
+END 37 11 0
+k=37 j=12 q=0 b=0 nodes=125 leaves=2/45/0/16 open=0
+END 37 12 0
+k=37 j=13 q=0 b=0 nodes=63 leaves=0/12/0/20 open=0
+END 37 13 0
+k=37 j=14 q=0 b=0 nodes=51 leaves=0/5/0/21 open=0
+END 37 14 0
+k=37 j=15 q=0 b=0 nodes=43 leaves=0/4/0/18 open=0
+END 37 15 0
+k=37 j=16 q=0 b=0 nodes=45 leaves=0/5/0/18 open=0
+END 37 16 0
+k=37 j=17 q=0 b=0 nodes=27 leaves=0/5/0/9 open=0
+END 37 17 0
+k=37 j=18 q=0 b=0 nodes=17 leaves=0/5/0/4 open=0
+END 37 18 0
+k=37 j=19 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 37 19 0
+k=37 j=20 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 37 20 0
+k=37 j=21 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 37 21 0
+k=37 j=22 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 37 22 0
+k=37 j=23 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 37 23 0
+k=37 j=24 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 37 24 0
+k=37 j=25 q=0 b=0 nodes=21 leaves=0/3/0/8 open=0
+END 37 25 0
+k=37 j=26 q=0 b=0 nodes=1369 leaves=262/184/0/239 open=0
+END 37 26 0
+k=37 j=27 q=0 b=0 nodes=897 leaves=219/64/0/166 open=0
+END 37 27 0
+k=37 j=28 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 37 28 0
+k=37 j=29 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 37 29 0
+k=37 j=30 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 37 30 0
+k=38 j=0 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 38 0 0
+k=38 j=1 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 38 1 0
+k=38 j=2 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 38 2 0
+k=38 j=3 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 38 3 0
+k=38 j=4 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 38 4 0
+k=38 j=5 q=0 b=0 nodes=5 leaves=1/2/0/0 open=0
+END 38 5 0
+k=38 j=6 q=0 b=0 nodes=13 leaves=3/4/0/0 open=0
+END 38 6 0
+k=38 j=7 q=0 b=0 nodes=75 leaves=1/37/0/0 open=0
+END 38 7 0
+k=38 j=8 q=0 b=0 nodes=373 leaves=5/182/0/0 open=0
+END 38 8 0
+k=38 j=9 q=0 b=0 nodes=219 leaves=1/109/0/0 open=0
+END 38 9 0
+k=38 j=10 q=0 b=0 nodes=117 leaves=1/58/0/0 open=0
+END 38 10 0
+k=38 j=11 q=0 b=0 nodes=101 leaves=0/50/0/1 open=0
+END 38 11 0
+k=38 j=12 q=0 b=0 nodes=121 leaves=2/46/0/13 open=0
+END 38 12 0
+k=38 j=13 q=0 b=0 nodes=61 leaves=0/12/0/19 open=0
+END 38 13 0
+k=38 j=14 q=0 b=0 nodes=49 leaves=0/8/0/17 open=0
+END 38 14 0
+k=38 j=15 q=0 b=0 nodes=43 leaves=0/5/0/17 open=0
+END 38 15 0
+k=38 j=16 q=0 b=0 nodes=51 leaves=0/5/0/21 open=0
+END 38 16 0
+k=38 j=17 q=0 b=0 nodes=29 leaves=0/5/0/10 open=0
+END 38 17 0
+k=38 j=18 q=0 b=0 nodes=15 leaves=0/5/0/3 open=0
+END 38 18 0
+k=38 j=19 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 38 19 0
+k=38 j=20 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 38 20 0
+k=38 j=21 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 38 21 0
+k=38 j=22 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 38 22 0
+k=38 j=23 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 38 23 0
+k=38 j=24 q=0 b=0 nodes=21 leaves=0/3/0/8 open=0
+END 38 24 0
+k=38 j=25 q=0 b=0 nodes=377 leaves=0/120/0/69 open=0
+END 38 25 0
+k=38 j=26 q=0 b=0 nodes=1769 leaves=359/259/0/267 open=0
+END 38 26 0
+k=38 j=27 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 38 27 0
+k=38 j=28 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 38 28 0
+k=38 j=29 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 38 29 0
+k=38 j=30 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 38 30 0
+k=39 j=0 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 39 0 0
+k=39 j=1 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 39 1 0
+k=39 j=2 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 39 2 0
+k=39 j=3 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 39 3 0
+k=39 j=4 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 39 4 0
+k=39 j=5 q=0 b=0 nodes=5 leaves=1/2/0/0 open=0
+END 39 5 0
+k=39 j=6 q=0 b=0 nodes=13 leaves=3/4/0/0 open=0
+END 39 6 0
+k=39 j=7 q=0 b=0 nodes=199 leaves=1/99/0/0 open=0
+END 39 7 0
+k=39 j=8 q=0 b=0 nodes=449 leaves=5/220/0/0 open=0
+END 39 8 0
+k=39 j=9 q=0 b=0 nodes=189 leaves=1/94/0/0 open=0
+END 39 9 0
+k=39 j=10 q=0 b=0 nodes=101 leaves=1/50/0/0 open=0
+END 39 10 0
+k=39 j=11 q=0 b=0 nodes=91 leaves=0/45/0/1 open=0
+END 39 11 0
+k=39 j=12 q=0 b=0 nodes=111 leaves=2/43/0/11 open=0
+END 39 12 0
+k=39 j=13 q=0 b=0 nodes=59 leaves=0/13/0/17 open=0
+END 39 13 0
+k=39 j=14 q=0 b=0 nodes=43 leaves=0/7/0/15 open=0
+END 39 14 0
+k=39 j=15 q=0 b=0 nodes=43 leaves=0/5/0/17 open=0
+END 39 15 0
+k=39 j=16 q=0 b=0 nodes=53 leaves=0/5/0/22 open=0
+END 39 16 0
+k=39 j=17 q=0 b=0 nodes=31 leaves=0/5/0/11 open=0
+END 39 17 0
+k=39 j=18 q=0 b=0 nodes=15 leaves=0/4/0/4 open=0
+END 39 18 0
+k=39 j=19 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 39 19 0
+k=39 j=20 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 39 20 0
+k=39 j=21 q=0 b=0 nodes=9 leaves=0/3/0/2 open=0
+END 39 21 0
+k=39 j=22 q=0 b=0 nodes=13 leaves=0/3/0/4 open=0
+END 39 22 0
+k=39 j=23 q=0 b=0 nodes=21 leaves=0/3/0/8 open=0
+END 39 23 0
+k=39 j=24 q=0 b=0 nodes=93 leaves=0/35/0/12 open=0
+END 39 24 0
+k=39 j=25 q=0 b=0 nodes=2009 leaves=352/300/0/353 open=0
+END 39 25 0
+k=39 j=26 q=0 b=0 nodes=43 leaves=14/0/0/8 open=0
+END 39 26 0
+k=39 j=27 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 39 27 0
+k=39 j=28 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 39 28 0
+k=39 j=29 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 39 29 0
+k=39 j=30 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 39 30 0
+k=40 j=0 q=0 b=0 nodes=1 leaves=0/1/0/0 open=0
+END 40 0 0
+k=40 j=1 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 40 1 0
+k=40 j=2 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 40 2 0
+k=40 j=3 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 40 3 0
+k=40 j=4 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 40 4 0
+k=40 j=5 q=0 b=0 nodes=5 leaves=1/2/0/0 open=0
+END 40 5 0
+k=40 j=6 q=0 b=0 nodes=23 leaves=3/9/0/0 open=0
+END 40 6 0
+k=40 j=7 q=0 b=0 nodes=359 leaves=1/179/0/0 open=0
+END 40 7 0
+k=40 j=8 q=0 b=0 nodes=477 leaves=5/234/0/0 open=0
+END 40 8 0
+k=40 j=9 q=0 b=0 nodes=165 leaves=1/82/0/0 open=0
+END 40 9 0
+k=40 j=10 q=0 b=0 nodes=85 leaves=1/42/0/0 open=0
+END 40 10 0
+k=40 j=11 q=0 b=0 nodes=83 leaves=1/41/0/0 open=0
+END 40 11 0
+k=40 j=12 q=0 b=0 nodes=105 leaves=2/42/0/9 open=0
+END 40 12 0
+k=40 j=13 q=0 b=0 nodes=55 leaves=0/12/0/16 open=0
+END 40 13 0
+k=40 j=14 q=0 b=0 nodes=43 leaves=0/7/0/15 open=0
+END 40 14 0
+k=40 j=15 q=0 b=0 nodes=47 leaves=0/5/0/19 open=0
+END 40 15 0
+k=40 j=16 q=0 b=0 nodes=57 leaves=0/5/0/24 open=0
+END 40 16 0
+k=40 j=17 q=0 b=0 nodes=31 leaves=0/5/0/11 open=0
+END 40 17 0
+k=40 j=18 q=0 b=0 nodes=17 leaves=0/4/0/5 open=0
+END 40 18 0
+k=40 j=19 q=0 b=0 nodes=13 leaves=0/3/0/4 open=0
+END 40 19 0
+k=40 j=20 q=0 b=0 nodes=13 leaves=0/3/0/4 open=0
+END 40 20 0
+k=40 j=21 q=0 b=0 nodes=15 leaves=0/3/0/5 open=0
+END 40 21 0
+k=40 j=22 q=0 b=0 nodes=21 leaves=0/3/0/8 open=0
+END 40 22 0
+k=40 j=23 q=0 b=0 nodes=21 leaves=0/3/0/8 open=0
+END 40 23 0
+k=40 j=24 q=0 b=0 nodes=1477 leaves=259/184/0/296 open=0
+END 40 24 0
+k=40 j=25 q=0 b=0 nodes=1067 leaves=242/103/0/189 open=0
+END 40 25 0
+k=40 j=26 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 40 26 0
+k=40 j=27 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 40 27 0
+k=40 j=28 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 40 28 0
+k=40 j=29 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 40 29 0
+k=40 j=30 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 40 30 0
+k=41 j=0 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 41 0 0
+k=41 j=1 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 41 1 0
+k=41 j=2 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 41 2 0
+k=41 j=3 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 41 3 0
+k=41 j=4 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 41 4 0
+k=41 j=5 q=0 b=0 nodes=13 leaves=3/4/0/0 open=0
+END 41 5 0
+k=41 j=6 q=0 b=0 nodes=57 leaves=3/26/0/0 open=0
+END 41 6 0
+k=41 j=7 q=0 b=0 nodes=731 leaves=1/365/0/0 open=0
+END 41 7 0
+k=41 j=8 q=0 b=0 nodes=429 leaves=5/210/0/0 open=0
+END 41 8 0
+k=41 j=9 q=0 b=0 nodes=143 leaves=1/71/0/0 open=0
+END 41 9 0
+k=41 j=10 q=0 b=0 nodes=79 leaves=1/39/0/0 open=0
+END 41 10 0
+k=41 j=11 q=0 b=0 nodes=75 leaves=1/37/0/0 open=0
+END 41 11 0
+k=41 j=12 q=0 b=0 nodes=93 leaves=2/37/0/8 open=0
+END 41 12 0
+k=41 j=13 q=0 b=0 nodes=53 leaves=0/12/0/15 open=0
+END 41 13 0
+k=41 j=14 q=0 b=0 nodes=45 leaves=0/7/0/16 open=0
+END 41 14 0
+k=41 j=15 q=0 b=0 nodes=47 leaves=0/5/0/19 open=0
+END 41 15 0
+k=41 j=16 q=0 b=0 nodes=57 leaves=0/5/0/24 open=0
+END 41 16 0
+k=41 j=17 q=0 b=0 nodes=29 leaves=0/5/0/10 open=0
+END 41 17 0
+k=41 j=18 q=0 b=0 nodes=23 leaves=0/4/0/8 open=0
+END 41 18 0
+k=41 j=19 q=0 b=0 nodes=21 leaves=0/3/0/8 open=0
+END 41 19 0
+k=41 j=20 q=0 b=0 nodes=21 leaves=0/3/0/8 open=0
+END 41 20 0
+k=41 j=21 q=0 b=0 nodes=21 leaves=0/3/0/8 open=0
+END 41 21 0
+k=41 j=22 q=0 b=0 nodes=21 leaves=0/3/0/8 open=0
+END 41 22 0
+k=41 j=23 q=0 b=0 nodes=259 leaves=0/67/0/63 open=0
+END 41 23 0
+k=41 j=24 q=0 b=0 nodes=1947 leaves=363/249/0/362 open=0
+END 41 24 0
+k=41 j=25 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 41 25 0
+k=41 j=26 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 41 26 0
+k=41 j=27 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 41 27 0
+k=41 j=28 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 41 28 0
+k=41 j=29 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 41 29 0
+k=41 j=30 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 41 30 0
+k=42 j=0 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 42 0 0
+k=42 j=1 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 42 1 0
+k=42 j=2 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 42 2 0
+k=42 j=3 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 42 3 0
+k=42 j=4 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 42 4 0
+k=42 j=5 q=0 b=0 nodes=13 leaves=3/4/0/0 open=0
+END 42 5 0
+k=42 j=6 q=0 b=0 nodes=189 leaves=7/88/0/0 open=0
+END 42 6 0
+k=42 j=7 q=0 b=0 nodes=1151 leaves=1/575/0/0 open=0
+END 42 7 0
+k=42 j=8 q=0 b=0 nodes=347 leaves=5/169/0/0 open=0
+END 42 8 0
+k=42 j=9 q=0 b=0 nodes=127 leaves=1/63/0/0 open=0
+END 42 9 0
+k=42 j=10 q=0 b=0 nodes=71 leaves=1/35/0/0 open=0
+END 42 10 0
+k=42 j=11 q=0 b=0 nodes=63 leaves=1/31/0/0 open=0
+END 42 11 0
+k=42 j=12 q=0 b=0 nodes=89 leaves=2/35/0/8 open=0
+END 42 12 0
+k=42 j=13 q=0 b=0 nodes=55 leaves=0/11/0/17 open=0
+END 42 13 0
+k=42 j=14 q=0 b=0 nodes=45 leaves=0/6/0/17 open=0
+END 42 14 0
+k=42 j=15 q=0 b=0 nodes=49 leaves=0/5/0/20 open=0
+END 42 15 0
+k=42 j=16 q=0 b=0 nodes=57 leaves=0/5/0/24 open=0
+END 42 16 0
+k=42 j=17 q=0 b=0 nodes=29 leaves=0/5/0/10 open=0
+END 42 17 0
+k=42 j=18 q=0 b=0 nodes=21 leaves=0/3/0/8 open=0
+END 42 18 0
+k=42 j=19 q=0 b=0 nodes=21 leaves=0/3/0/8 open=0
+END 42 19 0
+k=42 j=20 q=0 b=0 nodes=21 leaves=0/3/0/8 open=0
+END 42 20 0
+k=42 j=21 q=0 b=0 nodes=21 leaves=0/3/0/8 open=0
+END 42 21 0
+k=42 j=22 q=0 b=0 nodes=75 leaves=0/22/0/16 open=0
+END 42 22 0
+k=42 j=23 q=0 b=0 nodes=1961 leaves=309/296/0/376 open=0
+END 42 23 0
+k=42 j=24 q=0 b=0 nodes=219 leaves=66/0/0/44 open=0
+END 42 24 0
+k=42 j=25 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 42 25 0
+k=42 j=26 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 42 26 0
+k=42 j=27 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 42 27 0
+k=42 j=28 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 42 28 0
+k=42 j=29 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 42 29 0
+k=42 j=30 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 42 30 0
+k=43 j=0 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 43 0 0
+k=43 j=1 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 43 1 0
+k=43 j=2 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 43 2 0
+k=43 j=3 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 43 3 0
+k=43 j=4 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 43 4 0
+k=43 j=5 q=0 b=0 nodes=21 leaves=3/8/0/0 open=0
+END 43 5 0
+k=43 j=6 q=0 b=0 nodes=289 leaves=14/131/0/0 open=0
+END 43 6 0
+k=43 j=7 q=0 b=0 nodes=1563 leaves=1/781/0/0 open=0
+END 43 7 0
+k=43 j=8 q=0 b=0 nodes=269 leaves=5/130/0/0 open=0
+END 43 8 0
+k=43 j=9 q=0 b=0 nodes=111 leaves=1/55/0/0 open=0
+END 43 9 0
+k=43 j=10 q=0 b=0 nodes=63 leaves=1/31/0/0 open=0
+END 43 10 0
+k=43 j=11 q=0 b=0 nodes=57 leaves=1/28/0/0 open=0
+END 43 11 0
+k=43 j=12 q=0 b=0 nodes=87 leaves=2/35/0/7 open=0
+END 43 12 0
+k=43 j=13 q=0 b=0 nodes=57 leaves=0/9/0/20 open=0
+END 43 13 0
+k=43 j=14 q=0 b=0 nodes=51 leaves=0/6/0/20 open=0
+END 43 14 0
+k=43 j=15 q=0 b=0 nodes=49 leaves=0/5/0/20 open=0
+END 43 15 0
+k=43 j=16 q=0 b=0 nodes=57 leaves=0/5/0/24 open=0
+END 43 16 0
+k=43 j=17 q=0 b=0 nodes=27 leaves=0/5/0/9 open=0
+END 43 17 0
+k=43 j=18 q=0 b=0 nodes=21 leaves=0/3/0/8 open=0
+END 43 18 0
+k=43 j=19 q=0 b=0 nodes=21 leaves=0/3/0/8 open=0
+END 43 19 0
+k=43 j=20 q=0 b=0 nodes=21 leaves=0/3/0/8 open=0
+END 43 20 0
+k=43 j=21 q=0 b=0 nodes=23 leaves=0/3/0/9 open=0
+END 43 21 0
+k=43 j=22 q=0 b=0 nodes=419 leaves=0/119/0/91 open=0
+END 43 22 0
+k=43 j=23 q=0 b=0 nodes=3261 leaves=748/383/0/500 open=0
+END 43 23 0
+k=43 j=24 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 43 24 0
+k=43 j=25 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 43 25 0
+k=43 j=26 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 43 26 0
+k=43 j=27 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 43 27 0
+k=43 j=28 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 43 28 0
+k=43 j=29 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 43 29 0
+k=43 j=30 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 43 30 0
+k=44 j=0 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 44 0 0
+k=44 j=1 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 44 1 0
+k=44 j=2 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 44 2 0
+k=44 j=3 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 44 3 0
+k=44 j=4 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 44 4 0
+k=44 j=5 q=0 b=0 nodes=37 leaves=3/16/0/0 open=0
+END 44 5 0
+k=44 j=6 q=0 b=0 nodes=1111 leaves=16/540/0/0 open=0
+END 44 6 0
+k=44 j=7 q=0 b=0 nodes=1623 leaves=1/811/0/0 open=0
+END 44 7 0
+k=44 j=8 q=0 b=0 nodes=233 leaves=5/112/0/0 open=0
+END 44 8 0
+k=44 j=9 q=0 b=0 nodes=95 leaves=1/47/0/0 open=0
+END 44 9 0
+k=44 j=10 q=0 b=0 nodes=51 leaves=1/25/0/0 open=0
+END 44 10 0
+k=44 j=11 q=0 b=0 nodes=55 leaves=1/27/0/0 open=0
+END 44 11 0
+k=44 j=12 q=0 b=0 nodes=83 leaves=2/34/0/6 open=0
+END 44 12 0
+k=44 j=13 q=0 b=0 nodes=67 leaves=0/11/0/23 open=0
+END 44 13 0
+k=44 j=14 q=0 b=0 nodes=57 leaves=0/6/0/23 open=0
+END 44 14 0
+k=44 j=15 q=0 b=0 nodes=57 leaves=0/5/0/24 open=0
+END 44 15 0
+k=44 j=16 q=0 b=0 nodes=57 leaves=0/5/0/24 open=0
+END 44 16 0
+k=44 j=17 q=0 b=0 nodes=25 leaves=0/4/0/9 open=0
+END 44 17 0
+k=44 j=18 q=0 b=0 nodes=21 leaves=0/3/0/8 open=0
+END 44 18 0
+k=44 j=19 q=0 b=0 nodes=21 leaves=0/3/0/8 open=0
+END 44 19 0
+k=44 j=20 q=0 b=0 nodes=21 leaves=0/3/0/8 open=0
+END 44 20 0
+k=44 j=21 q=0 b=0 nodes=113 leaves=0/31/0/26 open=0
+END 44 21 0
+k=44 j=22 q=0 b=0 nodes=2521 leaves=405/357/0/499 open=0
+END 44 22 0
+k=44 j=23 q=0 b=0 nodes=163 leaves=56/0/0/26 open=0
+END 44 23 0
+k=44 j=24 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 44 24 0
+k=44 j=25 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 44 25 0
+k=44 j=26 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 44 26 0
+k=44 j=27 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 44 27 0
+k=44 j=28 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 44 28 0
+k=44 j=29 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 44 29 0
+k=44 j=30 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 44 30 0
+k=45 j=0 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 45 0 0
+k=45 j=1 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 45 1 0
+k=45 j=2 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 45 2 0
+k=45 j=3 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 45 3 0
+k=45 j=4 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 45 4 0
+k=45 j=5 q=0 b=0 nodes=153 leaves=21/56/0/0 open=0
+END 45 5 0
+k=45 j=6 q=0 b=0 nodes=1801 leaves=19/882/0/0 open=0
+END 45 6 0
+k=45 j=7 q=0 b=0 nodes=1431 leaves=1/715/0/0 open=0
+END 45 7 0
+k=45 j=8 q=0 b=0 nodes=217 leaves=5/104/0/0 open=0
+END 45 8 0
+k=45 j=9 q=0 b=0 nodes=79 leaves=1/39/0/0 open=0
+END 45 9 0
+k=45 j=10 q=0 b=0 nodes=39 leaves=1/19/0/0 open=0
+END 45 10 0
+k=45 j=11 q=0 b=0 nodes=47 leaves=1/23/0/0 open=0
+END 45 11 0
+k=45 j=12 q=0 b=0 nodes=87 leaves=2/35/0/7 open=0
+END 45 12 0
+k=45 j=13 q=0 b=0 nodes=79 leaves=0/13/0/27 open=0
+END 45 13 0
+k=45 j=14 q=0 b=0 nodes=69 leaves=0/6/0/29 open=0
+END 45 14 0
+k=45 j=15 q=0 b=0 nodes=65 leaves=0/5/0/28 open=0
+END 45 15 0
+k=45 j=16 q=0 b=0 nodes=61 leaves=0/5/0/26 open=0
+END 45 16 0
+k=45 j=17 q=0 b=0 nodes=25 leaves=0/4/0/9 open=0
+END 45 17 0
+k=45 j=18 q=0 b=0 nodes=21 leaves=0/3/0/8 open=0
+END 45 18 0
+k=45 j=19 q=0 b=0 nodes=21 leaves=0/3/0/8 open=0
+END 45 19 0
+k=45 j=20 q=0 b=0 nodes=65 leaves=0/9/0/24 open=0
+END 45 20 0
+k=45 j=21 q=0 b=0 nodes=473 leaves=6/120/0/111 open=0
+END 45 21 0
+k=45 j=22 q=0 b=0 nodes=2349 leaves=418/320/0/437 open=0
+END 45 22 0
+k=45 j=23 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 45 23 0
+k=45 j=24 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 45 24 0
+k=45 j=25 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 45 25 0
+k=45 j=26 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 45 26 0
+k=45 j=27 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 45 27 0
+k=45 j=28 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 45 28 0
+k=45 j=29 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 45 29 0
+k=45 j=30 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 45 30 0
+k=46 j=0 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 46 0 0
+k=46 j=1 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 46 1 0
+k=46 j=2 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 46 2 0
+k=46 j=3 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 46 3 0
+k=46 j=4 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 46 4 0
+k=46 j=5 q=0 b=0 nodes=249 leaves=27/98/0/0 open=0
+END 46 5 0
+k=46 j=6 q=0 b=0 nodes=3221 leaves=36/1575/0/0 open=0
+END 46 6 0
+k=46 j=7 q=0 b=0 nodes=1163 leaves=1/581/0/0 open=0
+END 46 7 0
+k=46 j=8 q=0 b=0 nodes=203 leaves=5/97/0/0 open=0
+END 46 8 0
+k=46 j=9 q=0 b=0 nodes=67 leaves=1/33/0/0 open=0
+END 46 9 0
+k=46 j=10 q=0 b=0 nodes=31 leaves=1/15/0/0 open=0
+END 46 10 0
+k=46 j=11 q=0 b=0 nodes=41 leaves=1/20/0/0 open=0
+END 46 11 0
+k=46 j=12 q=0 b=0 nodes=93 leaves=2/40/0/5 open=0
+END 46 12 0
+k=46 j=13 q=0 b=0 nodes=91 leaves=0/19/0/27 open=0
+END 46 13 0
+k=46 j=14 q=0 b=0 nodes=75 leaves=0/6/0/32 open=0
+END 46 14 0
+k=46 j=15 q=0 b=0 nodes=75 leaves=0/7/0/31 open=0
+END 46 15 0
+k=46 j=16 q=0 b=0 nodes=77 leaves=0/8/0/31 open=0
+END 46 16 0
+k=46 j=17 q=0 b=0 nodes=27 leaves=0/6/0/8 open=0
+END 46 17 0
+k=46 j=18 q=0 b=0 nodes=21 leaves=0/3/0/8 open=0
+END 46 18 0
+k=46 j=19 q=0 b=0 nodes=33 leaves=0/3/0/14 open=0
+END 46 19 0
+k=46 j=20 q=0 b=0 nodes=165 leaves=0/38/0/45 open=0
+END 46 20 0
+k=46 j=21 q=0 b=0 nodes=3471 leaves=620/476/0/640 open=0
+END 46 21 0
+k=46 j=22 q=0 b=0 nodes=163 leaves=52/0/0/30 open=0
+END 46 22 0
+k=46 j=23 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 46 23 0
+k=46 j=24 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 46 24 0
+k=46 j=25 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 46 25 0
+k=46 j=26 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 46 26 0
+k=46 j=27 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 46 27 0
+k=46 j=28 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 46 28 0
+k=46 j=29 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 46 29 0
+k=46 j=30 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 46 30 0
+k=47 j=0 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 47 0 0
+k=47 j=1 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 47 1 0
+k=47 j=2 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 47 2 0
+k=47 j=3 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 47 3 0
+k=47 j=4 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 47 4 0
+k=47 j=5 q=0 b=0 nodes=309 leaves=27/128/0/0 open=0
+END 47 5 0
+k=47 j=6 q=0 b=0 nodes=4619 leaves=66/2244/0/0 open=0
+END 47 6 0
+k=47 j=7 q=0 b=0 nodes=933 leaves=1/466/0/0 open=0
+END 47 7 0
+k=47 j=8 q=0 b=0 nodes=187 leaves=5/89/0/0 open=0
+END 47 8 0
+k=47 j=9 q=0 b=0 nodes=55 leaves=1/27/0/0 open=0
+END 47 9 0
+k=47 j=10 q=0 b=0 nodes=27 leaves=1/13/0/0 open=0
+END 47 10 0
+k=47 j=11 q=0 b=0 nodes=39 leaves=1/19/0/0 open=0
+END 47 11 0
+k=47 j=12 q=0 b=0 nodes=101 leaves=2/45/0/4 open=0
+END 47 12 0
+k=47 j=13 q=0 b=0 nodes=111 leaves=0/27/0/29 open=0
+END 47 13 0
+k=47 j=14 q=0 b=0 nodes=81 leaves=0/6/0/35 open=0
+END 47 14 0
+k=47 j=15 q=0 b=0 nodes=97 leaves=0/10/0/39 open=0
+END 47 15 0
+k=47 j=16 q=0 b=0 nodes=107 leaves=0/13/0/41 open=0
+END 47 16 0
+k=47 j=17 q=0 b=0 nodes=39 leaves=0/6/0/14 open=0
+END 47 17 0
+k=47 j=18 q=0 b=0 nodes=37 leaves=0/3/0/16 open=0
+END 47 18 0
+k=47 j=19 q=0 b=0 nodes=95 leaves=0/21/0/27 open=0
+END 47 19 0
+k=47 j=20 q=0 b=0 nodes=421 leaves=0/109/0/102 open=0
+END 47 20 0
+k=47 j=21 q=0 b=0 nodes=3175 leaves=649/352/0/587 open=0
+END 47 21 0
+k=47 j=22 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 47 22 0
+k=47 j=23 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 47 23 0
+k=47 j=24 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 47 24 0
+k=47 j=25 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 47 25 0
+k=47 j=26 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 47 26 0
+k=47 j=27 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 47 27 0
+k=47 j=28 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 47 28 0
+k=47 j=29 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 47 29 0
+k=47 j=30 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 47 30 0
+k=48 j=0 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 48 0 0
+k=48 j=1 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 48 1 0
+k=48 j=2 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 48 2 0
+k=48 j=3 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 48 3 0
+k=48 j=4 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 48 4 0
+k=48 j=5 q=0 b=0 nodes=875 leaves=53/384/1/0 open=0
+END 48 5 0
+k=48 j=6 q=0 b=0 nodes=5073 leaves=80/2457/0/0 open=0
+END 48 6 0
+k=48 j=7 q=0 b=0 nodes=777 leaves=1/388/0/0 open=0
+END 48 7 0
+k=48 j=8 q=0 b=0 nodes=175 leaves=5/83/0/0 open=0
+END 48 8 0
+k=48 j=9 q=0 b=0 nodes=37 leaves=1/18/0/0 open=0
+END 48 9 0
+k=48 j=10 q=0 b=0 nodes=19 leaves=1/9/0/0 open=0
+END 48 10 0
+k=48 j=11 q=0 b=0 nodes=37 leaves=2/17/0/0 open=0
+END 48 11 0
+k=48 j=12 q=0 b=0 nodes=113 leaves=2/54/0/1 open=0
+END 48 12 0
+k=48 j=13 q=0 b=0 nodes=125 leaves=0/31/0/32 open=0
+END 48 13 0
+k=48 j=14 q=0 b=0 nodes=95 leaves=0/6/0/42 open=0
+END 48 14 0
+k=48 j=15 q=0 b=0 nodes=109 leaves=0/12/0/43 open=0
+END 48 15 0
+k=48 j=16 q=0 b=0 nodes=145 leaves=0/13/0/60 open=0
+END 48 16 0
+k=48 j=17 q=0 b=0 nodes=73 leaves=0/6/0/31 open=0
+END 48 17 0
+k=48 j=18 q=0 b=0 nodes=69 leaves=0/3/0/32 open=0
+END 48 18 0
+k=48 j=19 q=0 b=0 nodes=165 leaves=0/35/0/48 open=0
+END 48 19 0
+k=48 j=20 q=0 b=0 nodes=2609 leaves=379/445/0/481 open=0
+END 48 20 0
+k=48 j=21 q=0 b=0 nodes=815 leaves=305/28/0/75 open=0
+END 48 21 0
+k=48 j=22 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 48 22 0
+k=48 j=23 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 48 23 0
+k=48 j=24 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 48 24 0
+k=48 j=25 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 48 25 0
+k=48 j=26 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 48 26 0
+k=48 j=27 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 48 27 0
+k=48 j=28 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 48 28 0
+k=48 j=29 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 48 29 0
+k=48 j=30 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 48 30 0
+k=49 j=0 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 49 0 0
+k=49 j=1 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 49 1 0
+k=49 j=2 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 49 2 0
+k=49 j=3 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 49 3 0
+k=49 j=4 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 49 4 0
+k=49 j=5 q=0 b=0 nodes=1797 leaves=59/840/0/0 open=0
+END 49 5 0
+k=49 j=6 q=0 b=0 nodes=4953 leaves=83/2394/0/0 open=0
+END 49 6 0
+k=49 j=7 q=0 b=0 nodes=613 leaves=1/306/0/0 open=0
+END 49 7 0
+k=49 j=8 q=0 b=0 nodes=159 leaves=5/75/0/0 open=0
+END 49 8 0
+k=49 j=9 q=0 b=0 nodes=33 leaves=1/16/0/0 open=0
+END 49 9 0
+k=49 j=10 q=0 b=0 nodes=17 leaves=1/8/0/0 open=0
+END 49 10 0
+k=49 j=11 q=0 b=0 nodes=39 leaves=3/17/0/0 open=0
+END 49 11 0
+k=49 j=12 q=0 b=0 nodes=113 leaves=2/54/0/1 open=0
+END 49 12 0
+k=49 j=13 q=0 b=0 nodes=141 leaves=0/38/0/33 open=0
+END 49 13 0
+k=49 j=14 q=0 b=0 nodes=125 leaves=0/13/0/50 open=0
+END 49 14 0
+k=49 j=15 q=0 b=0 nodes=125 leaves=0/18/0/45 open=0
+END 49 15 0
+k=49 j=16 q=0 b=0 nodes=151 leaves=0/13/0/63 open=0
+END 49 16 0
+k=49 j=17 q=0 b=0 nodes=75 leaves=0/6/0/32 open=0
+END 49 17 0
+k=49 j=18 q=0 b=0 nodes=117 leaves=0/35/0/24 open=0
+END 49 18 0
+k=49 j=19 q=0 b=0 nodes=367 leaves=0/98/0/86 open=0
+END 49 19 0
+k=49 j=20 q=0 b=0 nodes=4257 leaves=758/410/0/961 open=0
+END 49 20 0
+k=49 j=21 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 49 21 0
+k=49 j=22 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 49 22 0
+k=49 j=23 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 49 23 0
+k=49 j=24 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 49 24 0
+k=49 j=25 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 49 25 0
+k=49 j=26 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 49 26 0
+k=49 j=27 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 49 27 0
+k=49 j=28 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 49 28 0
+k=49 j=29 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 49 29 0
+k=49 j=30 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 49 30 0
+k=50 j=0 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 50 0 0
+k=50 j=1 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 50 1 0
+k=50 j=2 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 50 2 0
+k=50 j=3 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 50 3 0
+k=50 j=4 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 50 4 0
+k=50 j=5 q=0 b=0 nodes=2283 leaves=59/1083/0/0 open=0
+END 50 5 0
+k=50 j=6 q=0 b=0 nodes=3211 leaves=83/1523/0/0 open=0
+END 50 6 0
+k=50 j=7 q=0 b=0 nodes=407 leaves=2/202/0/0 open=0
+END 50 7 0
+k=50 j=8 q=0 b=0 nodes=145 leaves=5/68/0/0 open=0
+END 50 8 0
+k=50 j=9 q=0 b=0 nodes=25 leaves=1/12/0/0 open=0
+END 50 9 0
+k=50 j=10 q=0 b=0 nodes=17 leaves=1/8/0/0 open=0
+END 50 10 0
+k=50 j=11 q=0 b=0 nodes=49 leaves=4/21/0/0 open=0
+END 50 11 0
+k=50 j=12 q=0 b=0 nodes=111 leaves=2/53/0/1 open=0
+END 50 12 0
+k=50 j=13 q=0 b=0 nodes=155 leaves=0/38/0/40 open=0
+END 50 13 0
+k=50 j=14 q=0 b=0 nodes=167 leaves=0/26/0/58 open=0
+END 50 14 0
+k=50 j=15 q=0 b=0 nodes=177 leaves=0/18/0/71 open=0
+END 50 15 0
+k=50 j=16 q=0 b=0 nodes=199 leaves=0/32/0/68 open=0
+END 50 16 0
+k=50 j=17 q=0 b=0 nodes=113 leaves=0/20/0/37 open=0
+END 50 17 0
+k=50 j=18 q=0 b=0 nodes=223 leaves=0/36/0/76 open=0
+END 50 18 0
+k=50 j=19 q=0 b=0 nodes=2039 leaves=288/367/0/365 open=0
+END 50 19 0
+k=50 j=20 q=0 b=0 nodes=2189 leaves=425/156/0/514 open=0
+END 50 20 0
+k=50 j=21 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 50 21 0
+k=50 j=22 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 50 22 0
+k=50 j=23 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 50 23 0
+k=50 j=24 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 50 24 0
+k=50 j=25 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 50 25 0
+k=50 j=26 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 50 26 0
+k=50 j=27 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 50 27 0
+k=50 j=28 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 50 28 0
+k=50 j=29 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 50 29 0
+k=50 j=30 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 50 30 0
+k=51 j=0 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 51 0 0
+k=51 j=1 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 51 1 0
+k=51 j=2 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 51 2 0
+k=51 j=3 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 51 3 0
+k=51 j=4 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 51 4 0
+k=51 j=5 q=0 b=0 nodes=2771 leaves=59/1327/0/0 open=0
+END 51 5 0
+k=51 j=6 q=0 b=0 nodes=2363 leaves=104/1078/0/0 open=0
+END 51 6 0
+k=51 j=7 q=0 b=0 nodes=293 leaves=6/141/0/0 open=0
+END 51 7 0
+k=51 j=8 q=0 b=0 nodes=129 leaves=5/60/0/0 open=0
+END 51 8 0
+k=51 j=9 q=0 b=0 nodes=17 leaves=1/8/0/0 open=0
+END 51 9 0
+k=51 j=10 q=0 b=0 nodes=13 leaves=1/6/0/0 open=0
+END 51 10 0
+k=51 j=11 q=0 b=0 nodes=47 leaves=4/20/0/0 open=0
+END 51 11 0
+k=51 j=12 q=0 b=0 nodes=125 leaves=5/58/0/0 open=0
+END 51 12 0
+k=51 j=13 q=0 b=0 nodes=209 leaves=0/53/0/52 open=0
+END 51 13 0
+k=51 j=14 q=0 b=0 nodes=215 leaves=0/34/0/74 open=0
+END 51 14 0
+k=51 j=15 q=0 b=0 nodes=265 leaves=0/23/0/110 open=0
+END 51 15 0
+k=51 j=16 q=0 b=0 nodes=293 leaves=0/44/0/103 open=0
+END 51 16 0
+k=51 j=17 q=0 b=0 nodes=245 leaves=0/37/0/86 open=0
+END 51 17 0
+k=51 j=18 q=0 b=0 nodes=331 leaves=0/62/0/104 open=0
+END 51 18 0
+k=51 j=19 q=0 b=0 nodes=4653 leaves=716/430/0/1181 open=0
+END 51 19 0
+k=51 j=20 q=0 b=0 nodes=43 leaves=14/0/0/8 open=0
+END 51 20 0
+k=51 j=21 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 51 21 0
+k=51 j=22 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 51 22 0
+k=51 j=23 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 51 23 0
+k=51 j=24 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 51 24 0
+k=51 j=25 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 51 25 0
+k=51 j=26 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 51 26 0
+k=51 j=27 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 51 27 0
+k=51 j=28 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 51 28 0
+k=51 j=29 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 51 29 0
+k=51 j=30 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 51 30 0
+k=52 j=0 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 52 0 0
+k=52 j=1 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 52 1 0
+k=52 j=2 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 52 2 0
+k=52 j=3 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 52 3 0
+k=52 j=4 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 52 4 0
+k=52 j=5 q=0 b=0 nodes=2761 leaves=59/1322/0/0 open=0
+END 52 5 0
+k=52 j=6 q=0 b=0 nodes=2027 leaves=121/893/0/0 open=0
+END 52 6 0
+k=52 j=7 q=0 b=0 nodes=293 leaves=16/131/0/0 open=0
+END 52 7 0
+k=52 j=8 q=0 b=0 nodes=117 leaves=5/54/0/0 open=0
+END 52 8 0
+k=52 j=9 q=0 b=0 nodes=17 leaves=1/8/0/0 open=0
+END 52 9 0
+k=52 j=10 q=0 b=0 nodes=9 leaves=1/4/0/0 open=0
+END 52 10 0
+k=52 j=11 q=0 b=0 nodes=45 leaves=4/19/0/0 open=0
+END 52 11 0
+k=52 j=12 q=0 b=0 nodes=139 leaves=10/60/0/0 open=0
+END 52 12 0
+k=52 j=13 q=0 b=0 nodes=315 leaves=0/112/0/46 open=0
+END 52 13 0
+k=52 j=14 q=0 b=0 nodes=289 leaves=0/46/0/99 open=0
+END 52 14 0
+k=52 j=15 q=0 b=0 nodes=311 leaves=0/22/0/134 open=0
+END 52 15 0
+k=52 j=16 q=0 b=0 nodes=383 leaves=0/44/0/148 open=0
+END 52 16 0
+k=52 j=17 q=0 b=0 nodes=305 leaves=0/42/0/111 open=0
+END 52 17 0
+k=52 j=18 q=0 b=0 nodes=789 leaves=12/213/0/170 open=0
+END 52 18 0
+k=52 j=19 q=0 b=0 nodes=3793 leaves=555/347/0/995 open=0
+END 52 19 0
+k=52 j=20 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 52 20 0
+k=52 j=21 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 52 21 0
+k=52 j=22 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 52 22 0
+k=52 j=23 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 52 23 0
+k=52 j=24 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 52 24 0
+k=52 j=25 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 52 25 0
+k=52 j=26 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 52 26 0
+k=52 j=27 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 52 27 0
+k=52 j=28 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 52 28 0
+k=52 j=29 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 52 29 0
+k=52 j=30 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 52 30 0
+k=53 j=0 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 53 0 0
+k=53 j=1 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 53 1 0
+k=53 j=2 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 53 2 0
+k=53 j=3 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 53 3 0
+k=53 j=4 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 53 4 0
+k=53 j=5 q=0 b=0 nodes=2367 leaves=59/1125/0/0 open=0
+END 53 5 0
+k=53 j=6 q=0 b=0 nodes=1589 leaves=86/709/0/0 open=0
+END 53 6 0
+k=53 j=7 q=0 b=0 nodes=297 leaves=27/122/0/0 open=0
+END 53 7 0
+k=53 j=8 q=0 b=0 nodes=97 leaves=4/45/0/0 open=0
+END 53 8 0
+k=53 j=9 q=0 b=0 nodes=13 leaves=1/6/0/0 open=0
+END 53 9 0
+k=53 j=10 q=0 b=0 nodes=9 leaves=1/4/0/0 open=0
+END 53 10 0
+k=53 j=11 q=0 b=0 nodes=39 leaves=4/16/0/0 open=0
+END 53 11 0
+k=53 j=12 q=0 b=0 nodes=157 leaves=16/63/0/0 open=0
+END 53 12 0
+k=53 j=13 q=0 b=0 nodes=399 leaves=0/146/0/54 open=0
+END 53 13 0
+k=53 j=14 q=0 b=0 nodes=401 leaves=0/45/0/156 open=0
+END 53 14 0
+k=53 j=15 q=0 b=0 nodes=433 leaves=0/41/0/176 open=0
+END 53 15 0
+k=53 j=16 q=0 b=0 nodes=441 leaves=0/45/0/176 open=0
+END 53 16 0
+k=53 j=17 q=0 b=0 nodes=365 leaves=0/75/0/108 open=0
+END 53 17 0
+k=53 j=18 q=0 b=0 nodes=4447 leaves=649/413/0/1162 open=0
+END 53 18 0
+k=53 j=19 q=0 b=0 nodes=1633 leaves=293/7/0/517 open=0
+END 53 19 0
+k=53 j=20 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 53 20 0
+k=53 j=21 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 53 21 0
+k=53 j=22 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 53 22 0
+k=53 j=23 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 53 23 0
+k=53 j=24 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 53 24 0
+k=53 j=25 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 53 25 0
+k=53 j=26 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 53 26 0
+k=53 j=27 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 53 27 0
+k=53 j=28 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 53 28 0
+k=53 j=29 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 53 29 0
+k=53 j=30 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 53 30 0
+k=54 j=0 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 54 0 0
+k=54 j=1 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 54 1 0
+k=54 j=2 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 54 2 0
+k=54 j=3 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 54 3 0
+k=54 j=4 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 54 4 0
+k=54 j=5 q=0 b=0 nodes=2367 leaves=59/1125/0/0 open=0
+END 54 5 0
+k=54 j=6 q=0 b=0 nodes=1087 leaves=54/490/0/0 open=0
+END 54 6 0
+k=54 j=7 q=0 b=0 nodes=283 leaves=29/113/0/0 open=0
+END 54 7 0
+k=54 j=8 q=0 b=0 nodes=93 leaves=8/39/0/0 open=0
+END 54 8 0
+k=54 j=9 q=0 b=0 nodes=9 leaves=1/4/0/0 open=0
+END 54 9 0
+k=54 j=10 q=0 b=0 nodes=9 leaves=1/4/0/0 open=0
+END 54 10 0
+k=54 j=11 q=0 b=0 nodes=31 leaves=3/13/0/0 open=0
+END 54 11 0
+k=54 j=12 q=0 b=0 nodes=179 leaves=24/66/0/0 open=0
+END 54 12 0
+k=54 j=13 q=0 b=0 nodes=613 leaves=1/228/0/78 open=0
+END 54 13 0
+k=54 j=14 q=0 b=0 nodes=715 leaves=0/94/0/264 open=0
+END 54 14 0
+k=54 j=15 q=0 b=0 nodes=647 leaves=0/69/0/255 open=0
+END 54 15 0
+k=54 j=16 q=0 b=0 nodes=599 leaves=0/56/0/244 open=0
+END 54 16 0
+k=54 j=17 q=0 b=0 nodes=695 leaves=0/140/0/208 open=0
+END 54 17 0
+k=54 j=18 q=0 b=0 nodes=5595 leaves=697/436/0/1665 open=0
+END 54 18 0
+k=54 j=19 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 54 19 0
+k=54 j=20 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 54 20 0
+k=54 j=21 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 54 21 0
+k=54 j=22 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 54 22 0
+k=54 j=23 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 54 23 0
+k=54 j=24 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 54 24 0
+k=54 j=25 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 54 25 0
+k=54 j=26 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 54 26 0
+k=54 j=27 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 54 27 0
+k=54 j=28 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 54 28 0
+k=54 j=29 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 54 29 0
+k=54 j=30 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 54 30 0
+k=55 j=0 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 55 0 0
+k=55 j=1 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 55 1 0
+k=55 j=2 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 55 2 0
+k=55 j=3 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 55 3 0
+k=55 j=4 q=0 b=0 nodes=5 leaves=1/0/2/0 open=0
+END 55 4 0
+k=55 j=5 q=0 b=0 nodes=1879 leaves=55/885/0/0 open=0
+END 55 5 0
+k=55 j=6 q=0 b=0 nodes=477 leaves=19/220/0/0 open=0
+END 55 6 0
+k=55 j=7 q=0 b=0 nodes=275 leaves=29/109/0/0 open=0
+END 55 7 0
+k=55 j=8 q=0 b=0 nodes=57 leaves=4/25/0/0 open=0
+END 55 8 0
+k=55 j=9 q=0 b=0 nodes=9 leaves=1/4/0/0 open=0
+END 55 9 0
+k=55 j=10 q=0 b=0 nodes=9 leaves=1/4/0/0 open=0
+END 55 10 0
+k=55 j=11 q=0 b=0 nodes=27 leaves=3/11/0/0 open=0
+END 55 11 0
+k=55 j=12 q=0 b=0 nodes=183 leaves=26/66/0/0 open=0
+END 55 12 0
+k=55 j=13 q=0 b=0 nodes=1005 leaves=24/380/0/99 open=0
+END 55 13 0
+k=55 j=14 q=0 b=0 nodes=1517 leaves=0/227/0/532 open=0
+END 55 14 0
+k=55 j=15 q=0 b=0 nodes=1089 leaves=0/122/0/423 open=0
+END 55 15 0
+k=55 j=16 q=0 b=0 nodes=1039 leaves=0/97/0/423 open=0
+END 55 16 0
+k=55 j=17 q=0 b=0 nodes=1903 leaves=47/385/0/520 open=0
+END 55 17 0
+OPEN a=0.859375..0.86328125 b=0.05773..0.057816187 d=1.1484375..1.15625 q=0.046875..0.0625
+OPEN a=0.859375..0.86328125 b=0.057816187..0.057902375 d=1.1484375..1.15625 q=0.046875..0.0625
+OPEN a=0.859375..0.86328125 b=0.057902375..0.057988562 d=1.1484375..1.15625 q=0.046875..0.0625
+OPEN a=0.859375..0.86328125 b=0.057988562..0.05807475 d=1.1484375..1.15625 q=0.046875..0.0625
+OPEN a=0.87109375..0.875 b=0.05773..0.057816187 d=1.1328125..1.140625 q=0.046875..0.0625
+OPEN a=0.87109375..0.875 b=0.057816187..0.057902375 d=1.1328125..1.140625 q=0.046875..0.0625
+OPEN a=0.87109375..0.875 b=0.057902375..0.057988562 d=1.1328125..1.140625 q=0.046875..0.0625
+OPEN a=0.87109375..0.875 b=0.057988562..0.05807475 d=1.1328125..1.140625 q=0.046875..0.0625
+OPEN a=0.859375..0.86328125 b=0.05807475..0.058160937 d=1.1484375..1.15625 q=0.046875..0.0625
+OPEN a=0.859375..0.86328125 b=0.058160937..0.058247125 d=1.1484375..1.15625 q=0.046875..0.0625
+k=55 j=18 q=0 b=0 nodes=6037 leaves=799/248/0/1844 open=128
+END 55 18 1
+k=55 j=19 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 55 19 0
+k=55 j=20 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 55 20 0
+k=55 j=21 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 55 21 0
+k=55 j=22 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 55 22 0
+k=55 j=23 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 55 23 0
+k=55 j=24 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 55 24 0
+k=55 j=25 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 55 25 0
+k=55 j=26 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 55 26 0
+k=55 j=27 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 55 27 0
+k=55 j=28 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 55 28 0
+k=55 j=29 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 55 29 0
+k=55 j=30 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 55 30 0
+k=56 j=0 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 56 0 0
+k=56 j=1 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 56 1 0
+k=56 j=2 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 56 2 0
+k=56 j=3 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 56 3 0
+k=56 j=4 q=0 b=0 nodes=5 leaves=1/0/2/0 open=0
+END 56 4 0
+k=56 j=5 q=0 b=0 nodes=525 leaves=34/229/0/0 open=0
+END 56 5 0
+k=56 j=6 q=0 b=0 nodes=317 leaves=19/140/0/0 open=0
+END 56 6 0
+k=56 j=7 q=0 b=0 nodes=263 leaves=28/104/0/0 open=0
+END 56 7 0
+k=56 j=8 q=0 b=0 nodes=33 leaves=3/14/0/0 open=0
+END 56 8 0
+k=56 j=9 q=0 b=0 nodes=9 leaves=1/4/0/0 open=0
+END 56 9 0
+k=56 j=10 q=0 b=0 nodes=5 leaves=1/2/0/0 open=0
+END 56 10 0
+k=56 j=11 q=0 b=0 nodes=15 leaves=1/7/0/0 open=0
+END 56 11 0
+k=56 j=12 q=0 b=0 nodes=183 leaves=26/66/0/0 open=0
+END 56 12 0
+k=56 j=13 q=0 b=0 nodes=1371 leaves=38/640/0/8 open=0
+END 56 13 0
+OPEN a=0.88671875..0.890625 b=0.062125563..0.06221175 d=0.8828125..0.890625 q=0.265625..0.28125
+OPEN a=0.88671875..0.890625 b=0.06221175..0.062297938 d=0.8828125..0.890625 q=0.265625..0.28125
+OPEN a=0.88671875..0.890625 b=0.062297938..0.062384125 d=0.8828125..0.890625 q=0.265625..0.28125
+OPEN a=0.88671875..0.890625 b=0.062384125..0.062470313 d=0.8828125..0.890625 q=0.265625..0.28125
+OPEN a=0.88671875..0.890625 b=0.062470313..0.0625565 d=0.8828125..0.890625 q=0.265625..0.28125
+OPEN a=0.88671875..0.890625 b=0.0625565..0.062642688 d=0.8828125..0.890625 q=0.265625..0.28125
+OPEN a=0.88671875..0.890625 b=0.062642688..0.062728875 d=0.8828125..0.890625 q=0.265625..0.28125
+OPEN a=0.88671875..0.890625 b=0.062728875..0.062815063 d=0.8828125..0.890625 q=0.265625..0.28125
+OPEN a=0.88671875..0.890625 b=0.062815063..0.06290125 d=0.8828125..0.890625 q=0.265625..0.28125
+OPEN a=0.88671875..0.890625 b=0.062815063..0.06290125 d=0.890625..0.8984375 q=0.265625..0.28125
+k=56 j=14 q=0 b=0 nodes=4153 leaves=0/777/0/1278 open=22
+END 56 14 1
+k=56 j=15 q=0 b=0 nodes=2325 leaves=0/232/0/931 open=0
+END 56 15 0
+k=56 j=16 q=0 b=0 nodes=1795 leaves=0/246/0/652 open=0
+END 56 16 0
+OPEN a=0.8828125..0.88671875 b=0.062728875..0.062815063 d=1.1171875..1.125 q=0.046875..0.0625
+OPEN a=0.8828125..0.88671875 b=0.062815063..0.06290125 d=1.1171875..1.125 q=0.046875..0.0625
+OPEN a=0.8828125..0.88671875 b=0.06290125..0.062987438 d=1.1171875..1.125 q=0.046875..0.0625
+OPEN a=0.8828125..0.88671875 b=0.062987438..0.063073625 d=1.1171875..1.125 q=0.046875..0.0625
+OPEN a=0.8828125..0.88671875 b=0.063073625..0.063159813 d=1.1171875..1.125 q=0.046875..0.0625
+OPEN a=0.8828125..0.88671875 b=0.063159813..0.063246 d=1.1171875..1.125 q=0.046875..0.0625
+k=56 j=17 q=0 b=0 nodes=6695 leaves=725/489/0/2128 open=6
+END 56 17 1
+OPEN a=0.87890625..0.8828125 b=0.05773..0.057816187 d=1.125..1.1328125 q=0.046875..0.0625
+OPEN a=0.87890625..0.8828125 b=0.057816187..0.057902375 d=1.125..1.1328125 q=0.046875..0.0625
+OPEN a=0.87890625..0.8828125 b=0.057902375..0.057988562 d=1.125..1.1328125 q=0.046875..0.0625
+OPEN a=0.87890625..0.8828125 b=0.057988562..0.05807475 d=1.125..1.1328125 q=0.046875..0.0625
+OPEN a=0.87890625..0.8828125 b=0.05807475..0.058160937 d=1.125..1.1328125 q=0.046875..0.0625
+OPEN a=0.87890625..0.8828125 b=0.058160937..0.058247125 d=1.125..1.1328125 q=0.046875..0.0625
+OPEN a=0.87890625..0.8828125 b=0.058247125..0.058333312 d=1.125..1.1328125 q=0.046875..0.0625
+OPEN a=0.87890625..0.8828125 b=0.058333312..0.0584195 d=1.125..1.1328125 q=0.046875..0.0625
+OPEN a=0.87890625..0.8828125 b=0.0584195..0.058505687 d=1.125..1.1328125 q=0.046875..0.0625
+OPEN a=0.87890625..0.8828125 b=0.058505687..0.058591875 d=1.125..1.1328125 q=0.046875..0.0625
+k=56 j=18 q=0 b=0 nodes=2163 leaves=378/0/0/682 open=22
+END 56 18 1
+k=56 j=19 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 56 19 0
+k=56 j=20 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 56 20 0
+k=56 j=21 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 56 21 0
+k=56 j=22 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 56 22 0
+k=56 j=23 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 56 23 0
+k=56 j=24 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 56 24 0
+k=56 j=25 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 56 25 0
+k=56 j=26 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 56 26 0
+k=56 j=27 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 56 27 0
+k=56 j=28 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 56 28 0
+k=56 j=29 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 56 29 0
+k=56 j=30 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 56 30 0
+k=57 j=0 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 57 0 0
+k=57 j=1 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 57 1 0
+k=57 j=2 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 57 2 0
+k=57 j=3 q=0 b=0 nodes=1 leaves=0/0/1/0 open=0
+END 57 3 0
+k=57 j=4 q=0 b=0 nodes=5 leaves=1/0/2/0 open=0
+END 57 4 0
+k=57 j=5 q=0 b=0 nodes=213 leaves=27/80/0/0 open=0
+END 57 5 0
+k=57 j=6 q=0 b=0 nodes=261 leaves=19/112/0/0 open=0
+END 57 6 0
+k=57 j=7 q=0 b=0 nodes=127 leaves=13/51/0/0 open=0
+END 57 7 0
+k=57 j=8 q=0 b=0 nodes=11 leaves=1/5/0/0 open=0
+END 57 8 0
+k=57 j=9 q=0 b=0 nodes=5 leaves=1/2/0/0 open=0
+END 57 9 0
+k=57 j=10 q=0 b=0 nodes=5 leaves=1/2/0/0 open=0
+END 57 10 0
+k=57 j=11 q=0 b=0 nodes=7 leaves=0/4/0/0 open=0
+END 57 11 0
+k=57 j=12 q=0 b=0 nodes=121 leaves=17/44/0/0 open=0
+END 57 12 0
+k=57 j=13 q=0 b=0 nodes=779 leaves=51/339/0/0 open=0
+END 57 13 0
+OPEN a=0.89765625..0.9 b=0.061780813..0.061867 d=0.890625..0.8984375 q=0.234375..0.25
+OPEN a=0.89765625..0.9 b=0.061867..0.061953188 d=0.890625..0.8984375 q=0.234375..0.25
+OPEN a=0.89765625..0.9 b=0.061953188..0.062039375 d=0.890625..0.8984375 q=0.234375..0.25
+OPEN a=0.89765625..0.9 b=0.062039375..0.062125563 d=0.890625..0.8984375 q=0.234375..0.25
+OPEN a=0.89765625..0.9 b=0.062039375..0.062125563 d=0.8984375..0.90625 q=0.234375..0.25
+OPEN a=0.89765625..0.9 b=0.062125563..0.06221175 d=0.890625..0.8984375 q=0.234375..0.25
+OPEN a=0.89765625..0.9 b=0.062125563..0.06221175 d=0.8984375..0.90625 q=0.234375..0.25
+OPEN a=0.89765625..0.9 b=0.06221175..0.062297938 d=0.890625..0.8984375 q=0.234375..0.25
+OPEN a=0.89765625..0.9 b=0.06221175..0.062297938 d=0.8984375..0.90625 q=0.234375..0.25
+OPEN a=0.89765625..0.9 b=0.062297938..0.062384125 d=0.890625..0.8984375 q=0.234375..0.25
+k=57 j=14 q=0 b=0 nodes=6787 leaves=0/1393/0/1742 open=259
+END 57 14 1
+k=57 j=15 q=0 b=0 nodes=2423 leaves=0/246/0/966 open=0
+END 57 15 0
+k=57 j=16 q=0 b=0 nodes=2031 leaves=0/205/0/811 open=0
+END 57 16 0
+OPEN a=0.89765625..0.9 b=0.05773..0.057816187 d=1.1015625..1.109375 q=0..0.015625
+OPEN a=0.89765625..0.9 b=0.057816187..0.057902375 d=1.1015625..1.109375 q=0..0.015625
+OPEN a=0.89765625..0.9 b=0.057902375..0.057988562 d=1.1015625..1.109375 q=0..0.015625
+OPEN a=0.89765625..0.9 b=0.057988562..0.05807475 d=1.1015625..1.109375 q=0..0.015625
+OPEN a=0.89765625..0.9 b=0.05773..0.057816187 d=1.1015625..1.109375 q=0.046875..0.0625
+OPEN a=0.89765625..0.9 b=0.057816187..0.057902375 d=1.1015625..1.109375 q=0.046875..0.0625
+OPEN a=0.89765625..0.9 b=0.057902375..0.057988562 d=1.1015625..1.109375 q=0.046875..0.0625
+OPEN a=0.89765625..0.9 b=0.057988562..0.05807475 d=1.1015625..1.109375 q=0.046875..0.0625
+OPEN a=0.89765625..0.9 b=0.05807475..0.058160937 d=1.1015625..1.109375 q=0..0.015625
+OPEN a=0.89765625..0.9 b=0.058160937..0.058247125 d=1.1015625..1.109375 q=0..0.015625
+k=57 j=17 q=0 b=0 nodes=5647 leaves=624/308/0/1807 open=85
+END 57 17 1
+k=57 j=18 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 57 18 0
+k=57 j=19 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 57 19 0
+k=57 j=20 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 57 20 0
+k=57 j=21 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 57 21 0
+k=57 j=22 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 57 22 0
+k=57 j=23 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 57 23 0
+k=57 j=24 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 57 24 0
+k=57 j=25 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 57 25 0
+k=57 j=26 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 57 26 0
+k=57 j=27 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 57 27 0
+k=57 j=28 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 57 28 0
+k=57 j=29 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 57 29 0
+k=57 j=30 q=0 b=0 nodes=1 leaves=1/0/0/0 open=0
+END 57 30 0

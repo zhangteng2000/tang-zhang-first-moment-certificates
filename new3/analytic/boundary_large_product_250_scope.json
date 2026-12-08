@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "new_theorem": "All N>=250 and 11/12<=a<1: exact first reciprocal moment one implies E>(16/5)log N+1.",
+  "source_files": {
+    "supplement/arguments/boundary-300.html": "7bbeb5d30c880ae2ebf4357f0131002fa85fc5805a4b73d5a522f994cb7ef2c9",
+    "supplement/arguments/boundary-250.html": "883dea4e2dda5d87b8e0a3264fc9f61dc7f7487417dad1818d928adb58e45f9b",
+    "supplement/arguments/boundary-seam.html": "40750f73dbad9cd5cdcef35847c667bdcb0bfdbebd952415e7682fb154314151",
+    "supplement/CERTIFICATES.html": "bbb90472187b8ec5109643b1de95022767180dc0ed746d57bf3d7829d32c45f3",
+    "supplement/degrees/effective/nov26/threshold300/highwide.json": "7a08b666bf7be8c58b45141d93e70ca075ccf1631bfc404f95a4aed61d618751",
+    "supplement/degrees/effective/nov26/threshold250/highwide.json": "906436136f53b198eb0098518e7e9c3c933d150732b9f29c6ad1a537a09a7f36",
+    "supplement/degrees/effective/nov26/threshold250_seam/highwide.json": "e10c552c7f0b9957d7e949a27a7da6b3dafc9451a8fd0ea94d258a477b8c0f4e"
+  },
+  "full_replacements": [
+    {
+      "source": "supplement/arguments/boundary-300.html#section-4",
+      "range": "300<=N<=500, .925<=a<1, E<=1+3.2log N",
+      "exact_start": "Set E₀=1+3.2log N. For E≤2.5",
+      "exact_end": "Now E>E₀≥19.252.",
+      "removed": "Both E<=2.5 bootstrap/centering proof and full 2.5<=E<=E0 three-rectangle highwide proof."
+    },
+    {
+      "source": "supplement/arguments/boundary-250.html",
+      "range": "250<=N<=300, .96<=a<1, E<=1+3.2log N",
+      "exact_start": "For E≤2.5 the entropy variance gives",
+      "exact_end": "Now E>E₀≥18.668.",
+      "removed": "Entire initial E<=E0 paragraph, both entropy pieces and high.py adjustment."
+    },
+    {
+      "source": "supplement/arguments/boundary-seam.html",
+      "range": "250<=N<=300, .925<=a<=.96, E<=1+3.2log N",
+      "exact_start": "For E≤2.5 the shifted positive-centroid calculation",
+      "exact_end": "In the small-product drift deductions",
+      "removed": "All initial low-entropy centering proof and high-entropy computation up to E0."
+    }
+  ],
+  "inclusion_proof": "All three degree intervals satisfy N>=250. Their least a is .925=37/40>11/12, with exact difference 1/120. Entropy endpoint 1+3.2log N equals (16/5)log N+1 exactly. The closed E=5/2 and E=5 seams overlap the new rows.",
+  "retained": "Every E>E0 drift/payment/spike argument, and all parameter ranges outside this theorem; N>=500 a>=1/2 is covered separately by uniform_large_product_500.tex."
+}

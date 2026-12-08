@@ -1,0 +1,458 @@
+[
+  {
+    "k": 57,
+    "j": 0,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 57,
+    "j": 1,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 57,
+    "j": 2,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 57,
+    "j": 3,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 57,
+    "j": 4,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 57,
+    "j": 5,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 57,
+    "j": 6,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 57,
+    "j": 7,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 57,
+    "j": 8,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 57,
+    "j": 9,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 57,
+    "j": 10,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 57,
+    "j": 11,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 57,
+    "j": 12,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 57,
+    "j": 13,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 57,
+    "j": 14,
+    "executable": "dualc",
+    "panels": 192,
+    "depth": 23,
+    "a_hi": ".96"
+  },
+  {
+    "k": 57,
+    "j": 15,
+    "executable": "dualc",
+    "panels": 192,
+    "depth": 23,
+    "a_hi": ".96"
+  },
+  {
+    "k": 57,
+    "j": 16,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 57,
+    "j": 17,
+    "executable": "dualc",
+    "panels": 192,
+    "depth": 23,
+    "a_hi": ".96"
+  },
+  {
+    "k": 57,
+    "j": 18,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 58,
+    "j": 0,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 58,
+    "j": 1,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 58,
+    "j": 2,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 58,
+    "j": 3,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 58,
+    "j": 4,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 58,
+    "j": 5,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 58,
+    "j": 6,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 58,
+    "j": 7,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 58,
+    "j": 8,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 58,
+    "j": 9,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 58,
+    "j": 10,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 58,
+    "j": 11,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 58,
+    "j": 12,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 58,
+    "j": 13,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 58,
+    "j": 14,
+    "executable": "charged",
+    "panels": 160,
+    "depth": 22,
+    "a_hi": ".925"
+  },
+  {
+    "k": 58,
+    "j": 15,
+    "executable": "dualc",
+    "panels": 224,
+    "depth": 25,
+    "a_hi": ".925"
+  },
+  {
+    "k": 58,
+    "j": 16,
+    "executable": "dualc",
+    "panels": 224,
+    "depth": 25,
+    "a_hi": ".925"
+  },
+  {
+    "k": 58,
+    "j": 17,
+    "executable": "dualc",
+    "panels": 224,
+    "depth": 25,
+    "a_hi": ".925"
+  },
+  {
+    "k": 58,
+    "j": 18,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 59,
+    "j": 0,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 59,
+    "j": 1,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 59,
+    "j": 2,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 59,
+    "j": 3,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 59,
+    "j": 4,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 59,
+    "j": 5,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 59,
+    "j": 6,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 59,
+    "j": 7,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 59,
+    "j": 8,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 59,
+    "j": 9,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 59,
+    "j": 10,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 59,
+    "j": 11,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 59,
+    "j": 12,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 59,
+    "j": 13,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  },
+  {
+    "k": 59,
+    "j": 14,
+    "executable": "charged",
+    "panels": 160,
+    "depth": 22,
+    "a_hi": ".925"
+  },
+  {
+    "k": 59,
+    "j": 15,
+    "executable": "charged",
+    "panels": 160,
+    "depth": 22,
+    "a_hi": ".925"
+  },
+  {
+    "k": 59,
+    "j": 16,
+    "executable": "dualc",
+    "panels": 224,
+    "depth": 25,
+    "a_hi": ".925"
+  },
+  {
+    "k": 59,
+    "j": 17,
+    "executable": "dualc",
+    "panels": 224,
+    "depth": 25,
+    "a_hi": ".925"
+  },
+  {
+    "k": 59,
+    "j": 18,
+    "executable": "dualc",
+    "panels": 96,
+    "depth": 15,
+    "a_hi": ".96"
+  }
+]

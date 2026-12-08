@@ -1,0 +1,27 @@
+degree	bin	checker	max_depth	T	D	normalization	source	certificate
+20	6	scaledprefix.cpp	24	32	8	circumdisk	active20scaleLo/06.out	3/16 7/32 cells 19 pass 10 fails 0
+20	7	scaledprefix.cpp	24	32	8	circumdisk	active20scaleLo/07.out	7/32 1/4 cells 31 pass 16 fails 0
+20	8	scaledprefix.cpp	24	32	8	circumdisk	active20scaleLo/08.out	1/4 9/32 cells 53 pass 27 fails 0
+20	9	scaledprefix.cpp	24	32	8	circumdisk	active20scaleLo/09.out	9/32 5/16 cells 69 pass 35 fails 0
+20	10	scaledprefix.cpp	24	32	8	circumdisk	active20scaleLo/10.out	5/16 11/32 cells 93 pass 47 fails 0
+20	11	scaledprefix.cpp	24	32	8	circumdisk	active20scaleLo/11.out	11/32 3/8 cells 111 pass 56 fails 0
+20	12	scaledprefix.cpp	24	32	8	circumdisk	active20scaleLo/12.out	3/8 13/32 cells 151 pass 76 fails 0
+20	13	scaledprefix.cpp	24	32	8	circumdisk	active20scaleLo/13.out	13/32 7/16 cells 231 pass 116 fails 0
+20	14	scaledprefix.cpp	24	32	8	circumdisk	active20scaleLo/14.out	7/16 15/32 cells 337 pass 169 fails 0
+20	15	scaledprefix.cpp	24	32	8	circumdisk	active20scaleLo/15.out	15/32 1/2 cells 473 pass 237 fails 0
+20	16	scaledprefix.cpp	24	32	8	circumdisk	active20scaleLo/16.out	1/2 17/32 cells 683 pass 342 fails 0
+20	17	scaledprefix.cpp	24	28	6	circumdisk	active20scale/17.out	17/32 9/16 cells 1277 pass 639 fails 0
+20	18	scaledprefix.cpp	24	32	8	circumdisk	active20scaleC/18.out	9/16 19/32 cells 1381 pass 691 fails 0
+20	19	scaledprefix.cpp	24	32	8	circumdisk	active20scaleC/19.out	19/32 5/8 cells 2175 pass 1088 fails 0
+20	20	scaledprefix.cpp	24	32	8	circumdisk	active20scaleC/20.out	5/8 21/32 cells 3421 pass 1711 fails 0
+20	21	scaledprefix.cpp	24	32	8	circumdisk	active20scaleD/21.out	21/32 11/16 cells 5409 pass 2705 fails 0
+20	22	scaledprefix.cpp	24	32	8	circumdisk	active20scaleB/22.out	11/16 23/32 cells 9689 pass 4845 fails 0
+20	23	scaledprefix.cpp	24	32	8	circumdisk	active20scaleB/23.out	23/32 3/4 cells 18405 pass 9203 fails 0
+20	24	scaledprefix.cpp	24	32	8	circumdisk	active20scaleB/24.out	3/4 25/32 cells 30303 pass 15152 fails 0
+20	25	tightfast.cpp	24	28	6	circumdisk	active20tight/25.out	25/32 13/16 cells 43143 pass 21572 fails 0
+20	26	tightfast.cpp	24	28	6	circumdisk	active20tight/26.out	13/16 27/32 cells 46047 pass 23024 fails 0
+20	27	scaledprefix.cpp	24	32	8	circumdisk	active20scaleC/27.out	27/32 7/8 cells 25343 pass 12672 fails 0
+20	28	scaledprefix.cpp	24	32	8	circumdisk	active20scaleC/28.out	7/8 29/32 cells 20753 pass 10377 fails 0
+20	29	scaledprefix.cpp	24	28	6	circumdisk	active20scale/29.out	29/32 15/16 cells 18153 pass 9077 fails 0
+20	30	scaledprefix.cpp	24	32	8	circumdisk	active20scaleLo/30.out	15/16 31/32 cells 3175 pass 1588 fails 0
+20	31	scaledprefix.cpp	24	32	8	circumdisk	active20scaleLo/31.out	31/32 1 cells 863 pass 432 fails 0

@@ -1,0 +1,5 @@
+job 1 nodes 1 pending 0 total 1 leaves 1 worst 0.68312983155214235 depth 0 seconds 0.00068130899999999995
+job 2 nodes 3191 pending 0 total 3192 leaves 1597 worst 0.9999983062944644 depth 15 seconds 18.476533007
+job 3 nodes 2273 pending 0 total 5465 leaves 2734 worst 0.9999983062944644 depth 15 seconds 30.131971262
+job 4 nodes 127 pending 0 total 5592 leaves 2798 worst 0.9999983062944644 depth 15 seconds 30.718140522999999
+FINAL N 70 jobs 4 nodes 5592 leaves 2798 pending 0 worst 0.9999983062944644

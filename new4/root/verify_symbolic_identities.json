@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "method": "exact symbolic polynomial and rational identities",
+  "identities": [
+    {
+      "name": "circle Schur defect factorization",
+      "residual": "0"
+    },
+    {
+      "name": "primitive operator identity",
+      "residual": "0"
+    },
+    {
+      "name": "log third derivative",
+      "residual": "0"
+    },
+    {
+      "name": "rational third derivative",
+      "residual": "0"
+    },
+    {
+      "name": "log correction maximum derivative",
+      "residual": "0"
+    },
+    {
+      "name": "sum correction maximum derivative",
+      "residual": "0"
+    },
+    {
+      "name": "both optimal global quartic constants",
+      "residual": "0"
+    },
+    {
+      "name": "finite support first moment",
+      "residual": "0"
+    },
+    {
+      "name": "finite support second moment",
+      "residual": "0"
+    },
+    {
+      "name": "canonical weighted derivative",
+      "residual": "0"
+    },
+    {
+      "name": "translated peak rational factorization",
+      "residual": "0"
+    },
+    {
+      "name": "Mobius parameter equation",
+      "residual": "0"
+    },
+    {
+      "name": "intermediate-charge partial fractions",
+      "residual": "0"
+    },
+    {
+      "name": "square-root concavity formula on 0<w<1",
+      "residual": "0"
+    },
+    {
+      "name": "quantitative joint-curvature gap factorization",
+      "residual": "0"
+    }
+  ],
+  "count": 15,
+  "scope": "Algebra audit only; analytic hypotheses and inequality directions separately reviewed."
+}

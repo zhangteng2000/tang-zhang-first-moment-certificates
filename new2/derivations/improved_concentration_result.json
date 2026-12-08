@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "statements": [
+    {
+      "n_min": 13,
+      "factor": "6/5"
+    },
+    {
+      "n_min": 35,
+      "factor": "5/4"
+    }
+  ],
+  "scope": "All polynomial degrees above the stated thresholds; simple interior mark; E|q|<=1.",
+  "method": "The same centroid proof, with exact integration of a linear majorant on its short terminal segment.",
+  "rational_margins": {
+    "N12_c5": "2029476699/19929740600000",
+    "N12_order3": "19/11000000",
+    "sqrt_one_fifth": "1/400",
+    "N12_integrated_segment": "213494666697/83923339843750",
+    "N12_relative_error": "37/8800",
+    "N12_variance_entropy": "263/100",
+    "N12_S_bound": "1/100",
+    "N12_radial_entropy": "8/2875",
+    "N34_order2": "1/330",
+    "N34_order3": "1/105600",
+    "N34_c4": "919915562525313444478769679241548752639/22832133036706810349464416503906250000000000",
+    "N34_c5": "3265687251592833862629649137330039856137190339649/537431604436329825488371103946847115166523665820200000",
+    "N34_integrated_segment": "18795403562063910259/3320413933267719290880",
+    "N34_relative_error": "163/24000",
+    "N34_log_error": "31/1600",
+    "N34_variance_entropy": "15/2",
+    "N34_S_bound": "1/64",
+    "N34_radial_entropy": "2/95"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "status": "PASS",
+  "N_min": 500,
+  "a_min": "1/2",
+  "entropy_max": "(16/5)log N+1",
+  "time_breaks": [
+    "0",
+    "1/5",
+    "4/5",
+    "1"
+  ],
+  "method": "Convexity in E with a fixed second-moment upper bound, plus three elementary time intervals. All exponentials reduced to e^(5/2)>12 and e^3>20. No interval exp evaluator or sampling.",
+  "rows": [
+    {
+      "case": "medium",
+      "endpoint_entropy": "5/2",
+      "s_upper": "111/100",
+      "early_rational_bound": "9250/61347",
+      "middle_rational_bound": "111/6400",
+      "late_rational_bound": "925/1416",
+      "table_ceilings": [
+        "1/6",
+        "19/125",
+        "9/500",
+        "33/50"
+      ],
+      "total_upper": "299/300"
+    },
+    {
+      "case": "high_lower_endpoint",
+      "endpoint_entropy": "5",
+      "s_upper": "221/100",
+      "early_rational_bound": "4250/14157",
+      "middle_rational_bound": "221/6400",
+      "late_rational_bound": "5525/40176",
+      "table_ceilings": [
+        "1/72",
+        "31/100",
+        "7/200",
+        "7/50"
+      ],
+      "total_upper": "449/900"
+    },
+    {
+      "case": "high_upper_endpoint",
+      "endpoint_entropy": "E0>20",
+      "s_upper": "221/100",
+      "early_rational_bound": "3250/4913",
+      "middle_rational_bound": "221/900",
+      "late_rational_bound": "221/305408",
+      "table_ceilings": [
+        "1/1000",
+        "2/3",
+        "1/4",
+        "1/1000"
+      ],
+      "total_upper": "689/750"
+    }
+  ],
+  "exact_comparison_count": 30,
+  "comparisons": {
+    "exp_5_over_2_above_12": "89/9216",
+    "exp_3_above_20": "41/4480",
+    "e_below_11_over_4": "19/600",
+    "log_500_above_6": "276439/4096",
+    "radial_cut_at_20": "7/3",
+    "radial_cut_derivative": "26/219",
+    "second_moment_below_221_over_100": "19/2000",
+    "medium_early": "9343/7668375",
+    "medium_middle": "21/32000",
+    "medium_late": "239/35400",
+    "medium_middle_exp_lower": "2/25",
+    "medium_late_positive_denominator": "177/5",
+    "medium_total_below_one": "1/300",
+    "high_lower_endpoint_early": "13867/1415700",
+    "high_lower_endpoint_middle": "3/6400",
+    "high_lower_endpoint_late": "2491/1004400",
+    "high_lower_endpoint_middle_exp_lower": "2/25",
+    "high_lower_endpoint_late_positive_denominator": "279/10",
+    "high_lower_endpoint_total_below_one": "451/900",
+    "high_upper_early": "76/14739",
+    "high_upper_middle_f_min": "943/31250",
+    "high_upper_middle_f_right_concavity": "689/2500",
+    "high_upper_middle_linear_intercept": "101/450",
+    "high_upper_middle_linear_slope": "23/2025",
+    "high_upper_middle_bound": "1/225",
+    "exp_5_over_3_above_4": "1/18",
+    "high_upper_late": "10551/38176000",
+    "high_upper_endpoint": "3/4000",
+    "high_upper_ud_increasing": "37/1000",
+    "high_upper_total_below_one": "61/750"
+  },
+  "scope": "Identical to uniform_large_product_500.tex; supersedes its four-time-interval proof."
+}

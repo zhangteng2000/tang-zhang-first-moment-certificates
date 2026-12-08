@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "exact_integer_power_root_enclosures": 665,
+  "exact_fraction_interval_sums": 14,
+  "independently_256bit_transcendental_enclosures": 82,
+  "vectorized_scalar_profile_matches": 14,
+  "binary_interval_sha256": "81786e61c5647c9be4b1de9cb785fc3009ab54a4ae36adfb6d21f7b23a934b3a",
+  "vectorized_kernel_sha256": "c5053e57b2d0b21aeb7f581ced2f0a83d33707a98958e6758da9d591d2477613",
+  "frozen_scalar_candidate_source_sha256": "ada85cbc23e3b15d997c669fd120e41cb80a3c8900ab7626f66a019da3139b90",
+  "test_script_sha256": "430ca50801c8d3a6dc1bae933747eb0327b596bcdc31c71dcef4d080b05bfb4c"
+}

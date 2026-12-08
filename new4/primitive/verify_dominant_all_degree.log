@@ -1,0 +1,20 @@
+PASS p lower bound squared: 0.966289 < 0.966666666667
+PASS a from eligibility: 0.934 < 0.934368129164
+PASS R exceeds 3/2: 1.5 < 15.2365
+PASS K/H lower bound: 0.853 < 0.853967741935
+PASS endpoint monotonicity: 3 < 15.2365
+PASS e > 19/7 from positive Taylor sum: 2.71428571429 < 2.71666666667
+PASS endpoint exponent: 14.23 < 14.2365
+PASS uniform primitive endpoint: 0.00770962731463 < 0.008
+PASS first centered variance denominator: 0 < 0.95418784906
+PASS mean denominator: 0 < 0.883676300787
+PASS mean bound: 1.13224820939 < 1.13333333333
+PASS m/(2N) exceeds 1/3: 0.333333333333 < 0.483870967742
+PASS sqrt(W/(1-W)) below 1/3: 0.0344827586207 < 0.111111111111
+PASS sqrt W upper bound squared: 0.0333333333333 < 0.033489
+PASS signed Delta coefficient: 0.794 < 0.794408150551
+PASS variance loss: 0.04581215094 < 0.046
+PASS centered principal term: 0.739409825139 < 0.74
+PASS absolute gap exceeds endpoint: 0.008 < 0.008738
+
+All 18 exact rational comparisons and 2 identities passed.

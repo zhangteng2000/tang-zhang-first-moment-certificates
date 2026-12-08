@@ -1,0 +1,545 @@
+{
+  "description": "Complete original weighted-use replacement with finite-list extrema and quartic corrections; no radial profile enumeration.",
+  "runs": [
+    {
+      "N": 46,
+      "stages": [
+        {
+          "input": "../../../new3/joint/weighted_application_inputs/46.txt",
+          "trace": "../family/46.trace",
+          "pending": "../family/46.pending",
+          "log": "../family/46.log",
+          "source": "../corrected_kernel/quartic_correction.cpp",
+          "header": "../corrected_kernel/mpbounds.hpp",
+          "arithmetic_report": "../replay/46.json",
+          "arithmetic_sources": "../corrected_kernel",
+          "panels": 256,
+          "max_adaptive_panels": 4096,
+          "cap": 100000
+        }
+      ]
+    },
+    {
+      "N": 47,
+      "stages": [
+        {
+          "input": "../../../new3/joint/weighted_application_inputs/47.txt",
+          "trace": "../family/47.trace",
+          "pending": "../family/47.pending",
+          "log": "../family/47.log",
+          "source": "../corrected_kernel/quartic_correction.cpp",
+          "header": "../corrected_kernel/mpbounds.hpp",
+          "arithmetic_report": "../replay/47.json",
+          "arithmetic_sources": "../corrected_kernel",
+          "panels": 256,
+          "max_adaptive_panels": 4096,
+          "cap": 100000
+        }
+      ]
+    },
+    {
+      "N": 48,
+      "stages": [
+        {
+          "input": "../../../new3/joint/weighted_application_inputs/48.txt",
+          "trace": "../family/48.trace",
+          "pending": "../family/48.pending",
+          "log": "../family/48.log",
+          "source": "../corrected_kernel/quartic_correction.cpp",
+          "header": "../corrected_kernel/mpbounds.hpp",
+          "arithmetic_report": "../replay/48.json",
+          "arithmetic_sources": "../corrected_kernel",
+          "panels": 256,
+          "max_adaptive_panels": 4096,
+          "cap": 100000
+        }
+      ]
+    },
+    {
+      "N": 49,
+      "stages": [
+        {
+          "input": "../../../new3/joint/weighted_application_inputs/49.txt",
+          "trace": "../family/49.trace",
+          "pending": "../family/49.pending",
+          "log": "../family/49.log",
+          "source": "../corrected_kernel/quartic_correction.cpp",
+          "header": "../corrected_kernel/mpbounds.hpp",
+          "arithmetic_report": "../replay/49.json",
+          "arithmetic_sources": "../corrected_kernel",
+          "panels": 256,
+          "max_adaptive_panels": 4096,
+          "cap": 100000
+        }
+      ]
+    },
+    {
+      "N": 50,
+      "stages": [
+        {
+          "input": "../../../new3/joint/weighted_application_inputs/50.txt",
+          "trace": "../family/50.trace",
+          "pending": "../family/50.pending",
+          "log": "../family/50.log",
+          "source": "../corrected_kernel/quartic_correction.cpp",
+          "header": "../corrected_kernel/mpbounds.hpp",
+          "arithmetic_report": "../replay/50.json",
+          "arithmetic_sources": "../corrected_kernel",
+          "panels": 256,
+          "max_adaptive_panels": 4096,
+          "cap": 100000
+        }
+      ]
+    },
+    {
+      "N": 51,
+      "stages": [
+        {
+          "input": "../../../new3/joint/weighted_application_inputs/51.txt",
+          "trace": "../family/51.trace",
+          "pending": "../family/51.pending",
+          "log": "../family/51.log",
+          "source": "../corrected_kernel/quartic_correction.cpp",
+          "header": "../corrected_kernel/mpbounds.hpp",
+          "arithmetic_report": "../replay/51.json",
+          "arithmetic_sources": "../corrected_kernel",
+          "panels": 256,
+          "max_adaptive_panels": 4096,
+          "cap": 100000
+        }
+      ]
+    },
+    {
+      "N": 52,
+      "stages": [
+        {
+          "input": "../../../new3/joint/weighted_application_inputs/52.txt",
+          "trace": "../family/52.trace",
+          "pending": "../family/52.pending",
+          "log": "../family/52.log",
+          "source": "../corrected_kernel/quartic_correction.cpp",
+          "header": "../corrected_kernel/mpbounds.hpp",
+          "arithmetic_report": "../replay/52.json",
+          "arithmetic_sources": "../corrected_kernel",
+          "panels": 256,
+          "max_adaptive_panels": 4096,
+          "cap": 100000
+        }
+      ]
+    },
+    {
+      "N": 53,
+      "stages": [
+        {
+          "input": "../../../new3/joint/weighted_application_inputs/53.txt",
+          "trace": "../family/53.trace",
+          "pending": "../family/53.pending",
+          "log": "../family/53.log",
+          "source": "../corrected_kernel/quartic_correction.cpp",
+          "header": "../corrected_kernel/mpbounds.hpp",
+          "arithmetic_report": "../replay/53.json",
+          "arithmetic_sources": "../corrected_kernel",
+          "panels": 256,
+          "max_adaptive_panels": 4096,
+          "cap": 100000
+        }
+      ]
+    },
+    {
+      "N": 56,
+      "stages": [
+        {
+          "input": "../../../new3/joint/weighted_application_inputs/56.txt",
+          "trace": "../family/56.trace",
+          "pending": "../family/56.pending",
+          "log": "../family/56.log",
+          "source": "../joint_corrected_kernel/joint_quartic_correction.cpp",
+          "header": "../joint_corrected_kernel/mpbounds.hpp",
+          "arithmetic_report": "../replay/56.json",
+          "arithmetic_sources": "../joint_corrected_kernel",
+          "panels": 256,
+          "max_adaptive_panels": 8192,
+          "cap": 100000
+        }
+      ]
+    },
+    {
+      "N": 58,
+      "stages": [
+        {
+          "input": "../../../new3/joint/weighted_application_inputs/58.txt",
+          "trace": "../family/58.trace",
+          "pending": "../family/58.pending",
+          "log": "../family/58.log",
+          "source": "../joint_corrected_kernel/joint_quartic_correction.cpp",
+          "header": "../joint_corrected_kernel/mpbounds.hpp",
+          "arithmetic_report": "../replay/58.json",
+          "arithmetic_sources": "../joint_corrected_kernel",
+          "panels": 256,
+          "max_adaptive_panels": 8192,
+          "cap": 100000
+        }
+      ]
+    },
+    {
+      "N": 59,
+      "stages": [
+        {
+          "input": "../../../new3/joint/weighted_application_inputs/59.txt",
+          "trace": "../family/59.trace",
+          "pending": "../family/59.pending",
+          "log": "../family/59.log",
+          "source": "../corrected_kernel/quartic_correction.cpp",
+          "header": "../corrected_kernel/mpbounds.hpp",
+          "arithmetic_report": "../replay/59.json",
+          "arithmetic_sources": "../corrected_kernel",
+          "panels": 256,
+          "max_adaptive_panels": 4096,
+          "cap": 100000
+        }
+      ]
+    },
+    {
+      "N": 60,
+      "stages": [
+        {
+          "input": "../../../new3/joint/weighted_application_inputs/60.txt",
+          "trace": "../family/60.trace",
+          "pending": "../family/60.pending",
+          "log": "../family/60.log",
+          "source": "../joint_corrected_kernel/joint_quartic_correction.cpp",
+          "header": "../joint_corrected_kernel/mpbounds.hpp",
+          "arithmetic_report": "../replay/60.json",
+          "arithmetic_sources": "../joint_corrected_kernel",
+          "panels": 256,
+          "max_adaptive_panels": 8192,
+          "cap": 100000
+        }
+      ]
+    },
+    {
+      "N": 61,
+      "stages": [
+        {
+          "input": "../../../new3/joint/weighted_application_inputs/61.txt",
+          "trace": "../family/61.trace",
+          "pending": "../family/61.pending",
+          "log": "../family/61.log",
+          "source": "../joint_corrected_kernel/joint_quartic_correction.cpp",
+          "header": "../joint_corrected_kernel/mpbounds.hpp",
+          "arithmetic_report": "../replay/61.json",
+          "arithmetic_sources": "../joint_corrected_kernel",
+          "panels": 256,
+          "max_adaptive_panels": 8192,
+          "cap": 100000
+        }
+      ]
+    },
+    {
+      "N": 62,
+      "stages": [
+        {
+          "input": "../../../new3/joint/weighted_application_inputs/62.txt",
+          "trace": "../family/62.trace",
+          "pending": "../family/62.pending",
+          "log": "../family/62.log",
+          "source": "../joint_corrected_kernel/joint_quartic_correction.cpp",
+          "header": "../joint_corrected_kernel/mpbounds.hpp",
+          "arithmetic_report": "../replay/62.json",
+          "arithmetic_sources": "../joint_corrected_kernel",
+          "panels": 256,
+          "max_adaptive_panels": 8192,
+          "cap": 100000
+        }
+      ]
+    },
+    {
+      "N": 63,
+      "stages": [
+        {
+          "input": "../../../new3/joint/weighted_application_inputs/63.txt",
+          "trace": "../family/63.trace",
+          "pending": "../family/63.pending",
+          "log": "../family/63.log",
+          "source": "../midpoint_kernel/midpoint_quartic_correction.cpp",
+          "header": "../midpoint_kernel/mpbounds.hpp",
+          "arithmetic_report": "../replay/63.json",
+          "arithmetic_sources": "../midpoint_kernel",
+          "panels": 64,
+          "max_adaptive_panels": 8192,
+          "cap": 100000
+        }
+      ]
+    },
+    {
+      "N": 64,
+      "stages": [
+        {
+          "input": "../../../new3/joint/weighted_application_inputs/64.txt",
+          "trace": "../family/64.trace",
+          "pending": "../family/64.pending",
+          "log": "../family/64.log",
+          "source": "../midpoint_kernel/midpoint_quartic_correction.cpp",
+          "header": "../midpoint_kernel/mpbounds.hpp",
+          "arithmetic_report": "../replay/64.json",
+          "arithmetic_sources": "../midpoint_kernel",
+          "panels": 64,
+          "max_adaptive_panels": 8192,
+          "cap": 100000
+        }
+      ]
+    },
+    {
+      "N": 65,
+      "stages": [
+        {
+          "input": "../../../new3/joint/weighted_application_inputs/65.txt",
+          "trace": "../family/65.trace",
+          "pending": "../family/65.pending",
+          "log": "../family/65.log",
+          "source": "../midpoint_kernel/midpoint_quartic_correction.cpp",
+          "header": "../midpoint_kernel/mpbounds.hpp",
+          "arithmetic_report": "../replay/65.json",
+          "arithmetic_sources": "../midpoint_kernel",
+          "panels": 64,
+          "max_adaptive_panels": 8192,
+          "cap": 100000
+        }
+      ]
+    },
+    {
+      "N": 66,
+      "stages": [
+        {
+          "input": "../../../new3/joint/weighted_application_inputs/66.txt",
+          "trace": "../family/66.trace",
+          "pending": "../family/66.pending",
+          "log": "../family/66.log",
+          "source": "../midpoint_kernel/midpoint_quartic_correction.cpp",
+          "header": "../midpoint_kernel/mpbounds.hpp",
+          "arithmetic_report": "../replay/66.json",
+          "arithmetic_sources": "../midpoint_kernel",
+          "panels": 64,
+          "max_adaptive_panels": 8192,
+          "cap": 100000
+        }
+      ]
+    },
+    {
+      "N": 67,
+      "stages": [
+        {
+          "input": "../../../new3/joint/weighted_application_inputs/67.txt",
+          "trace": "../family/67.trace",
+          "pending": "../family/67.pending",
+          "log": "../family/67.log",
+          "source": "../midpoint_kernel/midpoint_quartic_correction.cpp",
+          "header": "../midpoint_kernel/mpbounds.hpp",
+          "arithmetic_report": "../replay/67.json",
+          "arithmetic_sources": "../midpoint_kernel",
+          "panels": 64,
+          "max_adaptive_panels": 8192,
+          "cap": 100000
+        }
+      ]
+    },
+    {
+      "N": 69,
+      "stages": [
+        {
+          "input": "../../../new3/joint/weighted_application_inputs/69.txt",
+          "trace": "../family/69.trace",
+          "pending": "../family/69.pending",
+          "log": "../family/69.log",
+          "source": "../midpoint_kernel/midpoint_quartic_correction.cpp",
+          "header": "../midpoint_kernel/mpbounds.hpp",
+          "arithmetic_report": "../replay/69.json",
+          "arithmetic_sources": "../midpoint_kernel",
+          "panels": 64,
+          "max_adaptive_panels": 8192,
+          "cap": 100000
+        }
+      ]
+    },
+    {
+      "N": 70,
+      "stages": [
+        {
+          "input": "../../../new3/joint/weighted_application_inputs/70.txt",
+          "trace": "../family/70.trace",
+          "pending": "../family/70.pending",
+          "log": "../family/70.log",
+          "source": "../midpoint_kernel/midpoint_quartic_correction.cpp",
+          "header": "../midpoint_kernel/mpbounds.hpp",
+          "arithmetic_report": "../replay/70.json",
+          "arithmetic_sources": "../midpoint_kernel",
+          "panels": 64,
+          "max_adaptive_panels": 8192,
+          "cap": 100000
+        }
+      ]
+    },
+    {
+      "N": 71,
+      "stages": [
+        {
+          "input": "../../../new3/joint/weighted_application_inputs/71.txt",
+          "trace": "../family/71.trace",
+          "pending": "../family/71.pending",
+          "log": "../family/71.log",
+          "source": "../midpoint_kernel/midpoint_quartic_correction.cpp",
+          "header": "../midpoint_kernel/mpbounds.hpp",
+          "arithmetic_report": "../replay/71.json",
+          "arithmetic_sources": "../midpoint_kernel",
+          "panels": 64,
+          "max_adaptive_panels": 8192,
+          "cap": 100000
+        }
+      ]
+    },
+    {
+      "N": 72,
+      "stages": [
+        {
+          "input": "../../../new3/joint/weighted_application_inputs/72.txt",
+          "trace": "../family/72.trace",
+          "pending": "../family/72.pending",
+          "log": "../family/72.log",
+          "source": "../midpoint_kernel/midpoint_quartic_correction.cpp",
+          "header": "../midpoint_kernel/mpbounds.hpp",
+          "arithmetic_report": "../replay/72.json",
+          "arithmetic_sources": "../midpoint_kernel",
+          "panels": 64,
+          "max_adaptive_panels": 8192,
+          "cap": 100000
+        }
+      ]
+    },
+    {
+      "N": 73,
+      "stages": [
+        {
+          "input": "../../../new3/joint/weighted_application_inputs/73.txt",
+          "trace": "../family/73.trace",
+          "pending": "../family/73.pending",
+          "log": "../family/73.log",
+          "source": "../midpoint_kernel/midpoint_quartic_correction.cpp",
+          "header": "../midpoint_kernel/mpbounds.hpp",
+          "arithmetic_report": "../replay/73.json",
+          "arithmetic_sources": "../midpoint_kernel",
+          "panels": 64,
+          "max_adaptive_panels": 8192,
+          "cap": 100000
+        }
+      ]
+    },
+    {
+      "N": 74,
+      "stages": [
+        {
+          "input": "../../../new3/joint/weighted_application_inputs/74.txt",
+          "trace": "../family/74.trace",
+          "pending": "../family/74.pending",
+          "log": "../family/74.log",
+          "source": "../midpoint_kernel/midpoint_quartic_correction.cpp",
+          "header": "../midpoint_kernel/mpbounds.hpp",
+          "arithmetic_report": "../replay/74.json",
+          "arithmetic_sources": "../midpoint_kernel",
+          "panels": 64,
+          "max_adaptive_panels": 8192,
+          "cap": 100000
+        }
+      ]
+    },
+    {
+      "N": 75,
+      "stages": [
+        {
+          "input": "../../../new3/joint/weighted_application_inputs/75.txt",
+          "trace": "../family/75.trace",
+          "pending": "../family/75.pending",
+          "log": "../family/75.log",
+          "source": "../midpoint_kernel/midpoint_quartic_correction.cpp",
+          "header": "../midpoint_kernel/mpbounds.hpp",
+          "arithmetic_report": "../replay/75.json",
+          "arithmetic_sources": "../midpoint_kernel",
+          "panels": 64,
+          "max_adaptive_panels": 8192,
+          "cap": 100000
+        }
+      ]
+    },
+    {
+      "N": 76,
+      "stages": [
+        {
+          "input": "../../../new3/joint/weighted_application_inputs/76.txt",
+          "trace": "../family/76.trace",
+          "pending": "../family/76.pending",
+          "log": "../family/76.log",
+          "source": "../midpoint_kernel/midpoint_quartic_correction.cpp",
+          "header": "../midpoint_kernel/mpbounds.hpp",
+          "arithmetic_report": "../replay/76.json",
+          "arithmetic_sources": "../midpoint_kernel",
+          "panels": 64,
+          "max_adaptive_panels": 8192,
+          "cap": 100000
+        }
+      ]
+    },
+    {
+      "N": 77,
+      "stages": [
+        {
+          "input": "../../../new3/joint/weighted_application_inputs/77.txt",
+          "trace": "../family/77.trace",
+          "pending": "../family/77.pending",
+          "log": "../family/77.log",
+          "source": "../midpoint_kernel/midpoint_quartic_correction.cpp",
+          "header": "../midpoint_kernel/mpbounds.hpp",
+          "arithmetic_report": "../replay/77.json",
+          "arithmetic_sources": "../midpoint_kernel",
+          "panels": 64,
+          "max_adaptive_panels": 8192,
+          "cap": 100000
+        }
+      ]
+    },
+    {
+      "N": 78,
+      "stages": [
+        {
+          "input": "../../../new3/joint/weighted_application_inputs/78.txt",
+          "trace": "../family/78.trace",
+          "pending": "../family/78.pending",
+          "log": "../family/78.log",
+          "source": "../midpoint_kernel/midpoint_quartic_correction.cpp",
+          "header": "../midpoint_kernel/mpbounds.hpp",
+          "arithmetic_report": "../replay/78.json",
+          "arithmetic_sources": "../midpoint_kernel",
+          "panels": 64,
+          "max_adaptive_panels": 8192,
+          "cap": 100000
+        }
+      ]
+    },
+    {
+      "N": 79,
+      "stages": [
+        {
+          "input": "../../../new3/joint/weighted_application_inputs/79.txt",
+          "trace": "../family/79.trace",
+          "pending": "../family/79.pending",
+          "log": "../family/79.log",
+          "source": "../midpoint_kernel/midpoint_quartic_correction.cpp",
+          "header": "../midpoint_kernel/mpbounds.hpp",
+          "arithmetic_report": "../replay/79.json",
+          "arithmetic_sources": "../midpoint_kernel",
+          "panels": 64,
+          "max_adaptive_panels": 8192,
+          "cap": 100000
+        }
+      ]
+    }
+  ]
+}

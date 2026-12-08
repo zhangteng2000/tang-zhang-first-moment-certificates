@@ -1,0 +1,14 @@
+{
+  "base_panels": 64,
+  "kernel_relative": "new4/matrix/midpoint_kernel",
+  "source_name": "midpoint_quartic_correction.cpp",
+  "binary_name": "midpoint_quartic_correction",
+  "N": 74,
+  "returncode": 0,
+  "seconds": 244.49271750450134,
+  "final": "FINAL N 74 jobs 60 nodes 25102 leaves 12581 pending 0 worst 0.99999745634883053",
+  "trace_sha256": "51ca6bf2e593055778095def4d58a2ca8a01dfedf237773440b36c2595b8f7ff",
+  "input_sha256": "26cd663e956198fe15884be18a4b5642d863bcc77ad28072a41ddc1d3122330b",
+  "log_sha256": "39e345f2d6dd2e0f4516e44de08a0801f47d0b3032a3a58fff8d9370c91e6afc",
+  "pending_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

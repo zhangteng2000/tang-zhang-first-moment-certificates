@@ -1,0 +1,13 @@
+{
+  "N": 49,
+  "returncode": 0,
+  "seconds": 25.832671403884888,
+  "final": "FINAL N 49 jobs 77 nodes 10711 leaves 5394 pending 0 worst 0.9999984079212596",
+  "trace_sha256": "8e547269399394deed4acdf3db6052e353c8354a8bd9c6004be5369b91ad6612",
+  "input_sha256": "7d717f7ab0a014736806d30be41110b60bf582abfa66ce2d5220c8b743a66ce2",
+  "log_sha256": "dee23a86a86ceb6484cd99b77a93e7ef3700af212e5696d8a2f0cf08b3a42771",
+  "pending_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "source_name": "quartic_correction.cpp",
+  "binary_name": "quartic_correction",
+  "kernel_relative": "new4/matrix/corrected_kernel"
+}

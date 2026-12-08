@@ -1,0 +1,26 @@
+degree	bin	checker	max_depth	T	D	normalization	source	certificate
+18	7	scaledprefix.cpp	25	32	8	circumdisk	active18scale/07.out	7/32 1/4 cells 21 pass 11 fails 0
+18	8	scaledprefix.cpp	25	32	8	circumdisk	active18scale/08.out	1/4 9/32 cells 33 pass 17 fails 0
+18	9	scaledprefix.cpp	25	32	8	circumdisk	active18scale/09.out	9/32 5/16 cells 51 pass 26 fails 0
+18	10	scaledprefix.cpp	25	32	8	circumdisk	active18scale/10.out	5/16 11/32 cells 65 pass 33 fails 0
+18	11	scaledprefix.cpp	25	32	8	circumdisk	active18scale/11.out	11/32 3/8 cells 93 pass 47 fails 0
+18	12	scaledprefix.cpp	25	32	8	circumdisk	active18scale/12.out	3/8 13/32 cells 111 pass 56 fails 0
+18	13	scaledprefix.cpp	25	32	8	circumdisk	active18scale/13.out	13/32 7/16 cells 141 pass 71 fails 0
+18	14	scaledprefix.cpp	25	32	8	circumdisk	active18scale/14.out	7/16 15/32 cells 203 pass 102 fails 0
+18	15	scaledprefix.cpp	25	32	8	circumdisk	active18scale/15.out	15/32 1/2 cells 321 pass 161 fails 0
+18	16	scaledprefix.cpp	25	32	8	circumdisk	active18scale/16.out	1/2 17/32 cells 417 pass 209 fails 0
+18	17	scaledprefix.cpp	25	32	8	circumdisk	active18scale/17.out	17/32 9/16 cells 605 pass 303 fails 0
+18	18	scaledprefix.cpp	25	32	8	circumdisk	active18scale/18.out	9/16 19/32 cells 771 pass 386 fails 0
+18	19	scaledprefix.cpp	25	32	8	circumdisk	active18scale/19.out	19/32 5/8 cells 1013 pass 507 fails 0
+18	20	scaledprefix.cpp	25	32	8	circumdisk	active18scale/20.out	5/8 21/32 cells 1467 pass 734 fails 0
+18	21	scaledprefix.cpp	25	32	8	circumdisk	active18scale/21.out	21/32 11/16 cells 2137 pass 1069 fails 0
+18	22	scaledprefix.cpp	25	32	8	circumdisk	active18scale/22.out	11/16 23/32 cells 2877 pass 1439 fails 0
+18	23	scaledprefix.cpp	25	32	8	circumdisk	active18scale/23.out	23/32 3/4 cells 4131 pass 2066 fails 0
+18	24	scaledprefix.cpp	25	32	8	circumdisk	active18scale/24.out	3/4 25/32 cells 5189 pass 2595 fails 0
+18	25	scaledprefix.cpp	25	32	8	circumdisk	active18scale/25.out	25/32 13/16 cells 6273 pass 3137 fails 0
+18	26	scaledprefix.cpp	25	32	8	circumdisk	active18scale/26.out	13/16 27/32 cells 7091 pass 3546 fails 0
+18	27	scaledprefix.cpp	25	32	8	circumdisk	active18scale/27.out	27/32 7/8 cells 7311 pass 3656 fails 0
+18	28	scaledprefix.cpp	25	32	8	circumdisk	active18scale/28.out	7/8 29/32 cells 7405 pass 3703 fails 0
+18	29	scaledprefix.cpp	25	32	8	circumdisk	active18scale/29.out	29/32 15/16 cells 5629 pass 2815 fails 0
+18	30	scaledprefix.cpp	25	32	8	circumdisk	active18scale/30.out	15/16 31/32 cells 1769 pass 885 fails 0
+18	31	scaledprefix.cpp	25	32	8	circumdisk	active18scale/31.out	31/32 1 cells 761 pass 381 fails 0

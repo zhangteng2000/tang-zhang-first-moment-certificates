@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "new_theorem": "For every integer N>=500 and 1/2<=a<1, an exact first-moment configuration has E>(16/5)log N+1.",
+  "source_files": {
+    "supplement/arguments/boundary-500.html": "363528982a09074c56f5039561c598232dc27556d3c5b84ca2704a8390b1847c",
+    "supplement/arguments/compact-large.html": "592138185458163820d6456d9f5c0ef01ed17ec5414ed201d94d60b0aa3d149e",
+    "supplement/arguments/boundary-large.html": "3ed17437601f6e7392f708df659d4eff1e44f6f5cc9df80779c8bd36b29054b4",
+    "supplement/CERTIFICATES.html": "bbb90472187b8ec5109643b1de95022767180dc0ed746d57bf3d7829d32c45f3",
+    "supplement/degrees/effective/nov26/threshold500/high.py": "47855b979707c041d98329de4f0d1b03af3217efee1f75b66a1b40b77ce45cd1"
+  },
+  "full_replacements": [
+    {
+      "source": "supplement/arguments/compact-large.html",
+      "range": "N>=1000, 1/2<=a<=.998, 0<=E<=(16/5)log N+1",
+      "block_heading": "Entropy up to E₀=3.2log N+1",
+      "inclusion": "N>=1000 implies N>=500; [1/2,.998] subset [1/2,1); entropy endpoint identical."
+    },
+    {
+      "source": "supplement/arguments/boundary-large.html",
+      "range": "N>=1000, .998<=a<1, 0<=E<=(16/5)log N+1",
+      "block_heading": "Large product and real drift",
+      "exact_end": "Thus P<e^(−E₀).",
+      "inclusion": "N>=1000 implies N>=500; [.998,1) subset [1/2,1); entropy endpoint identical."
+    },
+    {
+      "source": "supplement/arguments/boundary-500.html#section-4",
+      "range": "500<=N<=1000, 1/2<=a<1, 0<=E<=(16/5)log N+1",
+      "block_heading": "Large product E≤E₀=3.2 log N+1",
+      "next_heading": "#section-14 Small product and a lower bound for D",
+      "inclusion": "Every N in [500,1000] satisfies N>=500; entire radius range coincides; entropy endpoint identical. The closed E=5/2, E=5 interfaces overlap new rows."
+    }
+  ],
+  "removed_500_subproofs": [
+    "Complete E<=2.5 centroid bootstrap",
+    "Complete six (a,E/E0) rectangle bounds, each integrating over 80 time subintervals, for 2.5<=E<=E0"
+  ],
+  "retained": "Every small-product E>E0 argument (real drift, payments, individual dominant reciprocal), all other degree ranges and radius ranges outside stated theorem.",
+  "source_scope_basis": "CERTIFICATES.html section H explicitly declares N=500,...,1000 uses [1/2,1); boundary-500 section-4 explicitly declares E<=E0 and all six a,E/E0 rectangles."
+}

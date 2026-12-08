@@ -1,0 +1,14 @@
+k=18 j=13 q=0 b=0 nodes=10035 leaves=0/2846/0/2172 open=0
+END 18 13 0
+k=19 j=13 q=0 b=0 nodes=11691 leaves=0/2543/0/3303 open=0
+END 19 13 0
+k=20 j=12 q=0 b=0 nodes=7003 leaves=20/2614/0/868 open=0
+END 20 12 0
+k=20 j=13 q=0 b=0 nodes=9845 leaves=0/1690/0/3233 open=0
+END 20 13 0
+k=21 j=12 q=0 b=0 nodes=8091 leaves=12/2591/0/1443 open=0
+END 21 12 0
+k=21 j=13 q=0 b=0 nodes=6573 leaves=0/1105/0/2182 open=0
+END 21 13 0
+k=22 j=12 q=0 b=0 nodes=7039 leaves=8/2019/0/1493 open=0
+END 22 12 0

@@ -1,0 +1,6 @@
+15  a≤8/32, e≤11/5δ, D≤3/20, sqrt(V)≤7/20, centered multiplier≤23/125
+16  a≤7/32, e≤12/5δ, D≤4/25, sqrt(V)≤9/25, centered multiplier≤177/1000
+17  a≤7/32, e≤27/10δ, D≤17/100, sqrt(V)≤9/25, centered multiplier≤169/1000
+18  a≤7/32, e≤29/10δ, D≤9/50, sqrt(V)≤9/25, centered multiplier≤81/500
+19  a≤6/32, e≤16/5δ, D≤9/50, sqrt(V)≤37/100, centered multiplier≤19/125
+20  a≤6/32, e≤7/2δ, D≤19/100, sqrt(V)≤37/100, centered multiplier≤37/250

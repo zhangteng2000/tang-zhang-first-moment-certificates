@@ -1,0 +1,22 @@
+PASS initial H from Cauchy: 3.96 < 4.12213039486
+PASS initial p squared: 0.958441 < 0.96
+PASS initial a: 0.969 < 0.969046955768
+PASS initial ell: 0.507872016252 < 0.508
+PASS initial deletion rate: 0.917 < 0.917909090909
+PASS e > 2.7: 2.7 < 2.70833333333
+PASS endpoint exponent: 31 < 31.307
+PASS centered endpoint: 4.57495035222e-09 < 1e-08
+PASS first centered denominator: 0 < 0.952431295926
+PASS mean denominator: 0 < 0.889969489496
+PASS mean bound: 1.1236340258 < 1.125
+PASS improved H ratio: 0.425 < 0.428868689081
+PASS improved a: 0.97 < 0.975723102563
+PASS improved p: 0.97 < 0.979
+PASS improved deletion rate: 0.92 < 0.931103899551
+PASS relative radial excess: 0.212064508929 < 0.22
+PASS signed Delta coefficient: 0.75 < 0.765035840389
+PASS variance denominator loss: 0.047258979206 < 0.05
+PASS centered principal error: 0.661964634778 < 0.666666666667
+PASS absolute endpoint versus final gap: 1e-08 < 0.0229166666667
+
+All 20 exact rational comparisons and 1 final identity passed.

@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "statements": [
+    {
+      "T_min": 120,
+      "entropy_max": "5/2"
+    },
+    {
+      "T_min": 236,
+      "entropy_max": "5"
+    }
+  ],
+  "scope": "All simple interior marked-zero configurations at exact first reciprocal moment; no additional radius or centroid-sign assumption.",
+  "mechanism": "Convexity in total radial entropy reduces both centroid cases to the two entropy endpoints; no entropy bootstrap.",
+  "rational_comparisons": 37,
+  "margins": {
+    "inverse_radius_kappa": "479/546750",
+    "phi_11_over_2_above_5_over_2": "1/32",
+    "exp_7_over_3_above_17_over_2": "1765/1944",
+    "phi_17_over_2_above_5": "1/6",
+    "sigma_17_over_2_below_11": "7/62",
+    "convex_branch1_K8_min": "22944/625",
+    "convex_branch1_K8_derivative_min": "7052/25",
+    "convex_branch2_K8_b1/2": "1644/25",
+    "convex_branch2_K8_b1": "3388/25",
+    "convex_branch1_K11_min": "61794/625",
+    "convex_branch1_K11_derivative_min": "2032/5",
+    "convex_branch2_K11_b1/2": "9567/100",
+    "convex_branch2_K11_b1": "4171/25",
+    "exp_sqrt_second_derivative": "359/400",
+    "Cauchy_coefficient": "79/40000",
+    "zero_entropy_derivative": "3956853/9755600",
+    "zero_entropy_lower_case_margin": "517989/171610000",
+    "E2p5_branch2_u2": "1817/57600",
+    "E2p5_branch1_constant": "41/1200",
+    "E2p5_branch1_constant_plus_linear": "37/11520",
+    "E2p5_error_decreasing": "154",
+    "exp_5_over_2_above_12": "89/9216",
+    "E2p5_primitive_coefficient": "1217/17280000",
+    "E2p5_lower_margin": "66271/5290000",
+    "E5_larger_branch": "7/50",
+    "E5_theta_u2": "22569/1113920",
+    "E5_error_decreasing": "19323/10",
+    "E5_moment_below_concentration": "277/5900",
+    "E5_lower_margin": "72939/9610000",
+    "upper_zero_low": "242661/1920800",
+    "upper_terminal_low": "453140611/874976400",
+    "upper_zero_high": "1907261/8160800",
+    "upper_terminal_high": "91497/211600",
+    "exp_one_above_8_over_3": "1/24",
+    "exp_10_above_10000": "483251824/59049",
+    "exp_5_above_100": "8468/243",
+    "exp_3_over_8_below_3_over_2": "5/112"
+  }
+}

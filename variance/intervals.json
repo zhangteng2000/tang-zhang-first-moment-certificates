@@ -1,0 +1,109 @@
+{
+  "source_sha256": "7005048f2fe9002634d9906996cc12ee4733ca38002723f25dbf9a8852723710",
+  "executable_sha256": "aa0b4598d0c0b72a5a5ff975a06ec87b56841e6bd36adfe1d991d83c0c06b7b8",
+  "blocks": [
+    {
+      "N": [
+        19,
+        27
+      ],
+      "leaves": 183,
+      "transcript": [
+        "a 1/8 closed 1 open 0",
+        "a 2/8 closed 2 open 0",
+        "a 3/8 closed 13 open 0",
+        "a 4/8 closed 46 open 0",
+        "a 5/8 closed 85 open 0",
+        "a 6/8 closed 122 open 0",
+        "a 7/8 closed 147 open 0",
+        "a 8/8 closed 183 open 0"
+      ]
+    },
+    {
+      "N": [
+        28,
+        39
+      ],
+      "leaves": 346,
+      "transcript": [
+        "a 1/8 closed 1 open 0",
+        "a 2/8 closed 4 open 0",
+        "a 3/8 closed 44 open 0",
+        "a 4/8 closed 116 open 0",
+        "a 5/8 closed 218 open 0",
+        "a 6/8 closed 274 open 0",
+        "a 7/8 closed 307 open 0",
+        "a 8/8 closed 346 open 0"
+      ]
+    },
+    {
+      "N": [
+        40,
+        55
+      ],
+      "leaves": 717,
+      "transcript": [
+        "a 1/8 closed 1 open 0",
+        "a 2/8 closed 18 open 0",
+        "a 3/8 closed 111 open 0",
+        "a 4/8 closed 306 open 0",
+        "a 5/8 closed 515 open 0",
+        "a 6/8 closed 637 open 0",
+        "a 7/8 closed 680 open 0",
+        "a 8/8 closed 717 open 0"
+      ]
+    },
+    {
+      "N": [
+        56,
+        70
+      ],
+      "leaves": 961,
+      "transcript": [
+        "a 1/8 closed 1 open 0",
+        "a 2/8 closed 44 open 0",
+        "a 3/8 closed 240 open 0",
+        "a 4/8 closed 552 open 0",
+        "a 5/8 closed 730 open 0",
+        "a 6/8 closed 888 open 0",
+        "a 7/8 closed 940 open 0",
+        "a 8/8 closed 961 open 0"
+      ]
+    },
+    {
+      "N": [
+        71,
+        84
+      ],
+      "leaves": 1891,
+      "transcript": [
+        "a 1/8 closed 1 open 0",
+        "a 2/8 closed 91 open 0",
+        "a 3/8 closed 645 open 0",
+        "a 4/8 closed 1334 open 0",
+        "a 5/8 closed 1616 open 0",
+        "a 6/8 closed 1781 open 0",
+        "a 7/8 closed 1874 open 0",
+        "a 8/8 closed 1891 open 0"
+      ]
+    },
+    {
+      "N": [
+        85,
+        99
+      ],
+      "leaves": 4285,
+      "transcript": [
+        "a 1/8 closed 1 open 0",
+        "a 2/8 closed 308 open 0",
+        "a 3/8 closed 1996 open 0",
+        "a 4/8 closed 3264 open 0",
+        "a 5/8 closed 3959 open 0",
+        "a 6/8 closed 4128 open 0",
+        "a 7/8 closed 4268 open 0",
+        "a 8/8 closed 4285 open 0"
+      ]
+    }
+  ],
+  "terminal_intervals": 8383
+}

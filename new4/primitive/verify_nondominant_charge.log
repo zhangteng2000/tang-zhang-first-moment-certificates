@@ -1,0 +1,26 @@
+PASS negative z bound: 0.00444621584518 < 0.005
+PASS common f prefactor: 0.95 < 0.952767930299
+PASS low-z f lower 1: 0.15 < 0.236678200692
+PASS low-z f lower 2: 0.15 < 0.177939646202
+PASS low-z f upper: 0.477383936031 < 0.5
+PASS exp(.6) Taylor lower: 1.79856115108 < 1.816
+PASS exp(2) Taylor lower: 7.35294117647 < 7.35555555556
+PASS H1 increasing: 0.0211111111111 < 0.066
+PASS H2 decreasing: 0.066 < 0.136037729516
+PASS H1 left endpoint: 0.2 < 0.208169104905
+PASS H2 right endpoint: 0.2 < 0.218866805411
+PASS negative-z lower ratio: 0.16 < 0.1625
+PASS negative-z upper ratio: 1.00502512563 < 1.01
+PASS positive-z first geometry: 0 < 1.08333333333
+PASS positive-z second geometry: 0 < 0.180555555556
+PASS low-z full coefficient: 0.0216 < 0.02162264
+PASS high-z f upper: 0.177939646202 < 0.18
+PASS high-z h line left: 0.101469444444 < 0.102443052212
+PASS high-z h line right: 0.1279 < 0.12795264
+PASS high-z concave quadratic left: 0.09 < 0.0901291876385
+PASS high-z concave quadratic right: 0.09 < 0.0940898484848
+PASS high-z non-dominant coefficient: 0.02 < 0.020304
+PASS common radial charge: 0.0171282736413 < 0.0172
+PASS large m implies high z: 0.833333333333 < 0.871452991453
+
+All 24 exact rational comparisons passed.

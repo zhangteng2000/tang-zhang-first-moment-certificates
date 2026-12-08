@@ -1,0 +1,15 @@
+{
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "native_mpfr": "4.2.2",
+  "checker_sha256": "5fe49c25c63b888b05b34abd74b1be7202457974e8cc972c45e9816c6a3cf251",
+  "native_libraries": {
+    "peaklib.dll": "e49ba2972ff3acc2734a51dbd7703d20d782fe8b1b679b84e4f57872e3d63c63",
+    "tag_contact2.dll": "e75b05881cc8299698480a2580bf745700106fab76c521760147cfe70aae0c37",
+    "scalarlib.dll": "adf305f90828efa18644a5182aca4ae275a3f1fa474544b1cc2898a9f090745b",
+    "variance_trace.dll": "cb21e98ef91b85815a6a2ee842b94a603828718ef4cff543c4c53e0568881f46",
+    "scalar_fast.dll": "41ca42502eee67fd95c98196288d04e4e535609bd1f7527e4f137d6255b3775c",
+    "angulartrace.dll": "4faac82a7ab4edde3050ec037529d2800cb7dcf87511c38ed3daf2bb764a751f",
+    "midtrace.dll": "76715d0a48613ab60723556cdbfe4bfdf0da5c8d60664d0d1a41bb5ec29b9b71"
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "status": "PASS",
+  "statement": "No exact-first-moment configuration with an interior simple marked zero can satisfy Na^2>=125 and -log(P)<=5/2.",
+  "centroid_hypothesis": null,
+  "MEC_hypothesis": false,
+  "concentration_used": {
+    "n_min": 121,
+    "factor": "32/25"
+  },
+  "extension": {
+    "a_min": "1/2",
+    "Na2_min": 250,
+    "E_max": 5
+  },
+  "domain": "All real 0<a<1 and every integer N with Na^2>=125; polynomial comparisons cover whole closed u intervals.",
+  "source_mapping": [
+    {
+      "source": "arguments/compact-large.html",
+      "sha256": "592138185458163820d6456d9f5c0ef01ed17ec5414ed201d94d60b0aa3d149e",
+      "N": [
+        1000,
+        null
+      ],
+      "a": [
+        "1/2",
+        "499/500"
+      ],
+      "E_max": "5",
+      "minimum_Na2": "250",
+      "threshold_margin": "0",
+      "scope": "The whole E<5 branch, both centroid signs, via the extension. The original 5<=E<=E0 estimates remain.",
+      "retained": "All higher-entropy, angular, drift, dominant-radius, middle-annulus, and small-radius arguments outside the stated replacement remain."
+    },
+    {
+      "source": "arguments/boundary-large.html",
+      "sha256": "3ed17437601f6e7392f708df659d4eff1e44f6f5cc9df80779c8bd36b29054b4",
+      "N": [
+        1000,
+        null
+      ],
+      "a": [
+        "499/500",
+        "1"
+      ],
+      "E_max": "5",
+      "minimum_Na2": "249001/250",
+      "threshold_margin": "186501/250",
+      "scope": "The whole E<=5 subrange via the extension. The original 5<E<=E0 estimates remain until their product lower bound is obtained.",
+      "retained": "All higher-entropy, angular, drift, dominant-radius, middle-annulus, and small-radius arguments outside the stated replacement remain."
+    },
+    {
+      "source": "arguments/boundary-500.html",
+      "sha256": "363528982a09074c56f5039561c598232dc27556d3c5b84ca2704a8390b1847c",
+      "N": [
+        500,
+        1000
+      ],
+      "a": [
+        "1/2",
+        "1"
+      ],
+      "E_max": "5/2",
+      "minimum_Na2": "125",
+      "threshold_margin": "0",
+      "scope": "The complete original E<=5/2 branch, both centroid signs, on the full outer radius interval.",
+      "retained": "All higher-entropy, angular, drift, dominant-radius, middle-annulus, and small-radius arguments outside the stated replacement remain."
+    },
+    {
+      "source": "arguments/boundary-300.html",
+      "sha256": "7bbeb5d30c880ae2ebf4357f0131002fa85fc5805a4b73d5a522f994cb7ef2c9",
+      "N": [
+        300,
+        500
+      ],
+      "a": [
+        "37/40",
+        "1"
+      ],
+      "E_max": "5/2",
+      "minimum_Na2": "4107/16",
+      "threshold_margin": "2107/16",
+      "scope": "The complete original E<=5/2 branch, both centroid signs.",
+      "retained": "All higher-entropy, angular, drift, dominant-radius, middle-annulus, and small-radius arguments outside the stated replacement remain."
+    },
+    {
+      "source": "arguments/boundary-250.html",
+      "sha256": "883dea4e2dda5d87b8e0a3264fc9f61dc7f7487417dad1818d928adb58e45f9b",
+      "N": [
+        250,
+        300
+      ],
+      "a": [
+        "24/25",
+        "1"
+      ],
+      "E_max": "5/2",
+      "minimum_Na2": "1152/5",
+      "threshold_margin": "527/5",
+      "scope": "The complete original E<=5/2 branch, both centroid signs.",
+      "retained": "All higher-entropy, angular, drift, dominant-radius, middle-annulus, and small-radius arguments outside the stated replacement remain."
+    },
+    {
+      "source": "arguments/boundary-seam.html",
+      "sha256": "40750f73dbad9cd5cdcef35847c667bdcb0bfdbebd952415e7682fb154314151",
+      "N": [
+        250,
+        300
+      ],
+      "a": [
+        "37/40",
+        "24/25"
+      ],
+      "E_max": "5/2",
+      "minimum_Na2": "6845/32",
+      "threshold_margin": "2845/32",
+      "scope": "The complete original E<=5/2 joining-strip branch, both centroid signs.",
+      "retained": "All higher-entropy, angular, drift, dominant-radius, middle-annulus, and small-radius arguments outside the stated replacement remain."
+    },
+    {
+      "source": "arguments/grid-entropy.html",
+      "sha256": "fffb4a0a59991b10637fc0d5f4cad7453188f4688352d3549fa5997374a956c3",
+      "N": [
+        200,
+        250
+      ],
+      "a": [
+        "9/10",
+        "1"
+      ],
+      "E_max": "5/2",
+      "minimum_Na2": "162",
+      "threshold_margin": "37",
+      "scope": "The complete original E<=5/2 branch, including its initial product estimates and both centroid signs.",
+      "retained": "All higher-entropy, angular, drift, dominant-radius, middle-annulus, and small-radius arguments outside the stated replacement remain."
+    },
+    {
+      "source": "arguments/grid-boundary.html",
+      "sha256": "bc05bb53ad709db358e99bd88a5c6362086ce7ba9ffdb04ede33e5d9b6291302",
+      "N": [
+        150,
+        200
+      ],
+      "a": [
+        "47/50",
+        "1"
+      ],
+      "E_max": "5/2",
+      "minimum_Na2": "6627/50",
+      "threshold_margin": "377/50",
+      "scope": "The complete original E<=5/2 branch, both centroid signs; no five-strip/four-step entropy iteration remains.",
+      "retained": "All higher-entropy, angular, drift, dominant-radius, middle-annulus, and small-radius arguments outside the stated replacement remain."
+    }
+  ],
+  "rational_margins": {
+    "concentration_sqrt": "9/10000",
+    "concentration_inverse_sqrt": "27/2500",
+    "concentration_segment_base": "23/10000",
+    "concentration_segment": "84165636069406343675266117332149613345517391064402620275068321720023487639/11617019450917876967010181067384689241565706621957194649649560773498975027200",
+    "concentration_cauchy_4": "140266789223198891290011149017341634594034706571378225122356538248349236391100498488775199226450061034298899617223138247559421744062052069917565041523532940985187194167268604976609/362119912669424966649662979820996577770760092687162312332356538248349236391100498488775199226450061034298899617223138247559421744062052069917565041523532940985187194167268604976609000000",
+    "concentration_cauchy_5": "7455977271127188376434219329791241055312251130973322616632757680530102435519518522568726504166251045703519650396214549754188888937042743893593198494663652738115731720623/695219263355173697511089685243096559145773744188199853558560508012021414483482402008715994134144306183204861728158908452575262656125888108273575673332300963211933293015575000000",
+    "concentration_order2": "19/11900",
+    "concentration_order3": "19177/59177000000",
+    "concentration_coefficient_sum": "1105563/587500000",
+    "concentration_log": "187/2500",
+    "concentration_variance_entropy": "6377/250",
+    "concentration_S": "32/1225",
+    "concentration_radial_entropy": "27/2120",
+    "inverse_entropy_constant": "479/546750",
+    "radius_5_5": "1/32",
+    "radius_4": "1/4",
+    "radius_3_5": "11/64",
+    "radius_2": "3/40",
+    "P_implies_E1": "1/6",
+    "exp10": "483251824/59049",
+    "exp_5_over_4": "3/128",
+    "log_5_over_4": "1/960",
+    "low_E_IBP": "433957119/1288810000",
+    "high_E_second_theta_decreasing": "88/3125",
+    "high_E_second_theta": "1/31250",
+    "high_E_error_derivative": "1451/884340",
+    "high_E_unified_IBP": "4991/90000",
+    "bootstrap1_negative_discriminant": "102628767/305175781250",
+    "bootstrap1_derivative": "46057/1908168",
+    "bootstrap1_IBP": "292411/55890000",
+    "bootstrap2_decreasing": "1596569/500000000",
+    "bootstrap2_theta": "123181/500000000",
+    "bootstrap2_derivative": "8701/297754",
+    "bootstrap2_IBP": "5315311/26146890000",
+    "final_centroid_concentration_gap": "217/40500",
+    "positive_endpoint_exponent": "277/320",
+    "positive_exp7": "28",
+    "positive_primitive_exponent": "1/5",
+    "positive_exp2": "1/3",
+    "positive_centroid_total": "3256969/70392100",
+    "extension_radius": "1/19",
+    "extension_P": "329/384",
+    "extension_theta_discriminant": "399959/40000000000",
+    "extension_negative_centroid": "932717/142830000",
+    "extension_endpoint_exponent": "11/12",
+    "extension_exp_3_over_8": "1/40",
+    "extension_positive_centroid": "45922089/171610000"
+  },
+  "polynomials": {
+    "low_E_theta": [
+      "0",
+      "7/5000",
+      "155761/4000000",
+      "0",
+      "0"
+    ],
+    "high_E_first_theta": [
+      "0",
+      "0",
+      "5737/250000",
+      "99/25000",
+      "81/250000"
+    ],
+    "high_E_second_theta": [
+      "0",
+      "41/1250",
+      "-9263/250000",
+      "99/25000",
+      "81/250000"
+    ],
+    "bootstrap1": [
+      "0",
+      "271/18750",
+      "-15471/781250",
+      "63/5000",
+      "49/40000"
+    ],
+    "bootstrap2": [
+      "0",
+      "4419/125000",
+      "-3981993/62500000",
+      "253/10000",
+      "529/160000"
+    ],
+    "extension_theta": [
+      "0",
+      "1/1500",
+      "-371/200000",
+      "63/12500",
+      "1/625"
+    ]
+  },
+  "original_arithmetic_replayed": false,
+  "verifier_sha256": "2b92be9d02a8643aa0e8f828f57b57a0ee600270be06a59f495bd9752ab137b2",
+  "distribution_note": "Portable distribution locator update only; scalar mathematics and source-domain comparisons are unchanged."
+}
