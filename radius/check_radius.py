@@ -18,7 +18,10 @@ def decode(lines, args):
     count = ((high-low+step-1)//step) * (n1-n0+1)
     if list(map(int, match.groups()[:6])) != [high, low, n0, n1, count, 0]:
         raise ValueError(('unclosed cell', args, lines))
-    return count, Fraction(match.group(7))
+    score = Fraction(match.group(7))
+    if not 0 <= score < 1:
+        raise ValueError(('reported upper bound does not certify strict exclusion', args, score))
+    return count, score
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -32,18 +35,20 @@ def main():
     intervals={n:[] for n in range(20,251)}
     totals=[0,0]
     scores=[Fraction(0),Fraction(0)]
+    fresh_scores=[Fraction(0),Fraction(0)]
     with args.data.open(encoding='utf-8') as file:
         rows=[json.loads(line) for line in file if line.strip()]
     for row in rows:
         job=row['args']
         count, score=decode(row['output'],job)
+        group=int(job[2] >= 80)
         if args.binary:
             result=subprocess.run([str(args.binary.resolve()),*map(str,job)],check=True,text=True,capture_output=True)
             if result.stderr: raise ValueError(result.stderr)
-            decode(result.stdout.strip().splitlines(),job)
+            _, fresh_score=decode(result.stdout.strip().splitlines(),job)
+            fresh_scores[group]=max(fresh_scores[group],fresh_score)
         low, high, n0, n1, step=job
         if n0 < 80 <= n1: raise ValueError(job)
-        group=int(n0 >= 80)
         totals[group]+=count
         scores[group]=max(scores[group],score)
         for n in range(n0,n1+1):
@@ -55,7 +60,10 @@ def main():
             right=h
         if right != (Fraction(1667,5000) if n<80 else Fraction(6,25)):
             raise ValueError(('wrong last endpoint',n,right))
-    print(json.dumps(dict(jobs=len(rows),N_20_79=totals[0],N_80_250=totals[1],
-                    rounded_score_maxima=[float(v) for v in scores],unresolved=0)))
+    report=dict(jobs=len(rows),N_20_79=totals[0],N_80_250=totals[1],
+                rounded_score_maxima=[float(v) for v in scores],unresolved=0)
+    if args.binary:
+        report['fresh_rounded_score_maxima']=[float(v) for v in fresh_scores]
+    print(json.dumps(report))
 if __name__=='__main__':
     main()
