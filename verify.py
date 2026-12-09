@@ -83,12 +83,19 @@ def main():
             run(copy, cwd=tmp)
 
     run('check_certificates.py', '--tables', name='exact_tables')
+    run('arithmetic/check_origin_negative.py')
     run('degrees/check_tables.py')
     run('radius/check_radius.py')
     run('new/replacements/verify_boundary.py', '--proof', ROOT / 'proof',
         '--output', directory / 'newton-boundary.json')
     run('new/replacements/verify_results.py', '--proof', ROOT / 'proof')
     run('proof/upstream_coverage_recheck.py')
+    run('proof/audit_high_combined.py', ROOT / 'proof/upstream_high_actual.jsonl',
+        '--out', directory / 'high-grid.json')
+    grid = json.loads((directory / 'high-grid.json').read_bytes())
+    if grid['scheduled_extra'] != 6543 or grid['remaining'] != 0:
+        raise ValueError(grid)
+    run('proof/audit_generation_links.py')
     run('review/check_closed_cover.py', ROOT / 'proof', directory / 'closed-cover.json')
     geometry = json.loads((directory / 'closed-cover.json').read_bytes())['totals']
     if (geometry['nodes'], geometry['rules'], geometry['roots'],

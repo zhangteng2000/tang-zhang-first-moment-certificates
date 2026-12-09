@@ -1,5 +1,5 @@
 family	manuscript_appendix	assertion	command
-R0	B	The origin range	See Appendix B for the analytic bounds; fixed tables: python check_certificates.py --tables
+R0	B	The origin range	python arithmetic/check_origin_negative.py (the six negative-m rows; the other ranges are proved in Appendix B)
 R1	C	Closed small-radius intervals	python radius/check_radius.py (transcripts); see README for a fresh native run
 V	D	Lower second-moment bound	python new2/variance_direct/replay.py
 L	E	Degrees 6–20	python check_certificates.py --bin 13 27
@@ -15,7 +15,7 @@ M	H	The middle annulus	python degrees/replay_middle.py upper250 --slab 32 0
 H	I	Outer joins	python new3/analytic/verify_boundary_large_product_250.py
 H	I	Outer joins	python new3/analytic/verify_outer_small_product_drift.py
 G	J	The finite grids	python proof/upstream_coverage_recheck.py
-G	J	The finite grids	python proof/audit_high_combined.py
+G	J	The finite grids	python proof/audit_high_combined.py proof/upstream_high_actual.jsonl
 D	K	The finite proof graphs	python check_certificates.py --rule 21 0
 D	K	The finite proof graphs	python verify.py
 C	L	The Newton boundary cover	python new/replacements/verify_boundary.py --proof proof
